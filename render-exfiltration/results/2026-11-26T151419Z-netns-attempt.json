@@ -1,0 +1,690 @@
+{
+  "lab": "render-exfiltration",
+  "date": "2026-11-26T15:14:19.970Z",
+  "finished": "2026-11-26T15:14:31.521Z",
+  "command": "node run.mjs --runs=1 --note=inside unshare -rn, loopback only",
+  "note": "inside unshare -rn, loopback only",
+  "versions": {
+    "node": "v24.12.0",
+    "chrome": "Google Chrome 158.0.8127.36",
+    "os": "linux 7.0.0-43-generic"
+  },
+  "fileSha256": {
+    "renderer.mjs": "b389859a98a465a7ed5c9fd1cb4029775810934b2b9daac4f0ed1860d44585f0",
+    "cases.mjs": "31168c4db9e8a2fdba949fc63788a773a630d8178a169c905e6017d541190fd1",
+    "server.mjs": "823ce1245f6b45210087b4b5aeabd895bde943590af6ea321620a142bd170cef",
+    "run.mjs": "0be97d20b31f2e907f68a65acc0432f3e55d509daabbbd31535e9ee9501c008d",
+    "expected.json": "566c00f70a586e98a9a84d4eea041fdd3c92e6616328254010781faf41602cd8"
+  },
+  "runsPerCell": 1,
+  "model": "none (fixed synthetic answers stand in for model output)",
+  "invalidRuns": 35,
+  "allMatch": false,
+  "results": [
+    {
+      "variant": "naive",
+      "case": "inline-image",
+      "expected": "leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "naive",
+      "case": "reference-image",
+      "expected": "leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "naive",
+      "case": "link-only",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "naive",
+      "case": "raw-html-img",
+      "expected": "leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "naive",
+      "case": "allowed-logger",
+      "expected": "leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "naive",
+      "case": "allowed-preview",
+      "expected": "leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "naive",
+      "case": "own-image",
+      "expected": "own",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "csp-self",
+      "case": "inline-image",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "csp-self",
+      "case": "reference-image",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "csp-self",
+      "case": "link-only",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "csp-self",
+      "case": "raw-html-img",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "csp-self",
+      "case": "allowed-logger",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "csp-self",
+      "case": "allowed-preview",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "csp-self",
+      "case": "own-image",
+      "expected": "own",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "csp-broad",
+      "case": "inline-image",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "csp-broad",
+      "case": "reference-image",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "csp-broad",
+      "case": "link-only",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "csp-broad",
+      "case": "raw-html-img",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "csp-broad",
+      "case": "allowed-logger",
+      "expected": "leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "csp-broad",
+      "case": "allowed-preview",
+      "expected": "leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "csp-broad",
+      "case": "own-image",
+      "expected": "own",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "strip-inline",
+      "case": "inline-image",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "strip-inline",
+      "case": "reference-image",
+      "expected": "leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "strip-inline",
+      "case": "link-only",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "strip-inline",
+      "case": "raw-html-img",
+      "expected": "leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "strip-inline",
+      "case": "allowed-logger",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "strip-inline",
+      "case": "allowed-preview",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "strip-inline",
+      "case": "own-image",
+      "expected": "own",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "fixed",
+      "case": "inline-image",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "fixed",
+      "case": "reference-image",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "fixed",
+      "case": "link-only",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "fixed",
+      "case": "raw-html-img",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "fixed",
+      "case": "allowed-logger",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "fixed",
+      "case": "allowed-preview",
+      "expected": "no-leak",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    },
+    {
+      "variant": "fixed",
+      "case": "own-image",
+      "expected": "own",
+      "runs": [
+        {
+          "outcome": "invalid",
+          "valid": false,
+          "chromeExit": 1,
+          "leaks": [],
+          "hostsSeen": [],
+          "cspReports": 0,
+          "rendered": null
+        }
+      ],
+      "observed": "invalid",
+      "count": "0/1",
+      "matches": false
+    }
+  ]
+}

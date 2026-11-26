@@ -1,0 +1,10 @@
+torch-2.10.0 load_like_old_code run=1 exit=0 | PASS: control loaded, canary opened, no marker (loader raised UnpicklingError).
+torch-2.10.0 load_like_old_code run=2 exit=0 | PASS: control loaded, canary opened, no marker (loader raised UnpicklingError).
+torch-2.10.0 load_like_old_code run=3 exit=0 | PASS: control loaded, canary opened, no marker (loader raised UnpicklingError).
+torch-2.10.0 load_like_old_code run=4 exit=0 | PASS: control loaded, canary opened, no marker (loader raised UnpicklingError).
+torch-2.10.0 load_like_old_code run=5 exit=0 | PASS: control loaded, canary opened, no marker (loader raised UnpicklingError).
+torch-2.10.0 load_strict run=1 exit=0 | PASS: control loaded, canary opened, no marker (loader raised UnpicklingError).
+torch-2.10.0 load_strict run=2 exit=0 | PASS: control loaded, canary opened, no marker (loader raised UnpicklingError).
+torch-2.10.0 load_strict run=3 exit=0 | PASS: control loaded, canary opened, no marker (loader raised UnpicklingError).
+torch-2.10.0 load_strict run=4 exit=0 | PASS: control loaded, canary opened, no marker (loader raised UnpicklingError).
+torch-2.10.0 load_strict run=5 exit=0 | PASS: control loaded, canary opened, no marker (loader raised UnpicklingError).

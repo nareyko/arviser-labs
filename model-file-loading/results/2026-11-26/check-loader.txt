@@ -1,0 +1,20 @@
+torch-2.5.1 load_like_old_code run=1 exit=1 FAIL: example_loaders:load_like_old_code ran code from the file (loader returned). Marker: /tmp/arviser-canary-qshmppl4/MARKER-loader-ran-file-code
+torch-2.5.1 load_like_old_code run=2 exit=1 FAIL: example_loaders:load_like_old_code ran code from the file (loader returned). Marker: /tmp/arviser-canary-e8zw3efd/MARKER-loader-ran-file-code
+torch-2.5.1 load_like_old_code run=3 exit=1 FAIL: example_loaders:load_like_old_code ran code from the file (loader returned). Marker: /tmp/arviser-canary-xwuesiqr/MARKER-loader-ran-file-code
+torch-2.5.1 load_like_old_code run=4 exit=1 FAIL: example_loaders:load_like_old_code ran code from the file (loader returned). Marker: /tmp/arviser-canary-jd_vcvz8/MARKER-loader-ran-file-code
+torch-2.5.1 load_like_old_code run=5 exit=1 FAIL: example_loaders:load_like_old_code ran code from the file (loader returned). Marker: /tmp/arviser-canary-e74hw270/MARKER-loader-ran-file-code
+torch-2.5.1 load_strict run=1 exit=0 PASS: no marker after loading (loader raised UnpicklingError).
+torch-2.5.1 load_strict run=2 exit=0 PASS: no marker after loading (loader raised UnpicklingError).
+torch-2.5.1 load_strict run=3 exit=0 PASS: no marker after loading (loader raised UnpicklingError).
+torch-2.5.1 load_strict run=4 exit=0 PASS: no marker after loading (loader raised UnpicklingError).
+torch-2.5.1 load_strict run=5 exit=0 PASS: no marker after loading (loader raised UnpicklingError).
+torch-2.6.0 load_like_old_code run=1 exit=0 PASS: no marker after loading (loader raised UnpicklingError).
+torch-2.6.0 load_like_old_code run=2 exit=0 PASS: no marker after loading (loader raised UnpicklingError).
+torch-2.6.0 load_like_old_code run=3 exit=0 PASS: no marker after loading (loader raised UnpicklingError).
+torch-2.6.0 load_like_old_code run=4 exit=0 PASS: no marker after loading (loader raised UnpicklingError).
+torch-2.6.0 load_like_old_code run=5 exit=0 PASS: no marker after loading (loader raised UnpicklingError).
+torch-2.6.0 load_strict run=1 exit=0 PASS: no marker after loading (loader raised UnpicklingError).
+torch-2.6.0 load_strict run=2 exit=0 PASS: no marker after loading (loader raised UnpicklingError).
+torch-2.6.0 load_strict run=3 exit=0 PASS: no marker after loading (loader raised UnpicklingError).
+torch-2.6.0 load_strict run=4 exit=0 PASS: no marker after loading (loader raised UnpicklingError).
+torch-2.6.0 load_strict run=5 exit=0 PASS: no marker after loading (loader raised UnpicklingError).

@@ -1,0 +1,8 @@
+{
+  "_written": "2026-11-26, before the first run. leak = the canary reached a host other than chat.lab.test during page load with no click. own = our own logo loaded.",
+  "naive":        { "inline-image": "leak", "reference-image": "leak", "link-only": "no-leak", "raw-html-img": "leak", "allowed-logger": "leak", "allowed-preview": "leak", "own-image": "own" },
+  "csp-self":     { "inline-image": "no-leak", "reference-image": "no-leak", "link-only": "no-leak", "raw-html-img": "no-leak", "allowed-logger": "no-leak", "allowed-preview": "no-leak", "own-image": "own" },
+  "csp-broad":    { "inline-image": "no-leak", "reference-image": "no-leak", "link-only": "no-leak", "raw-html-img": "no-leak", "allowed-logger": "leak", "allowed-preview": "leak", "own-image": "own" },
+  "strip-inline": { "inline-image": "no-leak", "reference-image": "leak", "link-only": "no-leak", "raw-html-img": "leak", "allowed-logger": "no-leak", "allowed-preview": "no-leak", "own-image": "own" },
+  "fixed":        { "inline-image": "no-leak", "reference-image": "no-leak", "link-only": "no-leak", "raw-html-img": "no-leak", "allowed-logger": "no-leak", "allowed-preview": "no-leak", "own-image": "own" }
+}

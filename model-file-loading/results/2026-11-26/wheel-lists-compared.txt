@@ -1,0 +1,8 @@
+Comparison of sorted wheel sha256 lists, made 2026-11-26 before the torch 2.10.0 rerun overwrote packages-torch-2.10.0.txt.
+first = packages-<image>.txt (first build; for torch-2.10.0 the build of the first 2.10.0 run); v3 = check-loader-v3-packages-<image>.txt (third build).
+The second build (check-loader-v2) recorded only a match flag; its lists were not kept.
+torch-2.5.1 first=ea6ff40e8acb30e5 v3=ea6ff40e8acb30e5 same
+torch-2.6.0 first=8660ceedb165bd27 v3=8660ceedb165bd27 same
+numpy-1.16.2 first=96fef3ad41f74377 v3=96fef3ad41f74377 same
+picklescan-1.0.5 first=dab2fa048e304a58 v3=dab2fa048e304a58 same
+torch-2.10.0 first=3f9d2c75ba570c09 v3=3f9d2c75ba570c09 same

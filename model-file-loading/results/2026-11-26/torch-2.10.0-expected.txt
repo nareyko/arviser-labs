@@ -1,0 +1,6 @@
+torch-default no-marker
+torch-weights-only-true no-marker
+torch-weights-only-false marker
+torch-benign-default no-marker
+safetensors-benign no-marker
+torch-default+TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD=1 marker

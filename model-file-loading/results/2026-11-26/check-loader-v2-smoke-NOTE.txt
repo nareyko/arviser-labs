@@ -1,0 +1,1 @@
+Note: in this one-run smoke test the picklescan-1.0.5 row exited 2 because Python could not read the mounted src/ (host file permissions), not because of the missing torch. The row matched the expected code for the wrong reason. Fixed by making src/ world-readable before the recorded run.

@@ -1,0 +1,5 @@
+{
+  "name": "canary-runner",
+  "private": true,
+  "dependencies": { "promptfoo": "0.125.1" }
+}

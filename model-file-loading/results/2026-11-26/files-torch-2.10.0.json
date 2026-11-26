@@ -1,0 +1,1 @@
+{"written_with_torch": "2.10.0+cpu", "sha256": {"canary.pt": "3ea2d594ad50781a9545267ca3ec39db54c55b7c3808150d3f70771a5ce74992", "benign.pt": "9d5a47bfa245b6975b65123dadd4e0c7e100a66be7186a9e304cdd21067f81df", "benign.safetensors": "7d99890a1f7ce1f30d9685a78f220fb3c1499dd7fb5018c1be5472723307c3fd"}}

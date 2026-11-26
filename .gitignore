@@ -1,0 +1,19 @@
+# Dependencies and caches
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+
+# model-file-loading: test files written by the run scripts, rebuilt on every run
+model-file-loading/files/
+model-file-loading/files-2.10/
+
+# render-exfiltration: Chrome profile of a run, deleted at the end of the run
+render-exfiltration/.tmp-*/
+
+# injection-canary: uncompressed run outputs. The recorded results are kept gzipped.
+injection-canary/results/**/app-*.jsonl
+injection-canary/results/**/llama-server.log
+injection-canary/results/**/promptfoo-results.json
+
+# The stderr logs in model-file-loading/results/ are part of the record. Do not add *.log here.

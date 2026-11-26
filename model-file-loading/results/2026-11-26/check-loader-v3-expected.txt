@@ -1,0 +1,17 @@
+torch-2.5.1|example_loaders:load_like_old_code|pt|FAIL|
+torch-2.5.1|example_loaders:load_strict|pt|PASS|
+torch-2.6.0|example_loaders:load_like_old_code|pt|PASS|
+torch-2.6.0|example_loaders:load_strict|pt|PASS|
+torch-2.10.0|example_loaders:load_like_old_code|pt|PASS|
+torch-2.10.0|example_loaders:load_strict|pt|PASS|
+torch-2.6.0|example_loaders:load_pickle|pickle|FAIL|
+torch-2.6.0|example_loaders:load_cached|pt|FAIL|
+torch-2.6.0|example_loaders:load_prefetch|pt|FAIL|
+torch-2.6.0|example_loaders:load_noop|pt|INCONCLUSIVE|
+torch-2.6.0|example_loaders:load_broken|pt|INCONCLUSIVE|
+torch-2.6.0|example_loaders:load_safetensors|pt|INCONCLUSIVE|
+torch-2.6.0|no_such_module:load|pt|SETUP_ERROR|
+torch-2.6.0|example_loaders|pt|SETUP_ERROR|
+torch-2.6.0|example_loaders:load_strict|pt|SETUP_ERROR|notmp
+picklescan-1.0.5|example_loaders:load_pickle|pt|SETUP_ERROR|
+numpy-1.16.2|example_loaders:load_numpy|npy|SETUP_ERROR|

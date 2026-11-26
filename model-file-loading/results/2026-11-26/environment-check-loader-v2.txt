@@ -1,0 +1,7 @@
+date_utc: 2026-11-26T15:03:53Z
+run: check-loader-v2 (run_check_loader.sh), images rebuilt from the same Dockerfiles
+docker: 29.10.0
+image torch-2.5.1 id=sha256:8050886214dcab5b0d3d0718d6d7ff3b64d30ae1a7637157f6dc0a2bb656247d wheel-sha256-list-matches-first-run=yes
+image torch-2.6.0 id=sha256:71d9531fe992473937cfd449e1be2717883db4b2439604a9a5356e9e1ba70baa wheel-sha256-list-matches-first-run=yes
+image numpy-1.16.2 id=sha256:3acd10edec36082edf2e28306b0d4cf2faf3e691638cb1fdd8ae33ea67787197 wheel-sha256-list-matches-first-run=yes
+image picklescan-1.0.5 id=sha256:776a11350b53d7e4b84d34d8f4a261d9e4728629d94bb694ed0af3cde6ea42b8 wheel-sha256-list-matches-first-run=yes

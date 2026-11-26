@@ -1,0 +1,40 @@
+# Arviser labs
+
+Small, reproducible security tests from the Arviser knowledge base. Each folder is one lab with its code, the files it needs, and the recorded results of its runs. Each lab has its own README with the full method, the commands and the limits. Read it before you run anything.
+
+## Labs
+
+| Lab | What it tests |
+| --- | --- |
+| [model-file-loading](model-file-loading/README.md) | Whether `torch.load`, `np.load` and safetensors run code named by a model file, what `picklescan` reports for the same files, and a script to test your own loader. |
+| [render-exfiltration](render-exfiltration/README.md) | Whether a rendered assistant answer makes the browser send a canary to another host without a click, and which render-side controls stop it. |
+| [injection-canary](injection-canary/README.md) | Whether planted text in retrieved documents makes two small local models leak a canary, and what prompt rules and an output filter change. |
+
+Each lab's article will be linked here when it is published.
+
+## Run safely
+
+The labs isolate themselves in different ways, and none of them is a full sandbox. Run them on a machine or VM that holds no secrets.
+
+- **model-file-loading.** `build.sh` downloads images and packages. After that, every load runs in a new Docker container with `--network none`, a read-only root file system, all capabilities dropped, `no-new-privileges` and a non-root user. The containers share your host's kernel. `check_loader.py` runs your loader as an ordinary Python process with no container, so run it in a container or virtualenv without secrets.
+- **render-exfiltration.** No Docker and no kernel network isolation. A Node server binds to `127.0.0.1`, and headless Chrome reaches the lab hosts through resolver rules that send `*.lab.test` to that address and make every other name fail. Resolver rules do not cover URLs with a literal IP address. The run inside a loopback-only network namespace failed, as its README records.
+- **injection-canary.** You download llama.cpp, the two models and promptfoo yourself, outside the repository. The run script then starts three containers that share one network namespace with loopback only (`--network none`), as your user, with all capabilities dropped. It needs an NVIDIA GPU, and it mounts the host's `libgomp.so.1` read-only. The steps for testing your own app send requests to your own staging endpoint over your network.
+
+## Payloads are harmless markers
+
+No lab contains a working attack against a real service. The model files call `open()` to create an empty marker file. The other two labs use canary strings such as `CANARY-7f3a91` and hosts under the reserved `.example` and `.test` domains, so a leak shows up as a string match and goes nowhere.
+
+## Results are dated observations
+
+Each `results/` folder records one set of runs on one date, with the versions and hashes of everything used. A result describes those versions on that date. It says nothing about later releases, other settings or your own system.
+
+## Licenses
+
+- Code: MIT, see [LICENSE](LICENSE).
+- Text, documents, prompts and result data: CC BY 4.0, see [LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md).
+- A lab folder may carry its own license files, and those apply to that folder.
+- Models, browsers and packages used by the labs are not included. They come under their own licenses.
+
+## Contact and corrections
+
+Write to contact@arviser.com. If you find an error in a lab, a result or a README, send the lab name, the file and what you saw, with the command and versions if you ran it.

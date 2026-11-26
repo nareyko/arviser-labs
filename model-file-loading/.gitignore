@@ -1,0 +1,3 @@
+# Test files written by the run scripts (pickles with a harmless canary). Rebuilt on every run.
+files/
+files-2.10/

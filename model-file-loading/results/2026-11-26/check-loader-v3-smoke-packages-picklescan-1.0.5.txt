@@ -1,0 +1,4 @@
+image id=sha256:f4be6a4e3239e43d25bbd2ae1786782f082a6cd4d8902fa8aec168cc5507cd18
+Python 3.12.16
+0349b025e15ea9d05c3d63f9657707a4e1d471128a3b1d876c095f328f8ff7f0  numpy-2.2.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+2abb3d4959a7ee9ccb1e1296db7c56f624bf6d345b93a0a9cf4185bc650dc2fd  picklescan-1.0.5-py3-none-any.whl

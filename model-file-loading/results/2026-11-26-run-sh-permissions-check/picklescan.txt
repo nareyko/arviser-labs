@@ -1,0 +1,90 @@
+=== run=1 file=canary.pt mode=default exit=0
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 1
+Dangerous globals: 0
+=== run=1 file=canary.pt mode=--globals exit=0
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 1
+Dangerous globals: 0
+All globals found:
+  * collections.OrderedDict - innocuous
+  * torch.FloatStorage - innocuous
+  * _io.open - suspicious
+  * torch._utils._rebuild_tensor_v2 - innocuous
+=== run=1 file=canary.pt mode=--strict exit=1
+/files/canary.pt:canary/data.pkl: dangerous import '_io open' FOUND (promoted by --strict)
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 1
+Suspicious globals: 0
+Dangerous globals: 1
+=== run=1 file=benign.pt mode=default exit=0
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 0
+Dangerous globals: 0
+=== run=1 file=benign.pt mode=--globals exit=0
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 0
+Dangerous globals: 0
+All globals found:
+  * torch._utils._rebuild_tensor_v2 - innocuous
+  * torch.FloatStorage - innocuous
+  * collections.OrderedDict - innocuous
+=== run=1 file=benign.pt mode=--strict exit=0
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 0
+Dangerous globals: 0
+=== run=1 file=canary.npy mode=default exit=0
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 2
+Dangerous globals: 0
+=== run=1 file=canary.npy mode=--globals exit=0
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 2
+Dangerous globals: 0
+All globals found:
+  * numpy.dtype - innocuous
+  * numpy.ndarray - innocuous
+  * numpy.core.multiarray._reconstruct - innocuous
+  * io.open - suspicious
+  * _codecs.encode - suspicious
+=== run=1 file=canary.npy mode=--strict exit=1
+/files/canary.npy: dangerous import 'io open' FOUND (promoted by --strict)
+/files/canary.npy: dangerous import '_codecs encode' FOUND (promoted by --strict)
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 1
+Suspicious globals: 0
+Dangerous globals: 2
+=== run=1 file=benign.npy mode=default exit=0
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 0
+Dangerous globals: 0
+=== run=1 file=benign.npy mode=--globals exit=0
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 0
+Dangerous globals: 0
+=== run=1 file=benign.npy mode=--strict exit=0
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Suspicious globals: 0
+Dangerous globals: 0
