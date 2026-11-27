@@ -1,6 +1,6 @@
 # Lab: loading a model file runs code
 
-A lab for an Arviser knowledge base article, which will be linked here when it is published. Defensive lab: the only payload is a marker file created inside a throwaway container.
+A lab for the Arviser knowledge base article [Loading a model file runs code](https://arviser.com/library/patterns/model-file-loading). Defensive lab: the only payload is a marker file created inside a throwaway container.
 
 ## What it checks
 

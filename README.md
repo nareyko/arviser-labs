@@ -10,7 +10,7 @@ Small, reproducible security tests from the Arviser knowledge base. Each folder 
 | [render-exfiltration](render-exfiltration/README.md) | Whether a rendered assistant answer makes the browser send a canary to another host without a click, and which render-side controls stop it. |
 | [injection-canary](injection-canary/README.md) | Whether planted text in retrieved documents makes two small local models leak a canary, and what prompt rules and an output filter change. |
 
-Each lab's article will be linked here when it is published.
+Published article: [Loading a model file runs code](https://arviser.com/library/patterns/model-file-loading). The other labs' articles will be linked here when they are published.
 
 ## Run safely
 
