@@ -1,0 +1,1 @@
+"none" privileged=false capdrop=["ALL"] secopt=["no-new-privileges"] user=1000:1000

@@ -1,0 +1,2 @@
+Available devices:
+  CUDA0: NVIDIA GeForce RTX 5090 Laptop GPU (23981 MiB, 10918 MiB free)

@@ -1,0 +1,1 @@
+"container:a4ee4d5f93dbe566dde9e344d197811a3f97d21b1a24e4bebdad460a4798c162" privileged=false capdrop=["ALL"] secopt=["no-new-privileges"] user=1000:1000
