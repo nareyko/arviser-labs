@@ -1,5 +1,7 @@
 # db-mcp-read-only (version 3)
 
+The knowledge-base page: [A database tool's read-only mode that still lets writes through](https://arviser.com/library/patterns/read-only-mode-that-writes).
+
 Lab for the Arviser knowledge-base page "A database tool's read-only mode that still lets writes through".
 
 ## What it does, and does not

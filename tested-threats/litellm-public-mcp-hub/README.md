@@ -1,6 +1,6 @@
 # Lab: LiteLLM `/public/mcp_hub` without credentials, six versions
 
-Record: [GHSA-28j3-9x3h-556f](https://github.com/BerriAI/litellm/security/advisories/GHSA-28j3-9x3h-556f) (LiteLLM repository advisory, 2026-11-23, medium, no CVE), affected `>= 1.81.9, < 1.89.0`, patched 1.89.0. The knowledge-base page will be linked here when it is published.
+Record: [GHSA-28j3-9x3h-556f](https://github.com/BerriAI/litellm/security/advisories/GHSA-28j3-9x3h-556f) (LiteLLM repository advisory, 2026-11-23, medium, no CVE), affected `>= 1.81.9, < 1.89.0`, patched 1.89.0. The knowledge-base page: [LiteLLM /public/mcp_hub (GHSA-28j3-9x3h-556f): tested on six versions, and a check for your instance](https://arviser.com/library/tests/litellm-public-mcp-hub-ghsa-28j3).
 
 ## The check for your own instance
 

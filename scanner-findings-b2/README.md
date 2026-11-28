@@ -2,7 +2,7 @@
 
 Lab for two pages of the knowledge-base family "Scanner findings, explained for the team that received them": Nessus 51192 "SSL Certificate Cannot Be Trusted" (with the related Nessus, nuclei, testssl.sh and Burp IDs) and server version disclosure (ZAP 10036, 10037, 10061, Nessus 10107, 48204, 106375, 88099, nuclei detection templates). Vulnerable and fixed variants on nginx, Apache httpd and Node.js, negative cases that a test must not pass, two shell tests, and three scanners (testssl.sh, nuclei, ZAP baseline).
 
-Status: lab for two arviser.com knowledge-base pages on scanner findings; the pages will be linked here when they are published. Licence: MIT (`LICENSE`). Tool output inside `results/` keeps its own licence, listed in `results/NOTICE.md` with the licence texts in `results/LICENSES/`.
+Pages that use this lab: [SSL Certificate Cannot Be Trusted (Nessus 51192): is it real, how to fix it, what to tell the customer](https://arviser.com/library/findings/ssl-certificate-cannot-be-trusted), [Server version disclosure (Server, X-Powered-By): is it real, how to fix it, what to tell the customer](https://arviser.com/library/findings/server-version-disclosure). Licence: MIT (`LICENSE`). Tool output inside `results/` keeps its own licence, listed in `results/NOTICE.md` with the licence texts in `results/LICENSES/`.
 
 ## What is here
 
