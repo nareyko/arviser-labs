@@ -1,0 +1,7 @@
+cell: control/other-json-list
+run: 1
+utc: 2026-11-28T09:58:08Z
+$ sh check-litellm-public-mcp-hub.sh http://ctl-nginx:9007
+info: asked GET http://ctl-nginx:9007/public/mcp_hub with no credentials
+NOT TESTED: HTTP 200 list without MCP server entries. This may not be LiteLLM
+exit: 2

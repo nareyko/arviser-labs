@@ -1,0 +1,16 @@
+date_utc: 2026-11-28T09:57:39Z
+docker: 29.10.0
+kernel: 7.0.0-43-generic
+runs_per_cell: 1
+versions: 1.81.8 1.81.9 1.82.0 1.88.6 1.89.0 1.111.0
+expected.json sha256: 592ae78c4488977a065cb549ab56181ef4938f4a915e85aebbf22f55781eb920
+EXPECTED.md sha256: ccf9c3058586966e1c816b6c63259beabf46b872ba5b18f512aae7dd8bd3f478
+check script sha256: 17611c3997e2d74146b74706257c7fc19cf6e3657f07334d9fa691d4ceecc4e0
+confirm script sha256: c8de3b7b1db97b29febde31c3c9cf5449fb4c719ba987c21f7b35812a4f7f3a0
+config default.yaml sha256: 4e46256ae67a2e749866c8aad23159b4e72b6a8808a873c234e3b15c3f59c0b5
+config flag-false.yaml sha256: e1040866bbecccab7ed5149e44f3f7dc6881192355df6443630c7c2a6fb1b47e
+config flag-true.yaml sha256: fa3ae031b3e64d25d1eca71a9b917a99d51bb39f2a55e4f94ad5844e98da58ff
+config legacy-hub.yaml sha256: 1a799ae18193b30cb6939741d30fd54558f76ac8d6e9dfea9c7e62d89243980b
+run-lab.sh sha256: c744a40de32dc8d5d04aa45867db35433efede3db6ad8aa5674822a349e57fa9
+harness lib.sh sha256: 2192bc386d831d5892ea6bda6f4609ec16c3464f4e3eed2b134a4d6cd476d141
+network: arviser-litellm-public-mcp-hub-net internal=true

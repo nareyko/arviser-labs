@@ -1,0 +1,7 @@
+cell: control/all-404
+run: 1
+utc: 2026-11-28T09:57:59Z
+$ sh check-litellm-public-mcp-hub.sh http://ctl-nginx:9002
+info: asked GET http://ctl-nginx:9002/public/mcp_hub with no credentials
+NOT TESTED: HTTP 404 from http://ctl-nginx:9002/public/mcp_hub. Not an answer this check can attribute to LiteLLM.
+exit: 2

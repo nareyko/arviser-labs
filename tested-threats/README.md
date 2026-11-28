@@ -1,0 +1,12 @@
+# Tested threats
+
+Labs for one record or failure class each, run in our own containers in several versions and setups, with a check a team can run on its own system. Each lab has its own README with the method, the commands and the limits.
+
+| Path | What it is |
+| --- | --- |
+| [`harness/lib.sh`](harness/lib.sh) | Shared helpers: internal Docker network, safe `docker run` flags, pulls by digest only, cleanup that removes only what the run pulled, disk preflight, hash lists |
+| [`litellm-public-mcp-hub/`](litellm-public-mcp-hub/README.md) | LiteLLM `/public/mcp_hub` without credentials (GHSA-28j3-9x3h-556f) in six versions and four setups, and a check for your own instance |
+
+Rules for every lab here: expected results written and hashed before the first product container starts; positive, negative and not-testable controls; tests fail closed; no published ports, nothing privileged, no real secrets; images by digest; at least three runs per cell, each in a fresh container; raw output kept with a `SHA256SUMS` per run.
+
+Code: MIT (`LICENSE`). Results and README files: CC BY 4.0.

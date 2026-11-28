@@ -1,0 +1,6 @@
+cell: control/unknown-host
+run: 1
+utc: 2026-11-28T09:58:05Z
+$ sh check-litellm-public-mcp-hub.sh http://no-such-host.lab.invalid:4000
+NOT TESTED: no HTTP answer from http://no-such-host.lab.invalid:4000/public/mcp_hub (curl exit 6)
+exit: 2

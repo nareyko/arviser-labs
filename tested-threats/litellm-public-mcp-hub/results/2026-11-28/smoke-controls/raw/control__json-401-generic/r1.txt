@@ -1,0 +1,8 @@
+cell: control/json-401-generic
+run: 1
+utc: 2026-11-28T09:58:09Z
+$ sh check-litellm-public-mcp-hub.sh http://ctl-nginx:9008
+info: asked GET http://ctl-nginx:9008/public/mcp_hub with no credentials
+BLOCKED: HTTP 401 without LiteLLM's own error. Something in front refused this path.
+This protects only this network path. Run the check again from inside the network.
+exit: 3

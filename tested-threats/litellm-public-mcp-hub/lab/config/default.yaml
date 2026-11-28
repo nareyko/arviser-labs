@@ -1,0 +1,16 @@
+# Lab config, setup "default". Synthetic only: the model and the MCP server point
+# to host names that do not resolve (.lab.invalid); nothing is ever called.
+# The master key comes from LITELLM_MASTER_KEY, generated per run.
+model_list:
+  - model_name: lab-model
+    litellm_params:
+      model: openai/lab-model
+      api_base: http://mock-upstream.lab.invalid/v1
+      api_key: sk-lab-synthetic-not-a-key
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY
+mcp_servers:
+  lab_internal_tools:
+    url: http://mcp-marker.lab.invalid/mcp
+    transport: http
+    description: synthetic lab MCP server

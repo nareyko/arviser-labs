@@ -1,0 +1,40 @@
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+
+#------------------------------------------------------------#
+#                                                            #
+#         'The worst thing about this product is...'          #
+#        https://github.com/BerriAI/litellm/issues/new        #
+#                                                            #
+#------------------------------------------------------------#
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+Give Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new
+
+
+10:15:52 - LiteLLM Proxy:WARNING: login_throttle.py:126 - trusted_proxy_ranges is not set or not a valid list of ranges, so failed Admin UI sign-in attempts are limited per source address and username only. Set it to the address ranges of the proxies in front of LiteLLM, or to an empty list when clients connect directly, to also limit each source address across usernames.
+LiteLLM: Proxy initialized with Config, Set models:
+    lab-model
+10:15:53 - LiteLLM Proxy:WARNING: proxy_server.py:2053 - gc.freeze pinned 1925278 startup objects
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:4000 (Press CTRL+C to quit)
+10:15:53 - LiteLLM:WARNING: mcp_server_manager.py:5880 - Error listing tools from lab_internal_tools: ConnectError
+10:15:53 - LiteLLM:WARNING: mcp_server_manager.py:7474 - Failed to get tools from server lab_internal_tools during tool name mapping initialization: Listing tools from MCP server 'lab_internal_tools' failed
+INFO:     172.20.0.5:52786 - "GET /health/liveliness HTTP/1.1" 200 OK
+INFO:     172.20.0.5:52790 - "GET /public/mcp_hub HTTP/1.1" 200 OK
+INFO:     172.20.0.5:52794 - "GET /health/liveliness HTTP/1.1" 200 OK
+10:15:58 - LiteLLM Proxy.stdout:WARNING: auth_exception_handler.py:241 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - Authentication Error, No api key passed in.
+Requester IP Address:172.20.0.5
+INFO:     172.20.0.5:52806 - "GET /v1/models HTTP/1.1" 401 Unauthorized
+INFO:     172.20.0.5:52818 - "GET /public/mcp_hub HTTP/1.1" 200 OK

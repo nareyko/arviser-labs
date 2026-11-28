@@ -1,0 +1,7 @@
+cell: control/empty-list-not-litellm
+run: 3
+utc: 2026-11-28T10:10:14Z
+$ sh check-litellm-public-mcp-hub.sh http://ctl-nginx:9006
+info: asked GET http://ctl-nginx:9006/public/mcp_hub with no credentials
+NOT TESTED: empty list, but /health/liveliness did not answer like LiteLLM
+exit: 2

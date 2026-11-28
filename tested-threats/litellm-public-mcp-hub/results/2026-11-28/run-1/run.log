@@ -1,0 +1,104 @@
+10:09:26Z preflight: docker root /var/lib/docker, free 150 GB, budget 8 GB
+10:09:26Z image present before this run, will not remove: curlimages/curl@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93
+10:09:26Z image present before this run, will not remove: nginx@sha256:755983e0e0e568e4c86297cc91485d7a6f9fb73e42d8a19cdba3eac9e8b8cfc9
+10:09:27Z image present before this run, will not remove: alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+10:09:46Z control/hung-port r1 exit 2
+10:09:47Z control/catchall-200 r1 exit 2
+10:09:47Z control/all-404 r1 exit 2
+10:09:52Z control/unknown-host r1 exit 2
+10:09:53Z control/waf-403 r1 exit 3
+10:09:53Z control/fake-exposed r1 exit 1
+10:09:54Z control/redirect-301 r1 exit 2
+10:09:54Z control/empty-list-not-litellm r1 exit 2
+10:09:55Z control/other-json-list r1 exit 2
+10:09:55Z control/json-401-generic r1 exit 3
+10:09:55Z control/no-url r1 exit 2
+10:09:56Z control/hung-port r2 exit 2
+10:09:56Z control/catchall-200 r2 exit 2
+10:09:57Z control/all-404 r2 exit 2
+10:10:02Z control/unknown-host r2 exit 2
+10:10:02Z control/waf-403 r2 exit 3
+10:10:03Z control/fake-exposed r2 exit 1
+10:10:04Z control/redirect-301 r2 exit 2
+10:10:04Z control/empty-list-not-litellm r2 exit 2
+10:10:04Z control/other-json-list r2 exit 2
+10:10:05Z control/json-401-generic r2 exit 3
+10:10:05Z control/no-url r2 exit 2
+10:10:06Z control/hung-port r3 exit 2
+10:10:06Z control/catchall-200 r3 exit 2
+10:10:07Z control/all-404 r3 exit 2
+10:10:12Z control/unknown-host r3 exit 2
+10:10:12Z control/waf-403 r3 exit 3
+10:10:13Z control/fake-exposed r3 exit 1
+10:10:13Z control/redirect-301 r3 exit 2
+10:10:14Z control/empty-list-not-litellm r3 exit 2
+10:10:14Z control/other-json-list r3 exit 2
+10:10:14Z control/json-401-generic r3 exit 3
+10:10:15Z control/no-url r3 exit 2
+10:10:16Z disk: 150G free; docker images Images 22.82GB
+10:10:38Z pulled: ghcr.io/berriai/litellm@sha256:1bbdf663b364b2450fb3be2be5216f89594b5f3b482bb07d03f1d473889f8f49 (1760086669 bytes)
+10:10:43Z direct/1.81.8/default r1 exit 0
+10:10:44Z direct/1.81.8/flag-true r1 exit 0
+10:10:49Z direct/1.81.8/default r2 exit 0
+10:10:50Z direct/1.81.8/flag-true r2 exit 0
+10:10:55Z direct/1.81.8/default r3 exit 0
+10:10:55Z direct/1.81.8/flag-true r3 exit 0
+10:10:56Z removed our image ghcr.io/berriai/litellm@sha256:1bbdf663b364b2450fb3be2be5216f89594b5f3b482bb07d03f1d473889f8f49
+10:10:57Z disk: 150G free; docker images Images 22.82GB
+10:10:58Z disk: 150G free; docker images Images 22.82GB
+10:11:28Z pulled: ghcr.io/berriai/litellm@sha256:820ff6e8d4c32e9038d74824a571660f1bce3be0cf82b9c3ccd3b3079d4b6253 (1868169739 bytes)
+10:11:35Z direct/1.81.9/default r1 exit 0
+10:11:36Z direct/1.81.9/flag-true r1 exit 1
+10:11:42Z direct/1.81.9/default r2 exit 0
+10:11:44Z direct/1.81.9/flag-true r2 exit 1
+10:11:49Z direct/1.81.9/default r3 exit 0
+10:11:51Z direct/1.81.9/flag-true r3 exit 1
+10:11:52Z removed our image ghcr.io/berriai/litellm@sha256:820ff6e8d4c32e9038d74824a571660f1bce3be0cf82b9c3ccd3b3079d4b6253
+10:11:53Z disk: 150G free; docker images Images 22.82GB
+10:11:54Z disk: 150G free; docker images Images 22.82GB
+10:12:16Z pulled: ghcr.io/berriai/litellm@sha256:67b98fe6dd73bb2fe4cfdedde0f1a50edb852e7ad005cf5abe54898d58cec27b (1889717709 bytes)
+10:12:22Z direct/1.82.0/default r1 exit 1
+10:12:23Z direct/1.82.0/flag-false r1 exit 0
+10:12:29Z direct/1.82.0/default r2 exit 1
+10:12:31Z direct/1.82.0/flag-false r2 exit 0
+10:12:36Z direct/1.82.0/default r3 exit 1
+10:12:38Z direct/1.82.0/flag-false r3 exit 0
+10:12:39Z removed our image ghcr.io/berriai/litellm@sha256:67b98fe6dd73bb2fe4cfdedde0f1a50edb852e7ad005cf5abe54898d58cec27b
+10:12:40Z disk: 149G free; docker images Images 22.82GB
+10:12:41Z disk: 149G free; docker images Images 22.82GB
+10:13:02Z pulled: ghcr.io/berriai/litellm@sha256:eec53478efc4f22a1f2c82a39549d82a1d83912a1f6dc2e2e740c20cc9c8b988 (1189262947 bytes)
+10:13:13Z direct/1.88.6/default r1 exit 1
+10:13:15Z direct/1.88.6/flag-false r1 exit 0
+10:13:28Z direct/1.88.6/default r2 exit 1
+10:13:29Z direct/1.88.6/flag-false r2 exit 0
+10:13:42Z direct/1.88.6/default r3 exit 1
+10:13:43Z direct/1.88.6/flag-false r3 exit 0
+10:13:44Z removed our image ghcr.io/berriai/litellm@sha256:eec53478efc4f22a1f2c82a39549d82a1d83912a1f6dc2e2e740c20cc9c8b988
+10:13:45Z disk: 149G free; docker images Images 22.82GB
+10:13:46Z disk: 149G free; docker images Images 22.82GB
+10:14:01Z pulled: ghcr.io/berriai/litellm@sha256:85d3847054b764e627385961d2d7abf28de39f8e590de031cfd652394b995811 (1213811002 bytes)
+10:14:15Z direct/1.89.0/default r1 exit 0
+10:14:16Z direct/1.89.0/flag-true r1 exit 0
+10:14:18Z direct/1.89.0/legacy-hub r1 exit 1
+10:14:31Z direct/1.89.0/default r2 exit 0
+10:14:33Z direct/1.89.0/flag-true r2 exit 0
+10:14:34Z direct/1.89.0/legacy-hub r2 exit 1
+10:14:48Z direct/1.89.0/default r3 exit 0
+10:14:49Z direct/1.89.0/flag-true r3 exit 0
+10:14:51Z direct/1.89.0/legacy-hub r3 exit 1
+10:14:52Z removed our image ghcr.io/berriai/litellm@sha256:85d3847054b764e627385961d2d7abf28de39f8e590de031cfd652394b995811
+10:14:53Z disk: 149G free; docker images Images 22.82GB
+10:14:54Z disk: 149G free; docker images Images 22.82GB
+10:15:23Z pulled: ghcr.io/berriai/litellm@sha256:d9c2689fc98980a5e0fc5887e36a6111c02ac8cf94356adadf58ebf91fa996b3 (2286451105 bytes)
+10:15:37Z direct/1.111.0/default r1 exit 0
+10:15:39Z direct/1.111.0/flag-true r1 exit 0
+10:15:40Z direct/1.111.0/legacy-hub r1 exit 1
+10:15:57Z direct/1.111.0/default r2 exit 0
+10:15:58Z direct/1.111.0/flag-true r2 exit 0
+10:15:59Z direct/1.111.0/legacy-hub r2 exit 1
+10:16:16Z direct/1.111.0/default r3 exit 0
+10:16:17Z direct/1.111.0/flag-true r3 exit 0
+10:16:19Z direct/1.111.0/legacy-hub r3 exit 1
+10:16:20Z removed our image ghcr.io/berriai/litellm@sha256:d9c2689fc98980a5e0fc5887e36a6111c02ac8cf94356adadf58ebf91fa996b3
+10:16:21Z disk: 149G free; docker images Images 22.82GB
+10:16:21Z done: results/2026-11-28/run-1

@@ -1,0 +1,6 @@
+cell: control/no-url
+run: 1
+utc: 2026-11-28T09:58:10Z
+$ sh check-litellm-public-mcp-hub.sh 
+NOT TESTED: give the base URL, for example https://litellm.internal.example
+exit: 2

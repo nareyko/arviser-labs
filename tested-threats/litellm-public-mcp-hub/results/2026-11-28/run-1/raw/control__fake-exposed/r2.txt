@@ -1,0 +1,10 @@
+cell: control/fake-exposed
+run: 2
+utc: 2026-11-28T10:10:03Z
+$ sh check-litellm-public-mcp-hub.sh http://ctl-nginx:9004
+info: asked GET http://ctl-nginx:9004/public/mcp_hub with no credentials
+FAIL: EXPOSED. http://ctl-nginx:9004/public/mcp_hub listed 1 MCP server(s) to a caller with no credentials (fields: transport; values not shown)
+fix: upgrade to 1.89.0 or later; check that litellm_settings.public_mcp_hub_strict_whitelist is not false
+fix: on 1.81.9 to 1.88.x, set available_on_public_internet: false on servers that must stay internal (it also limits access by IP)
+info: on 1.89.0 and later a listed server was published with /v1/mcp/make_public or the legacy setting; check that this was intended
+exit: 1

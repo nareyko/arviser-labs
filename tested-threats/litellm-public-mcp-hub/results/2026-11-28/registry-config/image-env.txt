@@ -1,0 +1,6 @@
+ghcr.io/berriai/litellm:main-v1.81.8-nightly sha256:1bbdf663b364b2450fb3be2be5216f89594b5f3b482bb07d03f1d473889f8f49 entrypoint=docker/prod_entrypoint.sh cmd=--port 4000 user=root (no LITELLM variables)
+ghcr.io/berriai/litellm:v1.81.9-stable sha256:820ff6e8d4c32e9038d74824a571660f1bce3be0cf82b9c3ccd3b3079d4b6253 entrypoint=docker/prod_entrypoint.sh cmd=--port 4000 user=root (no LITELLM variables)
+ghcr.io/berriai/litellm:v1.82.0-stable sha256:67b98fe6dd73bb2fe4cfdedde0f1a50edb852e7ad005cf5abe54898d58cec27b entrypoint=docker/prod_entrypoint.sh cmd=--port 4000 user=root (no LITELLM variables)
+ghcr.io/berriai/litellm:v1.88.6 sha256:eec53478efc4f22a1f2c82a39549d82a1d83912a1f6dc2e2e740c20cc9c8b988 entrypoint=docker/prod_entrypoint.sh cmd=--port 4000 user=root (no LITELLM variables)
+ghcr.io/berriai/litellm:v1.89.0 sha256:85d3847054b764e627385961d2d7abf28de39f8e590de031cfd652394b995811 entrypoint=docker/prod_entrypoint.sh cmd=--port 4000 user=root (no LITELLM variables)
+ghcr.io/berriai/litellm:v1.111.0 sha256:d9c2689fc98980a5e0fc5887e36a6111c02ac8cf94356adadf58ebf91fa996b3 entrypoint=/app/docker-entrypoint.sh cmd= user=65532:65532 LITELLM_RELEASE_TAG=v1.111.0 LITELLM_NON_ROOT=true

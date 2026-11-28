@@ -1,0 +1,16 @@
+09:57:39Z preflight: docker root /var/lib/docker, free 140 GB, budget 8 GB
+09:57:39Z image present before this run, will not remove: curlimages/curl@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93
+09:57:39Z image present before this run, will not remove: nginx@sha256:755983e0e0e568e4c86297cc91485d7a6f9fb73e42d8a19cdba3eac9e8b8cfc9
+09:57:39Z image present before this run, will not remove: alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+09:57:58Z control/hung-port r1 exit 2
+09:57:59Z control/catchall-200 r1 exit 2
+09:57:59Z control/all-404 r1 exit 2
+09:58:05Z control/unknown-host r1 exit 2
+09:58:06Z control/waf-403 r1 exit 3
+09:58:06Z control/fake-exposed r1 exit 1
+09:58:07Z control/redirect-301 r1 exit 2
+09:58:08Z control/empty-list-not-litellm r1 exit 2
+09:58:08Z control/other-json-list r1 exit 2
+09:58:09Z control/json-401-generic r1 exit 3
+09:58:10Z control/no-url r1 exit 2
+09:58:11Z done: results/2026-11-28/smoke-controls

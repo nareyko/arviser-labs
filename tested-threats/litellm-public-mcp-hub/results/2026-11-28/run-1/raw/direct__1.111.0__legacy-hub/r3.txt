@@ -1,0 +1,11 @@
+cell: direct/1.111.0/legacy-hub
+run: 3
+utc: 2026-11-28T10:16:18Z
+$ sh check-litellm-public-mcp-hub.sh http://ll-legacy-hub:4000
+info: asked GET http://ll-legacy-hub:4000/public/mcp_hub with no credentials
+FAIL: EXPOSED. http://ll-legacy-hub:4000/public/mcp_hub listed 1 MCP server(s) to a caller with no credentials (fields: server_name alias transport auth_type spec_path mcp_info; values not shown)
+fix: upgrade to 1.89.0 or later; check that litellm_settings.public_mcp_hub_strict_whitelist is not false
+fix: on 1.81.9 to 1.88.x, set available_on_public_internet: false on servers that must stay internal (it also limits access by IP)
+info: on 1.89.0 and later a listed server was published with /v1/mcp/make_public or the legacy setting; check that this was intended
+exit: 1
+confirm: models_without_key_status=401 marker_host_listed=no

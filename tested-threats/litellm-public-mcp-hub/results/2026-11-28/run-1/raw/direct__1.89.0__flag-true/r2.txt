@@ -1,0 +1,9 @@
+cell: direct/1.89.0/flag-true
+run: 2
+utc: 2026-11-28T10:14:33Z
+$ sh check-litellm-public-mcp-hub.sh http://ll-flag-true:4000
+info: asked GET http://ll-flag-true:4000/public/mcp_hub with no credentials
+PASS: NOT EXPOSED. LiteLLM listed no MCP servers to a caller with no credentials
+info: on 1.81.9 to 1.88.x an empty list can change: from 1.82.0 every new server is listed unless available_on_public_internet is false. Upgrade to 1.89.0 or later
+exit: 0
+confirm: models_without_key_status=401 marker_host_listed=no

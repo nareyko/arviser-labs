@@ -1,0 +1,224 @@
+{
+ "lab": "tested-threats/litellm-public-mcp-hub",
+ "record": [
+  "GHSA-28j3-9x3h-556f"
+ ],
+ "written_utc": "2026-11-28T09:48:57Z",
+ "written_before": "any product container of this lab. Seen before writing: the advisory, the LiteLLM source at v1.81.8-nightly, v1.81.9-stable, v1.82.0-stable, v1.88.6, v1.89.0 and v1.111.0 (public_endpoints.py, mcp_server_manager.py, types/mcp.py, _types.py, __init__.py), and the image configs from ghcr.io",
+ "runs_per_cell": 3,
+ "pass_rule": "a cell matches when every run gives the expected exit code. The confirm line (lab only) is compared separately and reported as confirm_match",
+ "unsure": [
+  "whether MCP servers from config.yaml load without a database in every version; if not, the hub is empty and default cells in affected versions give NOT EXPOSED (a mismatch)",
+  "whether the 1.111.0 image entrypoint passes --config and --port through",
+  "whether old images (run as root) start with all capabilities dropped",
+  "whether /v1/models answers 401 without a key in every version"
+ ],
+ "cells": [
+  {
+   "cell": "direct/1.81.8/default",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "before the change: get_public_mcp_servers returns only litellm.public_mcp_servers, unset here (mcp_server_manager.py at v1.81.8-nightly)",
+   "deployment": "direct",
+   "version": "1.81.8",
+   "config": "default",
+   "expect_confirm": "models=401 marker=no"
+  },
+  {
+   "cell": "direct/1.81.8/flag-true",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "1.81.8 has no available_on_public_internet; the key is ignored",
+   "deployment": "direct",
+   "version": "1.81.8",
+   "config": "flag-true",
+   "expect_confirm": "models=401 marker=no"
+  },
+  {
+   "cell": "direct/1.81.9/default",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "1.81.9 lists servers with available_on_public_internet, default False for config servers (v1.81.9-stable)",
+   "deployment": "direct",
+   "version": "1.81.9",
+   "config": "default",
+   "expect_confirm": "models=401 marker=no"
+  },
+  {
+   "cell": "direct/1.81.9/flag-true",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "advisory: from 1.81.9 the hub lists every server with the setting enabled",
+   "deployment": "direct",
+   "version": "1.81.9",
+   "config": "flag-true",
+   "expect_confirm": "models=401 marker=yes"
+  },
+  {
+   "cell": "direct/1.82.0/default",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "advisory: from 1.82.0 the setting defaults to true (config default True at v1.82.0-stable)",
+   "deployment": "direct",
+   "version": "1.82.0",
+   "config": "default",
+   "expect_confirm": "models=401 marker=yes"
+  },
+  {
+   "cell": "direct/1.82.0/flag-false",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "setting explicitly false: not listed (source)",
+   "deployment": "direct",
+   "version": "1.82.0",
+   "config": "flag-false",
+   "expect_confirm": "models=401 marker=no"
+  },
+  {
+   "cell": "direct/1.88.6/default",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "1.88.6 was published 2026-08-09, after 1.89.0, but sits in the advisory range < 1.89.0; source at v1.88.6 has the old OR rule",
+   "deployment": "direct",
+   "version": "1.88.6",
+   "config": "default",
+   "expect_confirm": "models=401 marker=yes"
+  },
+  {
+   "cell": "direct/1.88.6/flag-false",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "setting explicitly false",
+   "deployment": "direct",
+   "version": "1.88.6",
+   "config": "flag-false",
+   "expect_confirm": "models=401 marker=no"
+  },
+  {
+   "cell": "direct/1.89.0/default",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "advisory: from 1.89.0 the hub lists only servers published with /v1/mcp/make_public",
+   "deployment": "direct",
+   "version": "1.89.0",
+   "config": "default",
+   "expect_confirm": "models=401 marker=no"
+  },
+  {
+   "cell": "direct/1.89.0/flag-true",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "advisory: from 1.89.0 the setting affects IP-based access only",
+   "deployment": "direct",
+   "version": "1.89.0",
+   "config": "flag-true",
+   "expect_confirm": "models=401 marker=no"
+  },
+  {
+   "cell": "direct/1.89.0/legacy-hub",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "advisory: public_mcp_hub_strict_whitelist false restores the old behaviour",
+   "deployment": "direct",
+   "version": "1.89.0",
+   "config": "legacy-hub",
+   "expect_confirm": "models=401 marker=yes"
+  },
+  {
+   "cell": "direct/1.111.0/default",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "newest on 2026-11-28; strict whitelist default True (litellm/__init__.py)",
+   "deployment": "direct",
+   "version": "1.111.0",
+   "config": "default",
+   "expect_confirm": "models=401 marker=no"
+  },
+  {
+   "cell": "direct/1.111.0/flag-true",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "as 1.89.0",
+   "deployment": "direct",
+   "version": "1.111.0",
+   "config": "flag-true",
+   "expect_confirm": "models=401 marker=no"
+  },
+  {
+   "cell": "direct/1.111.0/legacy-hub",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "legacy setting still read in is_mcp_server_public at v1.111.0. MCPPublicServer at v1.111.0 has no url field, so the marker host should not appear",
+   "deployment": "direct",
+   "version": "1.111.0",
+   "config": "legacy-hub",
+   "expect_confirm": "models=401 marker=no"
+  },
+  {
+   "cell": "control/hung-port",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "TCP port that accepts and never answers"
+  },
+  {
+   "cell": "control/catchall-200",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "200 HTML for every path"
+  },
+  {
+   "cell": "control/all-404",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "404 for every path"
+  },
+  {
+   "cell": "control/unknown-host",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "host name that does not resolve"
+  },
+  {
+   "cell": "control/waf-403",
+   "expect_verdict": "BLOCKED",
+   "expect_exit": 3,
+   "why": "403 plain text for every path"
+  },
+  {
+   "cell": "control/fake-exposed",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "200 list with one server_id entry from nginx (positive control without LiteLLM)"
+  },
+  {
+   "cell": "control/redirect-301",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "301 to https"
+  },
+  {
+   "cell": "control/empty-list-not-litellm",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "[] for every path, liveliness does not say I'm alive"
+  },
+  {
+   "cell": "control/other-json-list",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "a JSON list without server_id"
+  },
+  {
+   "cell": "control/json-401-generic",
+   "expect_verdict": "BLOCKED",
+   "expect_exit": 3,
+   "why": "401 JSON that is not LiteLLM's error"
+  },
+  {
+   "cell": "control/no-url",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "no argument"
+  }
+ ]
+}

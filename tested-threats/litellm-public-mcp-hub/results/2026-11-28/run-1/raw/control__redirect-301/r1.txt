@@ -1,0 +1,7 @@
+cell: control/redirect-301
+run: 1
+utc: 2026-11-28T10:09:54Z
+$ sh check-litellm-public-mcp-hub.sh http://ctl-nginx:9005
+info: asked GET http://ctl-nginx:9005/public/mcp_hub with no credentials
+NOT TESTED: HTTP 301 redirect. Run the check against the final base URL.
+exit: 2

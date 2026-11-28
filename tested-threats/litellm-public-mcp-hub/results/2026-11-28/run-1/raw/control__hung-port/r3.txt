@@ -1,0 +1,6 @@
+cell: control/hung-port
+run: 3
+utc: 2026-11-28T10:10:06Z
+$ sh check-litellm-public-mcp-hub.sh http://ctl-hung:9000
+NOT TESTED: no HTTP answer from http://ctl-hung:9000/public/mcp_hub (curl exit 7)
+exit: 2

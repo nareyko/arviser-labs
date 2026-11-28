@@ -1,0 +1,42 @@
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:4000 (Press CTRL+C to quit)
+[92m10:12:26 - LiteLLM:WARNING[0m: client.py:276 - MCP client list_tools was cancelled
+[92m10:12:26 - LiteLLM:WARNING[0m: mcp_server_manager.py:1500 - Task cancelled while listing tools from lab_internal_tools
+
+[1;37m#------------------------------------------------------------#[0m
+[1;37m#                                                            #[0m
+[1;37m#              'I don't like how this works...'               #[0m
+[1;37m#        https://github.com/BerriAI/litellm/issues/new        #[0m
+[1;37m#                                                            #[0m
+[1;37m#------------------------------------------------------------#[0m
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+
+
+[32mLiteLLM: Proxy initialized with Config, Set models:[0m
+[32m    lab-model[0m
+INFO:     172.20.0.4:60338 - "GET /health/liveliness HTTP/1.1" 200 OK
+INFO:     172.20.0.4:60344 - "GET /public/mcp_hub HTTP/1.1" 200 OK
+INFO:     172.20.0.4:60352 - "GET /health/liveliness HTTP/1.1" 200 OK
+[92m10:12:30 - LiteLLM Proxy:ERROR[0m: auth_exception_handler.py:78 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - No api key passed in.
+Requester IP Address:172.20.0.4
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/site-packages/litellm/proxy/auth/user_api_key_auth.py", line 758, in _user_api_key_auth_builder
+    raise Exception("No api key passed in.")
+Exception: No api key passed in.
+INFO:     172.20.0.4:60358 - "GET /v1/models HTTP/1.1" 401 Unauthorized
+INFO:     172.20.0.4:60366 - "GET /public/mcp_hub HTTP/1.1" 200 OK

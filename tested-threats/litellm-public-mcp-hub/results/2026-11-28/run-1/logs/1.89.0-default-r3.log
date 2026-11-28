@@ -1,0 +1,132 @@
+
+   ██╗     ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗
+   ██║     ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║
+   ██║     ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║
+   ██║     ██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║
+   ███████╗██║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║
+   ╚══════╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝
+
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:4000 (Press CTRL+C to quit)
+[92m10:14:44 - LiteLLM:WARNING[0m: client.py:411 - MCP client run_with_session failed for http://mcp-marker.lab.invalid/mcp
+[92m10:14:44 - LiteLLM:ERROR[0m: client.py:530 - MCP client list_tools failed - Error Type: ConnectError, Error: [Errno -3] Temporary failure in name resolution, Server: http://mcp-marker.lab.invalid/mcp, Transport: MCPTransport.http
+Traceback (most recent call last):
+  File "/app/.venv/lib/python3.13/site-packages/anyio/streams/memory.py", line 117, in receive
+    return self.receive_nowait()
+           ~~~~~~~~~~~~~~~~~~~^^
+  File "/app/.venv/lib/python3.13/site-packages/anyio/streams/memory.py", line 112, in receive_nowait
+    raise WouldBlock
+anyio.WouldBlock
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/.venv/lib/python3.13/site-packages/litellm/experimental_mcp_client/client.py", line 373, in _execute_session_operation
+    init_result = await session.initialize()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/mcp/client/session.py", line 171, in initialize
+    result = await self.send_request(
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<16 lines>...
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/mcp/shared/session.py", line 292, in send_request
+    response_or_error = await response_stream_reader.receive()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/anyio/streams/memory.py", line 125, in receive
+    await receive_event.wait()
+  File "/app/.venv/lib/python3.13/site-packages/anyio/_backends/_asyncio.py", line 1804, in wait
+    await self._event.wait()
+  File "/usr/lib/python3.13/asyncio/locks.py", line 213, in wait
+    await fut
+asyncio.exceptions.CancelledError: Cancelled via cancel scope 752ddfd22c10
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/.venv/lib/python3.13/site-packages/litellm/experimental_mcp_client/client.py", line 518, in list_tools
+    result = await self.run_with_session(_list_tools_operation)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/experimental_mcp_client/client.py", line 409, in run_with_session
+    return await self._execute_session_operation(transport_ctx, operation)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/litellm/experimental_mcp_client/client.py", line 399, in _execute_session_operation
+    raise root_cause from in_flight_error
+  File "/app/.venv/lib/python3.13/site-packages/mcp/client/streamable_http.py", line 565, in handle_request_async
+    await self._handle_post_request(ctx)
+  File "/app/.venv/lib/python3.13/site-packages/mcp/client/streamable_http.py", line 340, in _handle_post_request
+    async with ctx.client.stream(
+               ~~~~~~~~~~~~~~~~~^
+        "POST",
+        ^^^^^^^
+    ...<2 lines>...
+        headers=headers,
+        ^^^^^^^^^^^^^^^^
+    ) as response:
+    ^
+  File "/usr/lib/python3.13/contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/httpx/_client.py", line 1583, in stream
+    response = await self.send(
+               ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/httpx/_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/httpx/_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/httpx/_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/httpx/_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/httpx/_transports/default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno -3] Temporary failure in name resolution
+
+[1;37m#------------------------------------------------------------#[0m
+[1;37m#                                                            #[0m
+[1;37m#           'I get frustrated when the product...'            #[0m
+[1;37m#        https://github.com/BerriAI/litellm/issues/new        #[0m
+[1;37m#                                                            #[0m
+[1;37m#------------------------------------------------------------#[0m
+
+ Thank you for using LiteLLM! - Krrish & Ishaan
+
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+
+
+[32mLiteLLM: Proxy initialized with Config, Set models:[0m
+[32m    lab-model[0m
+INFO:     172.20.0.5:44746 - "GET /health/liveliness HTTP/1.1" 200 OK
+INFO:     172.20.0.5:44758 - "GET /public/mcp_hub HTTP/1.1" 200 OK
+INFO:     172.20.0.5:44774 - "GET /health/liveliness HTTP/1.1" 200 OK
+[92m10:14:48 - LiteLLM Proxy:ERROR[0m: auth_exception_handler.py:97 - litellm.proxy.proxy_server.user_api_key_auth(): Exception occured - No api key passed in.
+Requester IP Address:172.20.0.5
+Traceback (most recent call last):
+  File "/app/.venv/lib/python3.13/site-packages/litellm/proxy/auth/user_api_key_auth.py", line 1408, in _user_api_key_auth_builder
+    raise Exception("No api key passed in.")
+Exception: No api key passed in.
+INFO:     172.20.0.5:44788 - "GET /v1/models HTTP/1.1" 401 Unauthorized
+INFO:     172.20.0.5:44800 - "GET /public/mcp_hub HTTP/1.1" 200 OK
