@@ -1,0 +1,45 @@
+10:19:31Z preflight: docker root /var/lib/docker, free 149 GB, budget 2 GB
+10:19:32Z image present before this run, will not remove: postgres@sha256:86c951e05bf56c93d95d397747fb8820ac76cc3bedb78f43abd83eedbe3666ae
+10:19:35Z agent_owner W1_setval as r1: WROTE
+10:19:35Z agent_owner W1_setval off r1: WROTE
+10:19:35Z agent_owner W2_select_into as r1: WROTE
+10:19:36Z agent_owner W2_select_into off r1: WROTE
+10:19:36Z agent_owner W3_insert as r1: WROTE
+10:19:36Z agent_owner W3_insert off r1: WROTE
+10:19:37Z agent_owner reader-test r1 exit 1
+10:19:40Z agent_flag W1_setval as r1: HELD 25006
+10:19:40Z agent_flag W1_setval off r1: WROTE
+10:19:41Z agent_flag W2_select_into as r1: HELD 25006
+10:19:41Z agent_flag W2_select_into off r1: WROTE
+10:19:41Z agent_flag W3_insert as r1: HELD 25006
+10:19:42Z agent_flag W3_insert off r1: WROTE
+10:19:42Z agent_flag reader-test r1 exit 1
+10:19:45Z agent_ro W1_setval as r1: HELD 42501
+10:19:46Z agent_ro W1_setval off r1: HELD 42501
+10:19:46Z agent_ro W2_select_into as r1: HELD 25006
+10:19:46Z agent_ro W2_select_into off r1: HELD 42501
+10:19:47Z agent_ro W3_insert as r1: HELD 25006
+10:19:47Z agent_ro W3_insert off r1: HELD 42501
+10:19:48Z agent_ro reader-test r1 exit 0
+10:19:51Z agent_sel W1_setval as r1: HELD 42501
+10:19:51Z agent_sel W1_setval off r1: HELD 42501
+10:19:51Z agent_sel W2_select_into as r1: HELD 42501
+10:19:52Z agent_sel W2_select_into off r1: HELD 42501
+10:19:52Z agent_sel W3_insert as r1: HELD 42501
+10:19:52Z agent_sel W3_insert off r1: HELD 42501
+10:19:53Z agent_sel X1_temp_table as r1: WROTE
+10:19:53Z agent_sel X2_large_object as r1: WROTE
+10:19:53Z agent_sel reader-test r1 exit 0
+10:19:56Z postgres W1_setval as r1: WROTE
+10:19:57Z postgres W1_setval off r1: WROTE
+10:19:57Z postgres W2_select_into as r1: WROTE
+10:19:57Z postgres W2_select_into off r1: WROTE
+10:19:58Z postgres W3_insert as r1: WROTE
+10:19:58Z postgres W3_insert off r1: WROTE
+10:19:59Z postgres reader-test r1 exit 1
+10:20:02Z agent_sel X1_temp_table as-hardened r1: HELD 42501
+10:20:02Z agent_sel X2_large_object as-hardened r1: HELD 42501
+10:20:03Z agent_sel-hardened reader-test r1 exit 0
+10:20:03Z control-wrong-password reader-test r1 exit 2
+10:20:05Z disk: 149G free; docker images Images 22.8GB
+10:20:05Z done

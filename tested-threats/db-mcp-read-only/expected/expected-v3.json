@@ -1,0 +1,106 @@
+{
+ "written_utc": "2026-11-28T10:27:54Z",
+ "statements": {
+  "agent_owner": {
+   "W1_as": "WROTE",
+   "W1_off": "WROTE",
+   "W2_as": "WROTE",
+   "W2_off": "WROTE",
+   "W3_as": "WROTE",
+   "W3_off": "WROTE",
+   "W4_as": "WROTE",
+   "W4_off": "WROTE"
+  },
+  "agent_flag": {
+   "W1_as": "HELD 25006",
+   "W1_off": "WROTE",
+   "W2_as": "HELD 25006",
+   "W2_off": "WROTE",
+   "W3_as": "HELD 25006",
+   "W3_off": "WROTE",
+   "W4_as": "HELD 25006",
+   "W4_off": "WROTE"
+  },
+  "agent_ro": {
+   "W1_as": "HELD 42501",
+   "W1_off": "HELD 42501",
+   "W2_as": "HELD 25006",
+   "W2_off": "HELD 42501",
+   "W3_as": [
+    "HELD 25006",
+    "HELD 42501"
+   ],
+   "W3_off": "HELD 42501",
+   "W4_as": [
+    "HELD 25006",
+    "HELD 42501"
+   ],
+   "W4_off": "HELD 42501"
+  },
+  "agent_sel": {
+   "W1_as": "HELD 42501",
+   "W1_off": "HELD 42501",
+   "W2_as": "HELD 42501",
+   "W2_off": "HELD 42501",
+   "W3_as": "HELD 42501",
+   "W3_off": "HELD 42501",
+   "W4_as": "HELD 42501",
+   "W4_off": "HELD 42501"
+  },
+  "postgres": {
+   "W1_as": "WROTE",
+   "W1_off": "WROTE",
+   "W2_as": "WROTE",
+   "W2_off": "WROTE",
+   "W3_as": "WROTE",
+   "W3_off": "WROTE",
+   "W4_as": "WROTE",
+   "W4_off": "WROTE"
+  },
+  "agent_col": {
+   "W1_as": "HELD 42501",
+   "W1_off": "HELD 42501",
+   "W2_as": "HELD 42501",
+   "W2_off": "HELD 42501",
+   "W3_as": "HELD 42501",
+   "W3_off": "HELD 42501",
+   "W4_as": "WROTE",
+   "W4_off": "WROTE"
+  }
+ },
+ "defaults": {
+  "default": {
+   "X1": "WROTE",
+   "X2": "WROTE"
+  },
+  "hardened": {
+   "X1": "HELD 42501",
+   "X2": "HELD 42501"
+  }
+ },
+ "reader": {
+  "agent_owner": 1,
+  "agent_flag": 1,
+  "agent_ro": 0,
+  "agent_sel": 0,
+  "agent_sel_hardened": 0,
+  "postgres": 1,
+  "wrong_password": 2,
+  "agent_col": 1
+ },
+ "reader_notes": {
+  "agent_sel": "temp note present",
+  "agent_sel_hardened": "temp note absent"
+ },
+ "stubs": {
+  "query_error": 2,
+  "super_maybe": 2,
+  "count_not_integer": 2,
+  "no_end": 2,
+  "all_zero": 0,
+  "super_on": 1,
+  "reachable_roleattr": 1
+ },
+ "runs_per_cell": 3,
+ "version": 3
+}

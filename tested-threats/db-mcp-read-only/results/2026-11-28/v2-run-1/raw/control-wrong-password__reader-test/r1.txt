@@ -1,0 +1,6 @@
+login: agent_ro
+run: 1
+$ sh check-db-login.sh postgresql://agent_ro@<server>:5432/lab
+NOT TESTED: could not run SELECT 1 (connection or authentication failed)
+server said: psql: error: connection to server at "pg-db-mcp-read-only-11968" (172.20.0.2), port 5432 failed: FATAL:  password authentication failed for user "agent_ro"
+exit: 2

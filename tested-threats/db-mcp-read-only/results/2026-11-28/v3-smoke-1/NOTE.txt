@@ -1,0 +1,1 @@
+Smoke v3-1: every cell matched EXPECTED-v2 and EXPECTED-v3. No change to the lab after it. The recorded run is v3-run-1.

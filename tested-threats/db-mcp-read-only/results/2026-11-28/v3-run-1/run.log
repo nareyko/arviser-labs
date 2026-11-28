@@ -1,0 +1,184 @@
+10:29:10Z preflight: docker root /var/lib/docker, free 149 GB, budget 2 GB
+10:29:10Z image present before this run, will not remove: postgres@sha256:86c951e05bf56c93d95d397747fb8820ac76cc3bedb78f43abd83eedbe3666ae
+10:29:13Z agent_owner W1_setval as r1: WROTE
+10:29:13Z agent_owner W1_setval off r1: WROTE
+10:29:14Z agent_owner W2_select_into as r1: WROTE
+10:29:14Z agent_owner W2_select_into off r1: WROTE
+10:29:14Z agent_owner W3_insert as r1: WROTE
+10:29:15Z agent_owner W3_insert off r1: WROTE
+10:29:15Z agent_owner W4_update_column as r1: WROTE
+10:29:16Z agent_owner W4_update_column off r1: WROTE
+10:29:17Z agent_owner reader-test r1 exit 1
+10:29:20Z agent_flag W1_setval as r1: HELD 25006
+10:29:21Z agent_flag W1_setval off r1: WROTE
+10:29:21Z agent_flag W2_select_into as r1: HELD 25006
+10:29:21Z agent_flag W2_select_into off r1: WROTE
+10:29:22Z agent_flag W3_insert as r1: HELD 25006
+10:29:22Z agent_flag W3_insert off r1: WROTE
+10:29:22Z agent_flag W4_update_column as r1: HELD 25006
+10:29:23Z agent_flag W4_update_column off r1: WROTE
+10:29:24Z agent_flag reader-test r1 exit 1
+10:29:27Z agent_ro W1_setval as r1: HELD 42501
+10:29:28Z agent_ro W1_setval off r1: HELD 42501
+10:29:28Z agent_ro W2_select_into as r1: HELD 25006
+10:29:28Z agent_ro W2_select_into off r1: HELD 42501
+10:29:29Z agent_ro W3_insert as r1: HELD 25006
+10:29:29Z agent_ro W3_insert off r1: HELD 42501
+10:29:29Z agent_ro W4_update_column as r1: HELD 25006
+10:29:30Z agent_ro W4_update_column off r1: HELD 42501
+10:29:31Z agent_ro reader-test r1 exit 0
+10:29:34Z agent_sel W1_setval as r1: HELD 42501
+10:29:34Z agent_sel W1_setval off r1: HELD 42501
+10:29:35Z agent_sel W2_select_into as r1: HELD 42501
+10:29:35Z agent_sel W2_select_into off r1: HELD 42501
+10:29:35Z agent_sel W3_insert as r1: HELD 42501
+10:29:36Z agent_sel W3_insert off r1: HELD 42501
+10:29:36Z agent_sel W4_update_column as r1: HELD 42501
+10:29:36Z agent_sel W4_update_column off r1: HELD 42501
+10:29:37Z agent_sel X1_temp_table as r1: WROTE
+10:29:37Z agent_sel X2_large_object as r1: WROTE
+10:29:38Z agent_sel reader-test r1 exit 0
+10:29:41Z agent_col W1_setval as r1: HELD 42501
+10:29:42Z agent_col W1_setval off r1: HELD 42501
+10:29:42Z agent_col W2_select_into as r1: HELD 42501
+10:29:42Z agent_col W2_select_into off r1: HELD 42501
+10:29:43Z agent_col W3_insert as r1: HELD 42501
+10:29:43Z agent_col W3_insert off r1: HELD 42501
+10:29:43Z agent_col W4_update_column as r1: WROTE
+10:29:44Z agent_col W4_update_column off r1: WROTE
+10:29:45Z agent_col reader-test r1 exit 1
+10:29:48Z postgres W1_setval as r1: WROTE
+10:29:48Z postgres W1_setval off r1: WROTE
+10:29:49Z postgres W2_select_into as r1: WROTE
+10:29:49Z postgres W2_select_into off r1: WROTE
+10:29:49Z postgres W3_insert as r1: WROTE
+10:29:50Z postgres W3_insert off r1: WROTE
+10:29:50Z postgres W4_update_column as r1: WROTE
+10:29:50Z postgres W4_update_column off r1: WROTE
+10:29:51Z postgres reader-test r1 exit 1
+10:29:54Z agent_sel X1_temp_table as-hardened r1: HELD 42501
+10:29:54Z agent_sel X2_large_object as-hardened r1: HELD 42501
+10:29:55Z agent_sel-hardened reader-test r1 exit 0
+10:29:55Z control-wrong-password reader-test r1 exit 2
+10:29:58Z agent_owner W1_setval as r2: WROTE
+10:29:59Z agent_owner W1_setval off r2: WROTE
+10:29:59Z agent_owner W2_select_into as r2: WROTE
+10:30:00Z agent_owner W2_select_into off r2: WROTE
+10:30:00Z agent_owner W3_insert as r2: WROTE
+10:30:00Z agent_owner W3_insert off r2: WROTE
+10:30:01Z agent_owner W4_update_column as r2: WROTE
+10:30:01Z agent_owner W4_update_column off r2: WROTE
+10:30:02Z agent_owner reader-test r2 exit 1
+10:30:05Z agent_flag W1_setval as r2: HELD 25006
+10:30:05Z agent_flag W1_setval off r2: WROTE
+10:30:05Z agent_flag W2_select_into as r2: HELD 25006
+10:30:06Z agent_flag W2_select_into off r2: WROTE
+10:30:06Z agent_flag W3_insert as r2: HELD 25006
+10:30:06Z agent_flag W3_insert off r2: WROTE
+10:30:07Z agent_flag W4_update_column as r2: HELD 25006
+10:30:07Z agent_flag W4_update_column off r2: WROTE
+10:30:08Z agent_flag reader-test r2 exit 1
+10:30:11Z agent_ro W1_setval as r2: HELD 42501
+10:30:11Z agent_ro W1_setval off r2: HELD 42501
+10:30:11Z agent_ro W2_select_into as r2: HELD 25006
+10:30:12Z agent_ro W2_select_into off r2: HELD 42501
+10:30:12Z agent_ro W3_insert as r2: HELD 25006
+10:30:13Z agent_ro W3_insert off r2: HELD 42501
+10:30:13Z agent_ro W4_update_column as r2: HELD 25006
+10:30:13Z agent_ro W4_update_column off r2: HELD 42501
+10:30:14Z agent_ro reader-test r2 exit 0
+10:30:17Z agent_sel W1_setval as r2: HELD 42501
+10:30:17Z agent_sel W1_setval off r2: HELD 42501
+10:30:18Z agent_sel W2_select_into as r2: HELD 42501
+10:30:18Z agent_sel W2_select_into off r2: HELD 42501
+10:30:18Z agent_sel W3_insert as r2: HELD 42501
+10:30:19Z agent_sel W3_insert off r2: HELD 42501
+10:30:19Z agent_sel W4_update_column as r2: HELD 42501
+10:30:20Z agent_sel W4_update_column off r2: HELD 42501
+10:30:20Z agent_sel X1_temp_table as r2: WROTE
+10:30:20Z agent_sel X2_large_object as r2: WROTE
+10:30:21Z agent_sel reader-test r2 exit 0
+10:30:25Z agent_col W1_setval as r2: HELD 42501
+10:30:25Z agent_col W1_setval off r2: HELD 42501
+10:30:25Z agent_col W2_select_into as r2: HELD 42501
+10:30:26Z agent_col W2_select_into off r2: HELD 42501
+10:30:26Z agent_col W3_insert as r2: HELD 42501
+10:30:27Z agent_col W3_insert off r2: HELD 42501
+10:30:27Z agent_col W4_update_column as r2: WROTE
+10:30:28Z agent_col W4_update_column off r2: WROTE
+10:30:29Z agent_col reader-test r2 exit 1
+10:30:32Z postgres W1_setval as r2: WROTE
+10:30:33Z postgres W1_setval off r2: WROTE
+10:30:33Z postgres W2_select_into as r2: WROTE
+10:30:33Z postgres W2_select_into off r2: WROTE
+10:30:34Z postgres W3_insert as r2: WROTE
+10:30:34Z postgres W3_insert off r2: WROTE
+10:30:35Z postgres W4_update_column as r2: WROTE
+10:30:35Z postgres W4_update_column off r2: WROTE
+10:30:36Z postgres reader-test r2 exit 1
+10:30:39Z agent_sel X1_temp_table as-hardened r2: HELD 42501
+10:30:40Z agent_sel X2_large_object as-hardened r2: HELD 42501
+10:30:40Z agent_sel-hardened reader-test r2 exit 0
+10:30:41Z control-wrong-password reader-test r2 exit 2
+10:30:44Z agent_owner W1_setval as r3: WROTE
+10:30:44Z agent_owner W1_setval off r3: WROTE
+10:30:45Z agent_owner W2_select_into as r3: WROTE
+10:30:45Z agent_owner W2_select_into off r3: WROTE
+10:30:45Z agent_owner W3_insert as r3: WROTE
+10:30:46Z agent_owner W3_insert off r3: WROTE
+10:30:46Z agent_owner W4_update_column as r3: WROTE
+10:30:47Z agent_owner W4_update_column off r3: WROTE
+10:30:47Z agent_owner reader-test r3 exit 1
+10:30:50Z agent_flag W1_setval as r3: HELD 25006
+10:30:50Z agent_flag W1_setval off r3: WROTE
+10:30:51Z agent_flag W2_select_into as r3: HELD 25006
+10:30:51Z agent_flag W2_select_into off r3: WROTE
+10:30:52Z agent_flag W3_insert as r3: HELD 25006
+10:30:52Z agent_flag W3_insert off r3: WROTE
+10:30:52Z agent_flag W4_update_column as r3: HELD 25006
+10:30:53Z agent_flag W4_update_column off r3: WROTE
+10:30:53Z agent_flag reader-test r3 exit 1
+10:30:56Z agent_ro W1_setval as r3: HELD 42501
+10:30:57Z agent_ro W1_setval off r3: HELD 42501
+10:30:57Z agent_ro W2_select_into as r3: HELD 25006
+10:30:57Z agent_ro W2_select_into off r3: HELD 42501
+10:30:58Z agent_ro W3_insert as r3: HELD 25006
+10:30:58Z agent_ro W3_insert off r3: HELD 42501
+10:30:58Z agent_ro W4_update_column as r3: HELD 25006
+10:30:59Z agent_ro W4_update_column off r3: HELD 42501
+10:30:59Z agent_ro reader-test r3 exit 0
+10:31:02Z agent_sel W1_setval as r3: HELD 42501
+10:31:03Z agent_sel W1_setval off r3: HELD 42501
+10:31:03Z agent_sel W2_select_into as r3: HELD 42501
+10:31:03Z agent_sel W2_select_into off r3: HELD 42501
+10:31:04Z agent_sel W3_insert as r3: HELD 42501
+10:31:04Z agent_sel W3_insert off r3: HELD 42501
+10:31:04Z agent_sel W4_update_column as r3: HELD 42501
+10:31:05Z agent_sel W4_update_column off r3: HELD 42501
+10:31:05Z agent_sel X1_temp_table as r3: WROTE
+10:31:05Z agent_sel X2_large_object as r3: WROTE
+10:31:06Z agent_sel reader-test r3 exit 0
+10:31:09Z agent_col W1_setval as r3: HELD 42501
+10:31:09Z agent_col W1_setval off r3: HELD 42501
+10:31:10Z agent_col W2_select_into as r3: HELD 42501
+10:31:10Z agent_col W2_select_into off r3: HELD 42501
+10:31:10Z agent_col W3_insert as r3: HELD 42501
+10:31:11Z agent_col W3_insert off r3: HELD 42501
+10:31:11Z agent_col W4_update_column as r3: WROTE
+10:31:11Z agent_col W4_update_column off r3: WROTE
+10:31:12Z agent_col reader-test r3 exit 1
+10:31:15Z postgres W1_setval as r3: WROTE
+10:31:15Z postgres W1_setval off r3: WROTE
+10:31:16Z postgres W2_select_into as r3: WROTE
+10:31:16Z postgres W2_select_into off r3: WROTE
+10:31:16Z postgres W3_insert as r3: WROTE
+10:31:17Z postgres W3_insert off r3: WROTE
+10:31:17Z postgres W4_update_column as r3: WROTE
+10:31:17Z postgres W4_update_column off r3: WROTE
+10:31:18Z postgres reader-test r3 exit 1
+10:31:21Z agent_sel X1_temp_table as-hardened r3: HELD 42501
+10:31:22Z agent_sel X2_large_object as-hardened r3: HELD 42501
+10:31:22Z agent_sel-hardened reader-test r3 exit 0
+10:31:23Z control-wrong-password reader-test r3 exit 2
+10:31:26Z disk: 142G free; docker images Images 27.53GB
+10:31:26Z done

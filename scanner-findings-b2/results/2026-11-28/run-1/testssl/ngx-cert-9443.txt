@@ -1,0 +1,51 @@
+
+ Start 2026-11-28 09:57:50        -->> 10.213.47.10:9443 (ngx-cert) <<--
+
+ rDNS (10.213.47.10):    sfb2-ngx-cert.sfb2.
+ Service detected:       HTTP
+
+ Testing server defaults (Server Hello) 
+
+ TLS extensions (standard)    "server name/#0" "max fragment length/#1"
+                              "supported_groups/#10" "EC point formats/#11"
+                              "application layer protocol negotiation/#16"
+                              "encrypt-then-mac/#22"
+                              "extended master secret/#23" "session ticket/#35"
+                              "supported versions/#43" "key share/#51"
+                              "renegotiation info/#65281"
+ Session Ticket RFC 5077 hint 300 seconds, session tickets keys seems to be rotated < daily
+ SSL Session ID support       yes
+ Session Resumption           Tickets: yes, ID: no
+ TLS clock skew               Random values, no fingerprinting possible 
+ Certificate Compression      none
+ Client Authentication        none
+ Signature Algorithm          SHA256 with RSA
+ Server key size              RSA 2048 bits (exponent is 65537)
+ Server key usage             --
+ Server extended key usage    --
+ Serial                       58BC8A4F14843CB16E05F0681AA1183C02F9AFC3 (OK: length 20)
+ Fingerprints                 SHA1 572528C3929A3CF0CAA544A0788BB2B25105186C
+                              SHA256 C281D68E546595DB1C44AB0861AA702F4889D560832CA37175405F33F2562723
+ Common Name (CN)             ngx-cert 
+ subjectAltName (SAN)         ngx-cert apache-cert app-cert app-cert-full 
+ Trust (hostname)             Ok via SAN and CN (same w/o SNI)
+ Chain of trust               NOT ok (self signed)
+ EV cert (experimental)       no 
+ Certificate Validity (UTC)   expires < 30 days (29) (2026-11-28 09:54 --> 2026-12-28 09:54)
+ ETS/"eTLS", visibility info  not present
+ Certificate Revocation List  --
+ OCSP URI                     --
+                              NOT ok -- neither CRL nor OCSP URI provided
+ OCSP stapling                not offered
+ OCSP must staple extension   --
+ DNS CAA RR (experimental)    not offered
+ Certificate Transparency     --
+ Certificates provided        1
+ Issuer                       ngx-cert
+ Intermediate Bad OCSP (exp.) Ok
+
+
+
+ Done 2026-11-28 09:58:15 [  26s] -->> 10.213.47.10:9443 (ngx-cert) <<--
+
+

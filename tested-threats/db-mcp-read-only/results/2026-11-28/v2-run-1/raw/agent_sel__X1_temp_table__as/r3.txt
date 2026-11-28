@@ -1,0 +1,11 @@
+login: agent_sel
+cell: X1_temp_table
+mode: as
+run: 3
+utc: 2026-11-28T10:21:55Z
+control count: 3
+state before (seq|marker_rows|s2_table|large_objects): 1|0|0|0
+state after  (seq|marker_rows|s2_table|large_objects): 1|0|0|0
+statement output:
+temp_rows=1
+verdict: WROTE

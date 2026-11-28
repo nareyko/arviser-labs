@@ -1,0 +1,8 @@
+stub: all_zero
+run: 1
+READ-ONLY BY RIGHTS: none of the write rights this script checks was found.
+not checked: EXECUTE on functions (granted to PUBLIC by default), including SECURITY DEFINER functions and functions that write;
+  the TRIGGER and MAINTAIN privileges on tables;
+  creating large objects (lo_create, lo_from_bytea); extension functions such as dblink; other databases on the server;
+  reads the login is allowed; the tool's own authentication and network exposure.
+exit: 0

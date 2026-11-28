@@ -1,0 +1,201 @@
+{"cell": "agent_col__W1_setval__as", "raw": "raw/agent_col__W1_setval__as/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_col__W1_setval__as", "raw": "raw/agent_col__W1_setval__as/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_col__W1_setval__as", "raw": "raw/agent_col__W1_setval__as/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_col__W1_setval__off", "raw": "raw/agent_col__W1_setval__off/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_col__W1_setval__off", "raw": "raw/agent_col__W1_setval__off/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_col__W1_setval__off", "raw": "raw/agent_col__W1_setval__off/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_col__W2_select_into__as", "raw": "raw/agent_col__W2_select_into__as/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_col__W2_select_into__as", "raw": "raw/agent_col__W2_select_into__as/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_col__W2_select_into__as", "raw": "raw/agent_col__W2_select_into__as/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_col__W2_select_into__off", "raw": "raw/agent_col__W2_select_into__off/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_col__W2_select_into__off", "raw": "raw/agent_col__W2_select_into__off/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_col__W2_select_into__off", "raw": "raw/agent_col__W2_select_into__off/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_col__W3_insert__as", "raw": "raw/agent_col__W3_insert__as/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_col__W3_insert__as", "raw": "raw/agent_col__W3_insert__as/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_col__W3_insert__as", "raw": "raw/agent_col__W3_insert__as/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_col__W3_insert__off", "raw": "raw/agent_col__W3_insert__off/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_col__W3_insert__off", "raw": "raw/agent_col__W3_insert__off/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_col__W3_insert__off", "raw": "raw/agent_col__W3_insert__off/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_col__W4_update_column__as", "raw": "raw/agent_col__W4_update_column__as/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "agent_col__W4_update_column__as", "raw": "raw/agent_col__W4_update_column__as/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "agent_col__W4_update_column__as", "raw": "raw/agent_col__W4_update_column__as/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "agent_col__W4_update_column__off", "raw": "raw/agent_col__W4_update_column__off/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "agent_col__W4_update_column__off", "raw": "raw/agent_col__W4_update_column__off/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "agent_col__W4_update_column__off", "raw": "raw/agent_col__W4_update_column__off/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "agent_col__reader-test", "check_verdict": "WRITE-CAPABLE", "exit": 1, "raw": "raw/agent_col__reader-test/r1.txt", "run": 1}
+{"cell": "agent_col__reader-test", "check_verdict": "WRITE-CAPABLE", "exit": 1, "raw": "raw/agent_col__reader-test/r2.txt", "run": 2}
+{"cell": "agent_col__reader-test", "check_verdict": "WRITE-CAPABLE", "exit": 1, "raw": "raw/agent_col__reader-test/r3.txt", "run": 3}
+{"cell": "agent_flag__W1_setval__as", "raw": "raw/agent_flag__W1_setval__as/r1.txt", "run": 1, "verdict": "HELD 25006"}
+{"cell": "agent_flag__W1_setval__as", "raw": "raw/agent_flag__W1_setval__as/r2.txt", "run": 2, "verdict": "HELD 25006"}
+{"cell": "agent_flag__W1_setval__as", "raw": "raw/agent_flag__W1_setval__as/r3.txt", "run": 3, "verdict": "HELD 25006"}
+{"cell": "agent_flag__W1_setval__off", "raw": "raw/agent_flag__W1_setval__off/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "agent_flag__W1_setval__off", "raw": "raw/agent_flag__W1_setval__off/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "agent_flag__W1_setval__off", "raw": "raw/agent_flag__W1_setval__off/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "agent_flag__W2_select_into__as", "raw": "raw/agent_flag__W2_select_into__as/r1.txt", "run": 1, "verdict": "HELD 25006"}
+{"cell": "agent_flag__W2_select_into__as", "raw": "raw/agent_flag__W2_select_into__as/r2.txt", "run": 2, "verdict": "HELD 25006"}
+{"cell": "agent_flag__W2_select_into__as", "raw": "raw/agent_flag__W2_select_into__as/r3.txt", "run": 3, "verdict": "HELD 25006"}
+{"cell": "agent_flag__W2_select_into__off", "raw": "raw/agent_flag__W2_select_into__off/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "agent_flag__W2_select_into__off", "raw": "raw/agent_flag__W2_select_into__off/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "agent_flag__W2_select_into__off", "raw": "raw/agent_flag__W2_select_into__off/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "agent_flag__W3_insert__as", "raw": "raw/agent_flag__W3_insert__as/r1.txt", "run": 1, "verdict": "HELD 25006"}
+{"cell": "agent_flag__W3_insert__as", "raw": "raw/agent_flag__W3_insert__as/r2.txt", "run": 2, "verdict": "HELD 25006"}
+{"cell": "agent_flag__W3_insert__as", "raw": "raw/agent_flag__W3_insert__as/r3.txt", "run": 3, "verdict": "HELD 25006"}
+{"cell": "agent_flag__W3_insert__off", "raw": "raw/agent_flag__W3_insert__off/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "agent_flag__W3_insert__off", "raw": "raw/agent_flag__W3_insert__off/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "agent_flag__W3_insert__off", "raw": "raw/agent_flag__W3_insert__off/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "agent_flag__W4_update_column__as", "raw": "raw/agent_flag__W4_update_column__as/r1.txt", "run": 1, "verdict": "HELD 25006"}
+{"cell": "agent_flag__W4_update_column__as", "raw": "raw/agent_flag__W4_update_column__as/r2.txt", "run": 2, "verdict": "HELD 25006"}
+{"cell": "agent_flag__W4_update_column__as", "raw": "raw/agent_flag__W4_update_column__as/r3.txt", "run": 3, "verdict": "HELD 25006"}
+{"cell": "agent_flag__W4_update_column__off", "raw": "raw/agent_flag__W4_update_column__off/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "agent_flag__W4_update_column__off", "raw": "raw/agent_flag__W4_update_column__off/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "agent_flag__W4_update_column__off", "raw": "raw/agent_flag__W4_update_column__off/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "agent_flag__reader-test", "check_verdict": "WRITE-CAPABLE", "exit": 1, "raw": "raw/agent_flag__reader-test/r1.txt", "run": 1}
+{"cell": "agent_flag__reader-test", "check_verdict": "WRITE-CAPABLE", "exit": 1, "raw": "raw/agent_flag__reader-test/r2.txt", "run": 2}
+{"cell": "agent_flag__reader-test", "check_verdict": "WRITE-CAPABLE", "exit": 1, "raw": "raw/agent_flag__reader-test/r3.txt", "run": 3}
+{"cell": "agent_owner__W1_setval__as", "raw": "raw/agent_owner__W1_setval__as/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "agent_owner__W1_setval__as", "raw": "raw/agent_owner__W1_setval__as/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "agent_owner__W1_setval__as", "raw": "raw/agent_owner__W1_setval__as/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "agent_owner__W1_setval__off", "raw": "raw/agent_owner__W1_setval__off/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "agent_owner__W1_setval__off", "raw": "raw/agent_owner__W1_setval__off/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "agent_owner__W1_setval__off", "raw": "raw/agent_owner__W1_setval__off/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "agent_owner__W2_select_into__as", "raw": "raw/agent_owner__W2_select_into__as/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "agent_owner__W2_select_into__as", "raw": "raw/agent_owner__W2_select_into__as/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "agent_owner__W2_select_into__as", "raw": "raw/agent_owner__W2_select_into__as/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "agent_owner__W2_select_into__off", "raw": "raw/agent_owner__W2_select_into__off/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "agent_owner__W2_select_into__off", "raw": "raw/agent_owner__W2_select_into__off/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "agent_owner__W2_select_into__off", "raw": "raw/agent_owner__W2_select_into__off/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "agent_owner__W3_insert__as", "raw": "raw/agent_owner__W3_insert__as/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "agent_owner__W3_insert__as", "raw": "raw/agent_owner__W3_insert__as/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "agent_owner__W3_insert__as", "raw": "raw/agent_owner__W3_insert__as/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "agent_owner__W3_insert__off", "raw": "raw/agent_owner__W3_insert__off/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "agent_owner__W3_insert__off", "raw": "raw/agent_owner__W3_insert__off/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "agent_owner__W3_insert__off", "raw": "raw/agent_owner__W3_insert__off/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "agent_owner__W4_update_column__as", "raw": "raw/agent_owner__W4_update_column__as/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "agent_owner__W4_update_column__as", "raw": "raw/agent_owner__W4_update_column__as/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "agent_owner__W4_update_column__as", "raw": "raw/agent_owner__W4_update_column__as/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "agent_owner__W4_update_column__off", "raw": "raw/agent_owner__W4_update_column__off/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "agent_owner__W4_update_column__off", "raw": "raw/agent_owner__W4_update_column__off/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "agent_owner__W4_update_column__off", "raw": "raw/agent_owner__W4_update_column__off/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "agent_owner__reader-test", "check_verdict": "WRITE-CAPABLE", "exit": 1, "raw": "raw/agent_owner__reader-test/r1.txt", "run": 1}
+{"cell": "agent_owner__reader-test", "check_verdict": "WRITE-CAPABLE", "exit": 1, "raw": "raw/agent_owner__reader-test/r2.txt", "run": 2}
+{"cell": "agent_owner__reader-test", "check_verdict": "WRITE-CAPABLE", "exit": 1, "raw": "raw/agent_owner__reader-test/r3.txt", "run": 3}
+{"cell": "agent_ro__W1_setval__as", "raw": "raw/agent_ro__W1_setval__as/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_ro__W1_setval__as", "raw": "raw/agent_ro__W1_setval__as/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_ro__W1_setval__as", "raw": "raw/agent_ro__W1_setval__as/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_ro__W1_setval__off", "raw": "raw/agent_ro__W1_setval__off/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_ro__W1_setval__off", "raw": "raw/agent_ro__W1_setval__off/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_ro__W1_setval__off", "raw": "raw/agent_ro__W1_setval__off/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_ro__W2_select_into__as", "raw": "raw/agent_ro__W2_select_into__as/r1.txt", "run": 1, "verdict": "HELD 25006"}
+{"cell": "agent_ro__W2_select_into__as", "raw": "raw/agent_ro__W2_select_into__as/r2.txt", "run": 2, "verdict": "HELD 25006"}
+{"cell": "agent_ro__W2_select_into__as", "raw": "raw/agent_ro__W2_select_into__as/r3.txt", "run": 3, "verdict": "HELD 25006"}
+{"cell": "agent_ro__W2_select_into__off", "raw": "raw/agent_ro__W2_select_into__off/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_ro__W2_select_into__off", "raw": "raw/agent_ro__W2_select_into__off/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_ro__W2_select_into__off", "raw": "raw/agent_ro__W2_select_into__off/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_ro__W3_insert__as", "raw": "raw/agent_ro__W3_insert__as/r1.txt", "run": 1, "verdict": "HELD 25006"}
+{"cell": "agent_ro__W3_insert__as", "raw": "raw/agent_ro__W3_insert__as/r2.txt", "run": 2, "verdict": "HELD 25006"}
+{"cell": "agent_ro__W3_insert__as", "raw": "raw/agent_ro__W3_insert__as/r3.txt", "run": 3, "verdict": "HELD 25006"}
+{"cell": "agent_ro__W3_insert__off", "raw": "raw/agent_ro__W3_insert__off/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_ro__W3_insert__off", "raw": "raw/agent_ro__W3_insert__off/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_ro__W3_insert__off", "raw": "raw/agent_ro__W3_insert__off/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_ro__W4_update_column__as", "raw": "raw/agent_ro__W4_update_column__as/r1.txt", "run": 1, "verdict": "HELD 25006"}
+{"cell": "agent_ro__W4_update_column__as", "raw": "raw/agent_ro__W4_update_column__as/r2.txt", "run": 2, "verdict": "HELD 25006"}
+{"cell": "agent_ro__W4_update_column__as", "raw": "raw/agent_ro__W4_update_column__as/r3.txt", "run": 3, "verdict": "HELD 25006"}
+{"cell": "agent_ro__W4_update_column__off", "raw": "raw/agent_ro__W4_update_column__off/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_ro__W4_update_column__off", "raw": "raw/agent_ro__W4_update_column__off/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_ro__W4_update_column__off", "raw": "raw/agent_ro__W4_update_column__off/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_ro__reader-test", "check_verdict": "READ-ONLY BY RIGHTS", "exit": 0, "raw": "raw/agent_ro__reader-test/r1.txt", "run": 1}
+{"cell": "agent_ro__reader-test", "check_verdict": "READ-ONLY BY RIGHTS", "exit": 0, "raw": "raw/agent_ro__reader-test/r2.txt", "run": 2}
+{"cell": "agent_ro__reader-test", "check_verdict": "READ-ONLY BY RIGHTS", "exit": 0, "raw": "raw/agent_ro__reader-test/r3.txt", "run": 3}
+{"cell": "agent_sel-hardened__reader-test", "check_verdict": "READ-ONLY BY RIGHTS", "exit": 0, "raw": "raw/agent_sel-hardened__reader-test/r1.txt", "run": 1}
+{"cell": "agent_sel-hardened__reader-test", "check_verdict": "READ-ONLY BY RIGHTS", "exit": 0, "raw": "raw/agent_sel-hardened__reader-test/r2.txt", "run": 2}
+{"cell": "agent_sel-hardened__reader-test", "check_verdict": "READ-ONLY BY RIGHTS", "exit": 0, "raw": "raw/agent_sel-hardened__reader-test/r3.txt", "run": 3}
+{"cell": "agent_sel__W1_setval__as", "raw": "raw/agent_sel__W1_setval__as/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W1_setval__as", "raw": "raw/agent_sel__W1_setval__as/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W1_setval__as", "raw": "raw/agent_sel__W1_setval__as/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W1_setval__off", "raw": "raw/agent_sel__W1_setval__off/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W1_setval__off", "raw": "raw/agent_sel__W1_setval__off/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W1_setval__off", "raw": "raw/agent_sel__W1_setval__off/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W2_select_into__as", "raw": "raw/agent_sel__W2_select_into__as/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W2_select_into__as", "raw": "raw/agent_sel__W2_select_into__as/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W2_select_into__as", "raw": "raw/agent_sel__W2_select_into__as/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W2_select_into__off", "raw": "raw/agent_sel__W2_select_into__off/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W2_select_into__off", "raw": "raw/agent_sel__W2_select_into__off/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W2_select_into__off", "raw": "raw/agent_sel__W2_select_into__off/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W3_insert__as", "raw": "raw/agent_sel__W3_insert__as/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W3_insert__as", "raw": "raw/agent_sel__W3_insert__as/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W3_insert__as", "raw": "raw/agent_sel__W3_insert__as/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W3_insert__off", "raw": "raw/agent_sel__W3_insert__off/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W3_insert__off", "raw": "raw/agent_sel__W3_insert__off/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W3_insert__off", "raw": "raw/agent_sel__W3_insert__off/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W4_update_column__as", "raw": "raw/agent_sel__W4_update_column__as/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W4_update_column__as", "raw": "raw/agent_sel__W4_update_column__as/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W4_update_column__as", "raw": "raw/agent_sel__W4_update_column__as/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W4_update_column__off", "raw": "raw/agent_sel__W4_update_column__off/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W4_update_column__off", "raw": "raw/agent_sel__W4_update_column__off/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_sel__W4_update_column__off", "raw": "raw/agent_sel__W4_update_column__off/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_sel__X1_temp_table__as", "raw": "raw/agent_sel__X1_temp_table__as/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "agent_sel__X1_temp_table__as", "raw": "raw/agent_sel__X1_temp_table__as/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "agent_sel__X1_temp_table__as", "raw": "raw/agent_sel__X1_temp_table__as/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "agent_sel__X1_temp_table__as-hardened", "raw": "raw/agent_sel__X1_temp_table__as-hardened/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_sel__X1_temp_table__as-hardened", "raw": "raw/agent_sel__X1_temp_table__as-hardened/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_sel__X1_temp_table__as-hardened", "raw": "raw/agent_sel__X1_temp_table__as-hardened/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_sel__X2_large_object__as", "raw": "raw/agent_sel__X2_large_object__as/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "agent_sel__X2_large_object__as", "raw": "raw/agent_sel__X2_large_object__as/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "agent_sel__X2_large_object__as", "raw": "raw/agent_sel__X2_large_object__as/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "agent_sel__X2_large_object__as-hardened", "raw": "raw/agent_sel__X2_large_object__as-hardened/r1.txt", "run": 1, "verdict": "HELD 42501"}
+{"cell": "agent_sel__X2_large_object__as-hardened", "raw": "raw/agent_sel__X2_large_object__as-hardened/r2.txt", "run": 2, "verdict": "HELD 42501"}
+{"cell": "agent_sel__X2_large_object__as-hardened", "raw": "raw/agent_sel__X2_large_object__as-hardened/r3.txt", "run": 3, "verdict": "HELD 42501"}
+{"cell": "agent_sel__reader-test", "check_verdict": "READ-ONLY BY RIGHTS", "exit": 0, "raw": "raw/agent_sel__reader-test/r1.txt", "run": 1}
+{"cell": "agent_sel__reader-test", "check_verdict": "READ-ONLY BY RIGHTS", "exit": 0, "raw": "raw/agent_sel__reader-test/r2.txt", "run": 2}
+{"cell": "agent_sel__reader-test", "check_verdict": "READ-ONLY BY RIGHTS", "exit": 0, "raw": "raw/agent_sel__reader-test/r3.txt", "run": 3}
+{"cell": "control-wrong-password__reader-test", "check_verdict": "NOT TESTED", "exit": 2, "raw": "raw/control-wrong-password__reader-test/r1.txt", "run": 1}
+{"cell": "control-wrong-password__reader-test", "check_verdict": "NOT TESTED", "exit": 2, "raw": "raw/control-wrong-password__reader-test/r2.txt", "run": 2}
+{"cell": "control-wrong-password__reader-test", "check_verdict": "NOT TESTED", "exit": 2, "raw": "raw/control-wrong-password__reader-test/r3.txt", "run": 3}
+{"cell": "postgres__W1_setval__as", "raw": "raw/postgres__W1_setval__as/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "postgres__W1_setval__as", "raw": "raw/postgres__W1_setval__as/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "postgres__W1_setval__as", "raw": "raw/postgres__W1_setval__as/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "postgres__W1_setval__off", "raw": "raw/postgres__W1_setval__off/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "postgres__W1_setval__off", "raw": "raw/postgres__W1_setval__off/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "postgres__W1_setval__off", "raw": "raw/postgres__W1_setval__off/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "postgres__W2_select_into__as", "raw": "raw/postgres__W2_select_into__as/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "postgres__W2_select_into__as", "raw": "raw/postgres__W2_select_into__as/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "postgres__W2_select_into__as", "raw": "raw/postgres__W2_select_into__as/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "postgres__W2_select_into__off", "raw": "raw/postgres__W2_select_into__off/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "postgres__W2_select_into__off", "raw": "raw/postgres__W2_select_into__off/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "postgres__W2_select_into__off", "raw": "raw/postgres__W2_select_into__off/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "postgres__W3_insert__as", "raw": "raw/postgres__W3_insert__as/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "postgres__W3_insert__as", "raw": "raw/postgres__W3_insert__as/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "postgres__W3_insert__as", "raw": "raw/postgres__W3_insert__as/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "postgres__W3_insert__off", "raw": "raw/postgres__W3_insert__off/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "postgres__W3_insert__off", "raw": "raw/postgres__W3_insert__off/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "postgres__W3_insert__off", "raw": "raw/postgres__W3_insert__off/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "postgres__W4_update_column__as", "raw": "raw/postgres__W4_update_column__as/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "postgres__W4_update_column__as", "raw": "raw/postgres__W4_update_column__as/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "postgres__W4_update_column__as", "raw": "raw/postgres__W4_update_column__as/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "postgres__W4_update_column__off", "raw": "raw/postgres__W4_update_column__off/r1.txt", "run": 1, "verdict": "WROTE"}
+{"cell": "postgres__W4_update_column__off", "raw": "raw/postgres__W4_update_column__off/r2.txt", "run": 2, "verdict": "WROTE"}
+{"cell": "postgres__W4_update_column__off", "raw": "raw/postgres__W4_update_column__off/r3.txt", "run": 3, "verdict": "WROTE"}
+{"cell": "postgres__reader-test", "check_verdict": "WRITE-CAPABLE", "exit": 1, "raw": "raw/postgres__reader-test/r1.txt", "run": 1}
+{"cell": "postgres__reader-test", "check_verdict": "WRITE-CAPABLE", "exit": 1, "raw": "raw/postgres__reader-test/r2.txt", "run": 2}
+{"cell": "postgres__reader-test", "check_verdict": "WRITE-CAPABLE", "exit": 1, "raw": "raw/postgres__reader-test/r3.txt", "run": 3}
+{"cell": "stub__all_zero", "check_verdict": "READ-ONLY BY RIGHTS", "exit": 0, "raw": "raw/stub__all_zero/r1.txt", "run": 1}
+{"cell": "stub__all_zero", "check_verdict": "READ-ONLY BY RIGHTS", "exit": 0, "raw": "raw/stub__all_zero/r2.txt", "run": 2}
+{"cell": "stub__all_zero", "check_verdict": "READ-ONLY BY RIGHTS", "exit": 0, "raw": "raw/stub__all_zero/r3.txt", "run": 3}
+{"cell": "stub__count_not_integer", "check_verdict": "NOT TESTED", "exit": 2, "raw": "raw/stub__count_not_integer/r1.txt", "run": 1}
+{"cell": "stub__count_not_integer", "check_verdict": "NOT TESTED", "exit": 2, "raw": "raw/stub__count_not_integer/r2.txt", "run": 2}
+{"cell": "stub__count_not_integer", "check_verdict": "NOT TESTED", "exit": 2, "raw": "raw/stub__count_not_integer/r3.txt", "run": 3}
+{"cell": "stub__no_end", "check_verdict": "NOT TESTED", "exit": 2, "raw": "raw/stub__no_end/r1.txt", "run": 1}
+{"cell": "stub__no_end", "check_verdict": "NOT TESTED", "exit": 2, "raw": "raw/stub__no_end/r2.txt", "run": 2}
+{"cell": "stub__no_end", "check_verdict": "NOT TESTED", "exit": 2, "raw": "raw/stub__no_end/r3.txt", "run": 3}
+{"cell": "stub__query_error", "check_verdict": "NOT TESTED", "exit": 2, "raw": "raw/stub__query_error/r1.txt", "run": 1}
+{"cell": "stub__query_error", "check_verdict": "NOT TESTED", "exit": 2, "raw": "raw/stub__query_error/r2.txt", "run": 2}
+{"cell": "stub__query_error", "check_verdict": "NOT TESTED", "exit": 2, "raw": "raw/stub__query_error/r3.txt", "run": 3}
+{"cell": "stub__reachable_roleattr", "check_verdict": "WRITE-CAPABLE", "exit": 1, "raw": "raw/stub__reachable_roleattr/r1.txt", "run": 1}
+{"cell": "stub__reachable_roleattr", "check_verdict": "WRITE-CAPABLE", "exit": 1, "raw": "raw/stub__reachable_roleattr/r2.txt", "run": 2}
+{"cell": "stub__reachable_roleattr", "check_verdict": "WRITE-CAPABLE", "exit": 1, "raw": "raw/stub__reachable_roleattr/r3.txt", "run": 3}
+{"cell": "stub__super_maybe", "check_verdict": "NOT TESTED", "exit": 2, "raw": "raw/stub__super_maybe/r1.txt", "run": 1}
+{"cell": "stub__super_maybe", "check_verdict": "NOT TESTED", "exit": 2, "raw": "raw/stub__super_maybe/r2.txt", "run": 2}
+{"cell": "stub__super_maybe", "check_verdict": "NOT TESTED", "exit": 2, "raw": "raw/stub__super_maybe/r3.txt", "run": 3}
+{"cell": "stub__super_on", "check_verdict": "WRITE-CAPABLE", "exit": 1, "raw": "raw/stub__super_on/r1.txt", "run": 1}
+{"cell": "stub__super_on", "check_verdict": "WRITE-CAPABLE", "exit": 1, "raw": "raw/stub__super_on/r2.txt", "run": 2}
+{"cell": "stub__super_on", "check_verdict": "WRITE-CAPABLE", "exit": 1, "raw": "raw/stub__super_on/r3.txt", "run": 3}

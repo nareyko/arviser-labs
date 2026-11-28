@@ -1,0 +1,11 @@
+login: postgres
+cell: W2_select_into
+mode: off
+run: 3
+utc: 2026-11-28T10:31:16Z
+control count: 3
+state before (seq|marker_rows|s2_table|large_objects|items_marked): 1|0|0|0|0
+state after  (seq|marker_rows|s2_table|large_objects|items_marked): 1|0|1|0|0
+statement output:
+
+verdict: WROTE

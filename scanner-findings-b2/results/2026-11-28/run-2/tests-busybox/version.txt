@@ -1,0 +1,159 @@
+$ /t/version-disclosure.sh http://ngx-ver/
+FAIL page http://ngx-ver/ (200): Server header with a version: nginx/1.30.8
+FAIL 404-probe http://ngx-ver/vd-probe-91404180191138280 (404): Server header with a version: nginx/1.30.8
+FAIL 404-probe http://ngx-ver/vd-probe-91404180191138280 (404): error page body shows nginx/1.30.8
+FAIL 400-probe http://ngx-ver/ (400): Server header with a version: nginx/1.30.8
+FAIL 400-probe http://ngx-ver/ (400): error page body shows nginx/1.30.8
+exit 1
+
+$ /t/version-disclosure.sh http://ngx-ver:8080/
+ok   page http://ngx-ver:8080/ (200): Server: nginx (product name only)
+ok   404-probe http://ngx-ver:8080/vd-probe-134440252130789930 (404): Server: nginx (product name only)
+ok   400-probe http://ngx-ver:8080/ (400): Server: nginx (product name only)
+exit 0
+
+$ /t/version-disclosure.sh http://ngx-ver:8081/
+FAIL page http://ngx-ver:8081/ (200): X-Powered-By: Express
+FAIL 404-probe http://ngx-ver:8081/vd-probe-17747632370441579 (404): X-Powered-By: Express
+ok   400-probe http://ngx-ver:8081/ (400): Server: nginx (product name only)
+exit 1
+
+$ /t/version-disclosure.sh http://ngx-ver:8082/
+ok   page http://ngx-ver:8082/ (200): Server: nginx (product name only)
+ok   404-probe http://ngx-ver:8082/vd-probe-22051239410093229 (404): Server: nginx (product name only)
+ok   400-probe http://ngx-ver:8082/ (400): Server: nginx (product name only)
+exit 0
+
+$ /t/version-disclosure.sh http://ngx-ver:8083/
+ok   page http://ngx-ver:8083/ (200): Server: nginx (product name only)
+ok   404-probe http://ngx-ver:8083/vd-probe-263548466949744878 (200): Server: nginx (product name only)
+FAIL 400-probe http://ngx-ver:8083/ (400): Server header with a version: nginx/1.30.8
+FAIL 400-probe http://ngx-ver:8083/ (400): error page body shows nginx/1.30.8
+exit 1
+
+$ /t/version-disclosure.sh http://ngx-ver:8084/ http://ngx-ver:8084/api/data
+ok   page http://ngx-ver:8084/ (200): Server: nginx (product name only)
+FAIL page http://ngx-ver:8084/api/data (200): X-Powered-By: Express
+ok   404-probe http://ngx-ver:8084/vd-probe-263548466949744878 (404): Server: nginx (product name only)
+ok   400-probe http://ngx-ver:8084/ (400): Server: nginx (product name only)
+exit 1
+
+$ /t/version-disclosure.sh http://ngx-ver:8084/
+ok   page http://ngx-ver:8084/ (200): Server: nginx (product name only)
+ok   404-probe http://ngx-ver:8084/vd-probe-306584537889396528 (404): Server: nginx (product name only)
+ok   400-probe http://ngx-ver:8084/ (400): Server: nginx (product name only)
+exit 0
+
+$ /t/version-disclosure.sh http://ngx-ver:8085/
+FAIL page http://ngx-ver:8085/ (404): Server header with a version: nginx/1.30.8
+FAIL page http://ngx-ver:8085/ (404): error page body shows nginx/1.30.8
+FAIL 404-probe http://ngx-ver:8085/vd-probe-349620608829048177 (404): Server header with a version: nginx/1.30.8
+FAIL 404-probe http://ngx-ver:8085/vd-probe-349620608829048177 (404): error page body shows nginx/1.30.8
+FAIL 400-probe http://ngx-ver:8085/ (400): Server header with a version: nginx/1.30.8
+FAIL 400-probe http://ngx-ver:8085/ (400): error page body shows nginx/1.30.8
+exit 1
+
+$ /t/version-disclosure.sh http://ngx-ver:8086/
+ok   page http://ngx-ver:8086/ (200): Server: nginx (product name only)
+ok   404-probe http://ngx-ver:8086/vd-probe-392656680768699826 (404): Server: nginx (product name only)
+ok   400-probe http://ngx-ver:8086/ (400): Server: nginx (product name only)
+exit 0
+
+$ /t/version-disclosure.sh http://ngx-ver:8087/
+FAIL page http://ngx-ver:8087/ (200): X-Powered-By: PHP/8.4.1
+FAIL 404-probe http://ngx-ver:8087/vd-probe-435692751708351476 (200): X-Powered-By: PHP/8.4.1
+ok   400-probe http://ngx-ver:8087/ (400): Server: nginx (product name only)
+exit 1
+
+$ /t/version-disclosure.sh https://ngx-ver:8443/
+FAIL page https://ngx-ver:8443/ (200): Server header with a version: nginx/1.30.8
+FAIL 404-probe https://ngx-ver:8443/vd-probe-478728822648003125 (404): Server header with a version: nginx/1.30.8
+FAIL 404-probe https://ngx-ver:8443/vd-probe-478728822648003125 (404): error page body shows nginx/1.30.8
+FAIL 400-probe https://ngx-ver:8443/ (400): Server header with a version: nginx/1.30.8
+FAIL 400-probe https://ngx-ver:8443/ (400): error page body shows nginx/1.30.8
+exit 1
+
+$ /t/version-disclosure.sh https://ngx-ver/
+ERROR page https://ngx-ver/: no HTTP answer, nothing tested
+ERROR 404-probe https://ngx-ver/vd-probe-478728822648003125: no HTTP answer, nothing tested
+ERROR 400-probe https://ngx-ver/: no HTTP answer, nothing tested
+exit 2
+
+$ /t/version-disclosure.sh http://hang:443/
+ERROR page http://hang:443/: no HTTP answer, nothing tested
+ERROR 404-probe http://hang:443/vd-probe-812847034777204258: no HTTP answer, nothing tested
+ERROR 400-probe http://hang:443/: no HTTP answer, nothing tested
+exit 2
+
+$ /t/version-disclosure.sh http://hang:9922/
+ERROR page http://hang:9922/: no HTTP answer, nothing tested
+ERROR 404-probe http://hang:9922/vd-probe-276073459725360340: no HTTP answer, nothing tested
+ERROR 400-probe http://hang:9922/: no HTTP answer, nothing tested
+exit 2
+
+$ /t/version-disclosure.sh http://no-such-host/
+ERROR page http://no-such-host/: no HTTP answer, nothing tested
+ERROR 404-probe http://no-such-host/vd-probe-362145602604663639: no HTTP answer, nothing tested
+ERROR 400-probe http://no-such-host/: no HTTP answer, nothing tested
+exit 2
+
+$ /t/version-disclosure.sh ftp://ngx-ver/
+ERROR ftp://ngx-ver/ is not an http:// or https:// URL, nothing tested
+exit 2
+
+$ /t/version-disclosure.sh http://apache-ver-vuln/ http://apache-ver-vuln/app/ http://apache-ver-vuln/py/
+FAIL page http://apache-ver-vuln/ (200): Server header with a version: Apache/2.4.71 (Unix)
+FAIL page http://apache-ver-vuln/app/ (200): Server header with a version: Apache/2.4.71 (Unix)
+FAIL page http://apache-ver-vuln/app/ (200): X-Powered-By: Express
+FAIL page http://apache-ver-vuln/py/ (200): Server header with a version: gunicorn/23.0.0
+FAIL 404-probe http://apache-ver-vuln/vd-probe-448217745483966938 (404): Server header with a version: Apache/2.4.71 (Unix)
+FAIL 400-probe http://apache-ver-vuln/ (400): Server header with a version: Apache/2.4.71 (Unix)
+exit 1
+
+$ /t/version-disclosure.sh http://apache-ver-fixed/ http://apache-ver-fixed/app/
+ok   page http://apache-ver-fixed/ (200): Server: Apache (product name only)
+ok   page http://apache-ver-fixed/app/ (200): Server: Apache (product name only)
+ok   404-probe http://apache-ver-fixed/vd-probe-491253816423618588 (404): Server: Apache (product name only)
+ok   400-probe http://apache-ver-fixed/ (400): Server: Apache (product name only)
+exit 0
+
+$ /t/version-disclosure.sh http://apache-ver-fixed/py/
+FAIL page http://apache-ver-fixed/py/ (200): Server header with a version: gunicorn/23.0.0
+ok   404-probe http://apache-ver-fixed/vd-probe-534289887363270237 (404): Server: Apache (product name only)
+ok   400-probe http://apache-ver-fixed/ (400): Server: Apache (product name only)
+exit 1
+
+$ /t/version-disclosure.sh http://apache-ver-fixed:8080/py/
+ok   page http://apache-ver-fixed:8080/py/ (200): Server: Apache (product name only)
+ok   404-probe http://apache-ver-fixed:8080/vd-probe-620362030242573536 (404): Server: Apache (product name only)
+ok   400-probe http://apache-ver-fixed:8080/ (400): Server: Apache (product name only)
+exit 0
+
+$ /t/version-disclosure.sh http://app-ver-vuln:3000/ http://app-ver-vuln:3000/api/data
+FAIL page http://app-ver-vuln:3000/ (200): X-Powered-By: Express
+FAIL page http://app-ver-vuln:3000/api/data (200): X-Powered-By: Express
+FAIL 404-probe http://app-ver-vuln:3000/vd-probe-663398101182225186 (404): X-Powered-By: Express
+ok   400-probe http://app-ver-vuln:3000/ (431)
+exit 1
+
+$ /t/version-disclosure.sh http://app-ver-disable:3000/ http://app-ver-disable:3000/api/data
+ok   page http://app-ver-disable:3000/ (200)
+ok   page http://app-ver-disable:3000/api/data (200)
+ok   404-probe http://app-ver-disable:3000/vd-probe-706434173121876835 (404)
+ok   400-probe http://app-ver-disable:3000/ (431)
+exit 0
+
+$ /t/version-disclosure.sh http://app-ver-helmet:3000/ http://app-ver-helmet:3000/api/data
+ok   page http://app-ver-helmet:3000/ (200)
+ok   page http://app-ver-helmet:3000/api/data (200)
+ok   404-probe http://app-ver-helmet:3000/vd-probe-74947024461528485 (404)
+ok   400-probe http://app-ver-helmet:3000/ (431)
+exit 0
+
+$ /t/version-disclosure.sh http://app-ver-pyish:3000/ http://app-ver-pyish:3000/api/data
+FAIL page http://app-ver-pyish:3000/ (200): Server header with a version: gunicorn/23.0.0
+FAIL page http://app-ver-pyish:3000/api/data (200): Server header with a version: gunicorn/23.0.0
+FAIL 404-probe http://app-ver-pyish:3000/vd-probe-835542386940831783 (404): Server header with a version: gunicorn/23.0.0
+ok   400-probe http://app-ver-pyish:3000/ (431)
+exit 1
+

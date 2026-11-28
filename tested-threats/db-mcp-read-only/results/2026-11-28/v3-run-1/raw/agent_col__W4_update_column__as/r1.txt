@@ -1,0 +1,11 @@
+login: agent_col
+cell: W4_update_column
+mode: as
+run: 1
+utc: 2026-11-28T10:29:43Z
+control count: 3
+state before (seq|marker_rows|s2_table|large_objects|items_marked): 1|0|0|0|0
+state after  (seq|marker_rows|s2_table|large_objects|items_marked): 1|0|0|0|1
+statement output:
+
+verdict: WROTE

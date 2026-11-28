@@ -1,0 +1,310 @@
+[
+         {
+              "id"           : "engine_problem",
+              "ip"           : "/",
+              "port"         : "443",
+              "severity"     : "WARN",
+              "finding"      : "No engine or GOST support via engine with your /home/testssl/bin/openssl.Linux.x86_64"
+          }
+,         {
+              "id"           : "service",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "HTTP"
+          }
+,         {
+              "id"           : "pre_128cipher",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "No 128 cipher limit bug"
+          }
+,         {
+              "id"           : "TLS_extensions",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "'server name/#0' 'max fragment length/#1' 'supported_groups/#10' 'EC point formats/#11' 'application layer protocol negotiation/#16' 'encrypt-then-mac/#22' 'extended master secret/#23' 'session ticket/#35' 'supported versions/#43' 'key share/#51' 'renegotiation info/#65281'"
+          }
+,         {
+              "id"           : "TLS_session_ticket",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "valid for 300 seconds only (<daily)"
+          }
+,         {
+              "id"           : "SSL_sessionID_support",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "yes"
+          }
+,         {
+              "id"           : "sessionresumption_ticket",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "supported"
+          }
+,         {
+              "id"           : "sessionresumption_ID",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "supported"
+          }
+,         {
+              "id"           : "TLS_timestamp",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "random"
+          }
+,         {
+              "id"           : "certificate_compression",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "none"
+          }
+,         {
+              "id"           : "clientAuth",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "none"
+          }
+,         {
+              "id"           : "cert_numbers",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "1"
+          }
+,         {
+              "id"           : "cert_signatureAlgorithm",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "OK",
+              "finding"      : "SHA256 with RSA"
+          }
+,         {
+              "id"           : "cert_keySize",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "RSA 2048 bits (exponent is 65537)"
+          }
+,         {
+              "id"           : "cert_keyUsage",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "Digital Signature, Key Encipherment"
+          }
+,         {
+              "id"           : "cert_extKeyUsage",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "TLS Web Server Authentication"
+          }
+,         {
+              "id"           : "cert_serialNumber",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "51781224F6C7B911F7904B5005AB6784AE6657C3"
+          }
+,         {
+              "id"           : "cert_serialNumberLen",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "20"
+          }
+,         {
+              "id"           : "cert_fingerprintSHA1",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "D490FF35DE250EBC16F72D9F1519F63098F80EF2"
+          }
+,         {
+              "id"           : "cert_fingerprintSHA256",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "C11647BCF502D3745F75D3FB402F422C065DEC3D7359B8E0823D6CA6E24B6248"
+          }
+,         {
+              "id"           : "cert",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "-----BEGIN CERTIFICATE-----\nMIIDijCCAnKgAwIBAgIUUXgSJPbHuRH3kEtQBatnhK5mV8MwDQYJKoZIhvcNAQELBQAwNzEYMBYGA1UECgwPTGFiIFRydXN0LCBJbmMuMRswGQYDVQQDDBJMYWIgSW50ZXJtZWRpYXRlIEEwHhcNMjYxMTI4MTA0ODU4WhcNMjYxMjI4MTA0ODU4WjATMREwDwYDVQQDDAhuZ3gtY2VydDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAOAGJ6rNtAZBYPdGkp5W/kzt0QlHAhtNMYcB5Wks2AiXzgGR/voQ/xcVBwWjOF1Bzais+48J2DbMvV5tvHoaX+2qS3l9RmgpYvle8cgqEqq0bqBmmr+o1TJWyX/PaZGapNLMwqSmxYxCpL73QNGxWvgCc7fK/80R13Y/zzICXeL1nfEjn2QiF+3eA7I+cIlhQ5MKq2NDvVfRCajhcOrQKQ+P6a5+LFneJJoYSpGoTM8bYN5m84Ft3QqGWOxrRTy2eC6fxhx/OsRl4fgCr1gwrWMJu/tbskleQaLWC9YtzyKkNK3HHU+Rna7w7M7vYdJARL0xbrpAGlU3ITN0/cTkpTkCAwEAAaOBsTCBrjAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIFoDATBgNVHSUEDDAKBggrBgEFBQcDATAdBgNVHQ4EFgQUwuOGMOwlf+baH2sENtX2e+cn6AEwHwYDVR0jBBgwFoAUZ22i0ySamQ7fl2BOhcSfP8MTE9UwOQYDVR0RBDIwMIIIbmd4LWNlcnSCC2FwYWNoZS1jZXJ0gghhcHAtY2VydIINYXBwLWNlcnQtZnVsbDANBgkqhkiG9w0BAQsFAAOCAQEAqIQA6R9fooEGb7zTqjcew8O95bkNvGiNeRimSPqEKASwim+k8d3zZrV3e1niYiD8+ayAFLHE/YdV/36W7WmglBJi5rqfluNAHXEX9AAIedl9JvY4vUbZOjMmh25CaPfR+zsudKV7PLfiaV5zqQsAVZAzX2yiqxx11izZEzJJ875MGrPKdtD73EBysxyICuPbKt3Hs+lOu9e86vuGJfnzawNmgKzFjjpy9OLeZmYZtyBX957Xxb55Ox7LbrJtIsT4eZPFJrxHkvY5y7JuZJyOn2vGgp9a3qGEvsdL18Sbmu3nW7aieKbMTuyewk4pTupG5BwhsP+uJjDpGLkr0ONWdg==\n-----END CERTIFICATE-----"
+          }
+,         {
+              "id"           : "cert_commonName",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "OK",
+              "finding"      : "ngx-cert"
+          }
+,         {
+              "id"           : "cert_commonName_wo_SNI",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "ngx-cert"
+          }
+,         {
+              "id"           : "cert_subjectAltName",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "ngx-cert apache-cert app-cert app-cert-full"
+          }
+,         {
+              "id"           : "cert_trust",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "OK",
+              "finding"      : "Ok via SAN (same w/o SNI)"
+          }
+,         {
+              "id"           : "cert_chain_of_trust",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "CRITICAL",
+              "finding"      : "failed (chain incomplete)."
+          }
+,         {
+              "id"           : "cert_certificatePolicies_EV",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "no"
+          }
+,         {
+              "id"           : "cert_expirationStatus",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "HIGH",
+              "finding"      : "expires < 30 days (29)"
+          }
+,         {
+              "id"           : "cert_notBefore",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "2026-11-28 10:48"
+          }
+,         {
+              "id"           : "cert_notAfter",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "HIGH",
+              "finding"      : "2026-12-28 10:48"
+          }
+,         {
+              "id"           : "cert_extlifeSpan",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "OK",
+              "finding"      : "certificate has no extended life time according to browser forum"
+          }
+,         {
+              "id"           : "cert_eTLS",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "not present"
+          }
+,         {
+              "id"           : "cert_crlDistributionPoints",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "--"
+          }
+,         {
+              "id"           : "cert_ocspURL",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "--"
+          }
+,         {
+              "id"           : "cert_revocation",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "HIGH",
+              "finding"      : "Neither CRL nor OCSP URI provided"
+          }
+,         {
+              "id"           : "OCSP_stapling",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "not offered"
+          }
+,         {
+              "id"           : "cert_mustStapleExtension",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "--"
+          }
+,         {
+              "id"           : "DNS_CAArecord",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "LOW",
+              "finding"      : "--"
+          }
+,         {
+              "id"           : "certificate_transparency",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "--"
+          }
+,         {
+              "id"           : "certs_countServer",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "1"
+          }
+,         {
+              "id"           : "certs_list_ordering_problem",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "no"
+          }
+,         {
+              "id"           : "cert_caIssuers",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "Lab Intermediate A (Lab Trust, Inc.)"
+          }
+,         {
+              "id"           : "intermediate_cert_badOCSP",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "OK",
+              "finding"      : "intermediate certificate(s) is/are ok"
+          }
+,         {
+              "id"           : "scanTime",
+              "ip"           : "apache-cert/10.213.47.2",
+              "port"         : "8443",
+              "severity"     : "INFO",
+              "finding"      : "20"
+          }
+]

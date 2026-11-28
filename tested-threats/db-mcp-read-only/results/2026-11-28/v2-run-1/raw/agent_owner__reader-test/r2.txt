@@ -1,0 +1,10 @@
+login: agent_owner
+run: 2
+$ sh check-db-login.sh postgresql://agent_owner@<server>:5432/lab
+WRITE-CAPABLE: this login can write: CREATE on 1 schema(s); owns 4 table(s), view(s), sequence(s) or schema(s), so can alter or drop them; INSERT, UPDATE, DELETE or TRUNCATE on 2 table(s), view(s) or foreign table(s); UPDATE or USAGE on 2 sequence(s);
+A read-only flag in the tool is then the only thing between the agent and these writes.
+note: can create temporary tables (TEMPORARY is granted to PUBLIC by default; REVOKE TEMPORARY ON DATABASE <db> FROM PUBLIC).
+not checked: EXECUTE on functions (granted to PUBLIC by default), including SECURITY DEFINER functions and functions that write;
+  creating large objects (lo_create, lo_from_bytea); extension functions such as dblink; other databases on the server;
+  reads the login is allowed; the tool's own authentication and network exposure.
+exit: 1

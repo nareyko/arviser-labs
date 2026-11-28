@@ -1,0 +1,1 @@
+Smoke 2 (2026-11-28T09:51Z to about 09:54Z): the run was interrupted from outside the script (exit 144, no error from the script) while the version test waited on the hung port. Cert results matched EXPECTED.md for every row that ran; the version rows that ran also matched. Not counted as a run. The lab was restarted as run 1.

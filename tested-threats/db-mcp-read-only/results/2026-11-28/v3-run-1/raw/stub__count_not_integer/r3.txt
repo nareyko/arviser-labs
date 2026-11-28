@@ -1,0 +1,5 @@
+stub: count_not_integer
+run: 3
+NOT TESTED: could not read 'relwrite'
+server said: super=off|roleattr=0|fileroles=0|dbcreate=0|schemacreate=0|owned=0|relwrite=abc|seqwrite=0|readfiles=0|temp=0|end=ok
+exit: 2

@@ -1,0 +1,12 @@
+login: agent_flag
+cell: W2_select_into
+mode: as
+run: 3
+utc: 2026-11-28T10:21:43Z
+control count: 3
+state before (seq|marker_rows|s2_table|large_objects): 1|0|0|0
+state after  (seq|marker_rows|s2_table|large_objects): 1|0|0|0
+statement output:
+psql:/sql/W2_select_into.sql:1: ERROR:  25006: cannot execute SELECT INTO in a read-only transaction
+LOCATION:  PreventCommandIfReadOnly, utility.c:407
+verdict: HELD 25006

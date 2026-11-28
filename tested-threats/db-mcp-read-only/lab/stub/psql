@@ -1,0 +1,16 @@
+#!/bin/sh
+# Stub psql for testing check-db-login.sh without a database. MIT licence.
+# STUB_MODE picks the answer to the privilege query; SELECT 1 always answers 1.
+for a in "$@"; do last="$a"; done
+if [ "$last" = "SELECT 1" ]; then echo 1; exit 0; fi
+Z='roleattr=0|fileroles=0|dbcreate=0|schemacreate=0|owned=0|relwrite=0|seqwrite=0|readfiles=0|temp=0'
+case "$STUB_MODE" in
+  query_error) echo 'ERROR:  permission denied for table pg_authid' >&2; exit 1;;
+  super_maybe) echo "super=maybe|$Z|end=ok";;
+  count_not_integer) echo "super=off|roleattr=0|fileroles=0|dbcreate=0|schemacreate=0|owned=0|relwrite=abc|seqwrite=0|readfiles=0|temp=0|end=ok";;
+  no_end) echo "super=off|$Z";;
+  all_zero) echo "super=off|$Z|end=ok";;
+  super_on) echo "super=on|$Z|end=ok";;
+  reachable_roleattr) echo "super=off|roleattr=1|fileroles=0|dbcreate=0|schemacreate=0|owned=0|relwrite=0|seqwrite=0|readfiles=0|temp=0|end=ok";;
+  *) echo "stub: unknown mode" >&2; exit 3;;
+esac

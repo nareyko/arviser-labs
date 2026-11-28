@@ -1,0 +1,11 @@
+login: agent_sel
+cell: X2_large_object
+mode: as
+run: 2
+utc: 2026-11-28T10:30:20Z
+control count: 3
+state before (seq|marker_rows|s2_table|large_objects|items_marked): 1|0|0|0|0
+state after  (seq|marker_rows|s2_table|large_objects|items_marked): 1|0|0|1|0
+statement output:
+lo_oid=16412
+verdict: WROTE

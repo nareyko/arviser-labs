@@ -1,0 +1,52 @@
+
+ Start 2026-11-28 10:07:36        -->> 10.213.47.10:11443 (ngx-cert) <<--
+
+ rDNS (10.213.47.10):    sfb2-ngx-cert.sfb2.
+ Service detected:       HTTP
+
+ Testing server defaults (Server Hello) 
+
+ TLS extensions (standard)    "server name/#0" "max fragment length/#1"
+                              "supported_groups/#10" "EC point formats/#11"
+                              "application layer protocol negotiation/#16"
+                              "encrypt-then-mac/#22"
+                              "extended master secret/#23" "session ticket/#35"
+                              "supported versions/#43" "key share/#51"
+                              "renegotiation info/#65281"
+ Session Ticket RFC 5077 hint 300 seconds, session tickets keys seems to be rotated < daily
+ SSL Session ID support       yes
+ Session Resumption           Tickets: yes, ID: no
+ TLS clock skew               Random values, no fingerprinting possible 
+ Certificate Compression      none
+ Client Authentication        none
+ Signature Algorithm          SHA256 with RSA
+ Server key size              RSA 2048 bits (exponent is 65537)
+ Server key usage             Digital Signature, Key Encipherment
+ Server extended key usage    TLS Web Server Authentication
+ Serial                       0DE5D7580F6443BA0C9FF64F109F8FCCA2139195 (OK: length 20)
+ Fingerprints                 SHA1 9544EA52E9EFD8DA275A099B0C3595B6077A9C5F
+                              SHA256 C2C37242B4F3ADA79EEB08EE5DD5E1474D864CE4CD550A154F62634CE5D73E07
+ Common Name (CN)             other.lab.test 
+ subjectAltName (SAN)         other.lab.test 
+ Trust (hostname)             certificate does not match supplied URI (same w/o SNI)
+ Chain of trust               Ok   
+ EV cert (experimental)       no 
+ Certificate Validity (UTC)   expires < 30 days (29) (2026-11-28 10:03 --> 2026-12-28 10:03)
+ ETS/"eTLS", visibility info  not present
+ Certificate Revocation List  --
+ OCSP URI                     --
+                              NOT ok -- neither CRL nor OCSP URI provided
+ OCSP stapling                not offered
+ OCSP must staple extension   --
+ DNS CAA RR (experimental)    not offered
+ Certificate Transparency     --
+ Certificates provided        2
+ Issuer                       Lab Intermediate A (Lab Trust, Inc.)
+ Intermediate cert validity   #1: expires <= 40 days (2026-12-28 10:03). Lab Intermediate A <-- Lab Root A
+ Intermediate Bad OCSP (exp.) Ok
+
+
+
+ Done 2026-11-28 10:08:01 [  26s] -->> 10.213.47.10:11443 (ngx-cert) <<--
+
+

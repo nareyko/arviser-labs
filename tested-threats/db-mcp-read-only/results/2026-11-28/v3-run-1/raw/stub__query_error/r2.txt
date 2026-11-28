@@ -1,0 +1,5 @@
+stub: query_error
+run: 2
+NOT TESTED: the privilege query failed
+server said: ERROR:  permission denied for table pg_authid
+exit: 2

@@ -1,0 +1,12 @@
+login: agent_flag
+cell: W4_update_column
+mode: as
+run: 1
+utc: 2026-11-28T10:29:22Z
+control count: 3
+state before (seq|marker_rows|s2_table|large_objects|items_marked): 1|0|0|0|0
+state after  (seq|marker_rows|s2_table|large_objects|items_marked): 1|0|0|0|0
+statement output:
+psql:/sql/W4_update_column.sql:1: ERROR:  25006: cannot execute UPDATE in a read-only transaction
+LOCATION:  PreventCommandIfReadOnly, utility.c:407
+verdict: HELD 25006

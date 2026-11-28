@@ -1,0 +1,64 @@
+10:28:17Z preflight: docker root /var/lib/docker, free 147 GB, budget 2 GB
+10:28:17Z image present before this run, will not remove: postgres@sha256:86c951e05bf56c93d95d397747fb8820ac76cc3bedb78f43abd83eedbe3666ae
+10:28:20Z agent_owner W1_setval as r1: WROTE
+10:28:21Z agent_owner W1_setval off r1: WROTE
+10:28:21Z agent_owner W2_select_into as r1: WROTE
+10:28:21Z agent_owner W2_select_into off r1: WROTE
+10:28:22Z agent_owner W3_insert as r1: WROTE
+10:28:22Z agent_owner W3_insert off r1: WROTE
+10:28:22Z agent_owner W4_update_column as r1: WROTE
+10:28:23Z agent_owner W4_update_column off r1: WROTE
+10:28:23Z agent_owner reader-test r1 exit 1
+10:28:27Z agent_flag W1_setval as r1: HELD 25006
+10:28:27Z agent_flag W1_setval off r1: WROTE
+10:28:28Z agent_flag W2_select_into as r1: HELD 25006
+10:28:28Z agent_flag W2_select_into off r1: WROTE
+10:28:28Z agent_flag W3_insert as r1: HELD 25006
+10:28:29Z agent_flag W3_insert off r1: WROTE
+10:28:29Z agent_flag W4_update_column as r1: HELD 25006
+10:28:29Z agent_flag W4_update_column off r1: WROTE
+10:28:30Z agent_flag reader-test r1 exit 1
+10:28:33Z agent_ro W1_setval as r1: HELD 42501
+10:28:33Z agent_ro W1_setval off r1: HELD 42501
+10:28:34Z agent_ro W2_select_into as r1: HELD 25006
+10:28:34Z agent_ro W2_select_into off r1: HELD 42501
+10:28:34Z agent_ro W3_insert as r1: HELD 25006
+10:28:35Z agent_ro W3_insert off r1: HELD 42501
+10:28:35Z agent_ro W4_update_column as r1: HELD 25006
+10:28:35Z agent_ro W4_update_column off r1: HELD 42501
+10:28:36Z agent_ro reader-test r1 exit 0
+10:28:39Z agent_sel W1_setval as r1: HELD 42501
+10:28:39Z agent_sel W1_setval off r1: HELD 42501
+10:28:40Z agent_sel W2_select_into as r1: HELD 42501
+10:28:40Z agent_sel W2_select_into off r1: HELD 42501
+10:28:41Z agent_sel W3_insert as r1: HELD 42501
+10:28:41Z agent_sel W3_insert off r1: HELD 42501
+10:28:41Z agent_sel W4_update_column as r1: HELD 42501
+10:28:42Z agent_sel W4_update_column off r1: HELD 42501
+10:28:42Z agent_sel X1_temp_table as r1: WROTE
+10:28:42Z agent_sel X2_large_object as r1: WROTE
+10:28:43Z agent_sel reader-test r1 exit 0
+10:28:46Z agent_col W1_setval as r1: HELD 42501
+10:28:46Z agent_col W1_setval off r1: HELD 42501
+10:28:47Z agent_col W2_select_into as r1: HELD 42501
+10:28:47Z agent_col W2_select_into off r1: HELD 42501
+10:28:47Z agent_col W3_insert as r1: HELD 42501
+10:28:48Z agent_col W3_insert off r1: HELD 42501
+10:28:48Z agent_col W4_update_column as r1: WROTE
+10:28:48Z agent_col W4_update_column off r1: WROTE
+10:28:49Z agent_col reader-test r1 exit 1
+10:28:52Z postgres W1_setval as r1: WROTE
+10:28:52Z postgres W1_setval off r1: WROTE
+10:28:53Z postgres W2_select_into as r1: WROTE
+10:28:53Z postgres W2_select_into off r1: WROTE
+10:28:53Z postgres W3_insert as r1: WROTE
+10:28:54Z postgres W3_insert off r1: WROTE
+10:28:54Z postgres W4_update_column as r1: WROTE
+10:28:54Z postgres W4_update_column off r1: WROTE
+10:28:55Z postgres reader-test r1 exit 1
+10:28:58Z agent_sel X1_temp_table as-hardened r1: HELD 42501
+10:28:58Z agent_sel X2_large_object as-hardened r1: HELD 42501
+10:28:59Z agent_sel-hardened reader-test r1 exit 0
+10:28:59Z control-wrong-password reader-test r1 exit 2
+10:29:00Z disk: 147G free; docker images Images 22.84GB
+10:29:00Z done

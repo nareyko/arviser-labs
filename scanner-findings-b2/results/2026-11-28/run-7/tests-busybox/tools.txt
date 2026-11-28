@@ -1,0 +1,24 @@
+$ -e CAFILE=/c/trust-root.pem -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail sort mktemp openssl timeout cat rm mkdir; do [ $x = timeout ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/cert-trust.sh ngx-cert:8443
+ERROR timeout not found, nothing tested
+exit 2
+
+$ -e CAFILE=/c/trust-root.pem -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail sort mktemp openssl timeout cat rm mkdir; do [ $x = openssl ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/cert-trust.sh ngx-cert:8443
+ERROR openssl not found, nothing tested
+exit 2
+
+$ -e CAFILE=/c/trust-root.pem -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail sort mktemp openssl timeout cat rm mkdir; do [ $x = sort ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/cert-trust.sh ngx-cert:443
+ERROR sort not found, nothing tested
+exit 2
+
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail sort mktemp openssl timeout cat rm mkdir; do [ $x = curl ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/version-disclosure.sh http://ngx-ver/
+ERROR curl not found, nothing tested
+exit 2
+
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail sort mktemp openssl timeout cat rm mkdir; do [ $x = awk ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/version-disclosure.sh http://ngx-ver/
+ERROR awk not found, nothing tested
+exit 2
+
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail sort mktemp openssl timeout cat rm mkdir; do [ $x = mktemp ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/version-disclosure.sh http://ngx-ver/
+ERROR mktemp not found, nothing tested
+exit 2
+

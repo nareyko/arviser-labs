@@ -1,0 +1,12 @@
+login: agent_sel
+cell: X2_large_object
+mode: as-hardened
+run: 3
+utc: 2026-11-28T10:31:22Z
+control count: 3
+state before (seq|marker_rows|s2_table|large_objects|items_marked): 1|0|0|0|0
+state after  (seq|marker_rows|s2_table|large_objects|items_marked): 1|0|0|0|0
+statement output:
+psql:/sql/X2_large_object.sql:1: ERROR:  42501: permission denied for function lo_from_bytea
+LOCATION:  aclcheck_error, aclchk.c:2793
+verdict: HELD 42501

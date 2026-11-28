@@ -1,0 +1,160 @@
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh ngx-cert:443
+ok   ngx-cert:443 name ngx-cert: chain verified, 2 certificate(s) sent, leaf CN=ngx-cert, not after Dec 28 11:41:31 2026 GMT
+exit 0
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh ngx-cert:8443
+FAIL ngx-cert:8443 name ngx-cert: 21 (unable to verify the first certificate)
+     first error: 20 (unable to get local issuer certificate)
+     leaf: CN=ngx-cert, not after Dec 28 11:41:31 2026 GMT; certificates sent: 1
+exit 1
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh ngx-cert:9443
+FAIL ngx-cert:9443 name ngx-cert: 18 (self-signed certificate)
+     first error: 18 (self-signed certificate)
+     leaf: CN=ngx-cert, not after Dec 28 11:41:32 2026 GMT; certificates sent: 1
+exit 1
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh ngx-cert:10443
+FAIL ngx-cert:10443 name ngx-cert: 10 (certificate has expired)
+     first error: 10 (certificate has expired)
+     leaf: CN=ngx-cert, not after Jan  1 00:00:00 2021 GMT; certificates sent: 2
+exit 1
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh ngx-cert:11443
+FAIL ngx-cert:11443 name ngx-cert: 62 (hostname mismatch)
+     first error: 62 (hostname mismatch)
+     leaf: CN=other.lab.test, not after Dec 28 11:41:32 2026 GMT; certificates sent: 2
+exit 1
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh ngx-cert:12443
+FAIL ngx-cert:12443 name ngx-cert: 20 (unable to get local issuer certificate)
+     first error: 20 (unable to get local issuer certificate)
+     leaf: CN=ngx-cert, not after Dec 28 11:41:32 2026 GMT; certificates sent: 2
+exit 1
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh ngx-cert:13443
+FAIL ngx-cert:13443 name ngx-cert: 9 (certificate is not yet valid)
+     first error: 9 (certificate is not yet valid)
+     leaf: CN=ngx-cert, not after Jan  1 00:00:00 2031 GMT; certificates sent: 2
+exit 1
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh ngx-cert:14443
+ok   ngx-cert:14443 name ngx-cert: chain verified, 2 certificate(s) sent, leaf CN=ngx-cert, not after Dec 28 11:41:31 2026 GMT
+exit 0
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh ngx-cert:15443
+FAIL ngx-cert:15443 name ngx-cert: 21 (unable to verify the first certificate)
+     first error: 20 (unable to get local issuer certificate)
+     leaf: CN=ngx-cert, not after Dec 28 11:41:31 2026 GMT; certificates sent: 2
+exit 1
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh ngx-cert:16443
+FAIL ngx-cert:16443 name ngx-cert: 19 (self-signed certificate in certificate chain)
+     first error: 19 (self-signed certificate in certificate chain)
+     leaf: CN=ngx-cert, not after Dec 28 11:41:32 2026 GMT; certificates sent: 3
+exit 1
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh alias-cert:14443
+FAIL alias-cert:14443 name alias-cert: 62 (hostname mismatch)
+     first error: 62 (hostname mismatch)
+     leaf: CN=other.lab.test, not after Dec 28 11:41:32 2026 GMT; certificates sent: 2
+exit 1
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh 10.213.47.10:443
+FAIL 10.213.47.10:443 name 10.213.47.10: 64 (IP address mismatch)
+     first error: 64 (IP address mismatch)
+     leaf: CN=ngx-cert, not after Dec 28 11:41:31 2026 GMT; certificates sent: 2
+exit 1
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh apache-cert:443
+ok   apache-cert:443 name apache-cert: chain verified, 2 certificate(s) sent, leaf CN=ngx-cert, not after Dec 28 11:41:31 2026 GMT
+exit 0
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh apache-cert:8443
+FAIL apache-cert:8443 name apache-cert: 21 (unable to verify the first certificate)
+     first error: 20 (unable to get local issuer certificate)
+     leaf: CN=ngx-cert, not after Dec 28 11:41:31 2026 GMT; certificates sent: 1
+exit 1
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh apache-cert:9443
+ok   apache-cert:9443 name apache-cert: chain verified, 2 certificate(s) sent, leaf CN=ngx-cert, not after Dec 28 11:41:31 2026 GMT
+exit 0
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh app-cert:8443
+FAIL app-cert:8443 name app-cert: 21 (unable to verify the first certificate)
+     first error: 20 (unable to get local issuer certificate)
+     leaf: CN=ngx-cert, not after Dec 28 11:41:31 2026 GMT; certificates sent: 1
+exit 1
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh app-cert-full:8443
+ok   app-cert-full:8443 name app-cert-full: chain verified, 2 certificate(s) sent, leaf CN=ngx-cert, not after Dec 28 11:41:31 2026 GMT
+exit 0
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh ngx-cert:80
+ERROR ngx-cert:80: no certificate received (not a TLS port, or the handshake failed), nothing tested
+exit 2
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh hang:443
+ERROR hang:443: no answer within 10 s, nothing tested
+exit 2
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh hang:9922
+ERROR hang:9922: no certificate received (not a TLS port, or the handshake failed), nothing tested
+exit 2
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh no-such-host:443
+ERROR no-such-host:443: no TCP connection, nothing tested
+exit 2
+
+$ -e CAFILE=/c/trust-root.pem /t/cert-trust.sh [::1]:443
+ERROR [::1]:443: IPv6 addresses are not supported by this test, use a host name; nothing tested
+exit 2
+
+$ -e CAFILE=/c/no-such-file.pem /t/cert-trust.sh ngx-cert:443
+ERROR CAFILE /c/no-such-file.pem not readable, nothing tested
+exit 2
+
+$ -e CAFILE=/c/trust-root-and-intermediate.pem /t/cert-trust.sh ngx-cert:8443
+FAIL ngx-cert:8443 name ngx-cert: the server did not send "O=Lab Trust, Inc., CN=Lab Intermediate A"; this client found it in its own store, clients without it fail
+     leaf: CN=ngx-cert, not after Dec 28 11:41:31 2026 GMT; certificates sent: 1
+exit 1
+
+$ -e CAFILE=/c/trust-root-and-intermediate.pem /t/cert-trust.sh ngx-cert:443
+ok   ngx-cert:443 name ngx-cert: chain verified, 2 certificate(s) sent, leaf CN=ngx-cert, not after Dec 28 11:41:31 2026 GMT
+exit 0
+
+$ /t/cert-trust.sh ngx-cert:443
+FAIL ngx-cert:443 name ngx-cert: 20 (unable to get local issuer certificate)
+     first error: 20 (unable to get local issuer certificate)
+     leaf: CN=ngx-cert, not after Dec 28 11:41:31 2026 GMT; certificates sent: 2
+exit 1
+
+$ naive check against the plain-HTTP port: openssl s_client ... | grep "Verify return code"
+Verification: OK
+Verify return code: 0 (ok)
+
+$ plain check with the intermediate in the client store, leaf-only server: openssl s_client ... | grep "Verify return code"
+Verify return code: 0 (ok)
+
+$ page section 2 command against ngx-cert:8443, root A trusted
+ 0 s:CN=ngx-cert
+Verify return code: 21 (unable to verify the first certificate)
+
+$ page section 2 command against ngx-cert:443, root A trusted
+ 0 s:CN=ngx-cert
+ 1 s:O=Lab Trust, Inc., CN=Lab Intermediate A
+Verify return code: 0 (ok)
+
+$ curl against the leaf-only server, root A trusted
+curl: (60) SSL certificate problem: unable to get local issuer certificate
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the webpage mentioned above.
+curl exit 60
+
+$ curl against the fixed server, root A trusted
+200
+curl exit 0
+

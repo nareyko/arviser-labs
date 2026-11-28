@@ -1,0 +1,1 @@
+Smoke v2-1: every cell matched EXPECTED-v2 (exit codes, verdicts, SQLSTATEs, reader notes, stubs). After it, the reader's check was changed to count distinct objects (it counted one schema once per reachable role) and to count only tables, views, sequences and schemas as owned objects. No exit code or verdict depends on that change. The recorded run is v2-run-1.

@@ -1,0 +1,85 @@
+$ /t/version-disclosure.sh http://ngx-ver/
+FAIL page http://ngx-ver/ (200): Server header with a version: nginx/1.30.8
+FAIL 404-probe http://ngx-ver/vd-probe-887719200860914864 (404): Server header with a version: nginx/1.30.8
+FAIL 404-probe http://ngx-ver/vd-probe-887719200860914864 (404): error page body shows nginx/1.30.8
+FAIL 400-probe http://ngx-ver/ (400): Server header with a version: nginx/1.30.8
+FAIL 400-probe http://ngx-ver/ (400): error page body shows nginx/1.30.8
+exit 1
+
+$ /t/version-disclosure.sh http://ngx-ver:8080/
+ok   page http://ngx-ver:8080/ (200): Server: nginx (product name only)
+ok   404-probe http://ngx-ver:8080/vd-probe-746262549203135881 (404): Server: nginx (product name only)
+ok   400-probe http://ngx-ver:8080/ (400): Server: nginx (product name only)
+exit 0
+
+$ /t/version-disclosure.sh http://ngx-ver:8081/
+FAIL page http://ngx-ver:8081/ (200): X-Powered-By: Express
+FAIL 404-probe http://ngx-ver:8081/vd-probe-730963305427392929 (404): X-Powered-By: Express
+ok   400-probe http://ngx-ver:8081/ (400): Server: nginx (product name only)
+exit 1
+
+$ /t/version-disclosure.sh http://ngx-ver:8082/
+ok   page http://ngx-ver:8082/ (200): Server: nginx (product name only)
+ok   404-probe http://ngx-ver:8082/vd-probe-839345083708662688 (404): Server: nginx (product name only)
+ok   400-probe http://ngx-ver:8082/ (400): Server: nginx (product name only)
+exit 0
+
+$ /t/version-disclosure.sh http://ngx-ver:8083/
+ok   page http://ngx-ver:8083/ (200): Server: nginx (product name only)
+ok   404-probe http://ngx-ver:8083/vd-probe-86802371613518775 (200): Server: nginx (product name only)
+FAIL 400-probe http://ngx-ver:8083/ (400): Server header with a version: nginx/1.30.8
+FAIL 400-probe http://ngx-ver:8083/ (400): error page body shows nginx/1.30.8
+exit 1
+
+$ /t/version-disclosure.sh http://ngx-ver:8084/ http://ngx-ver:8084/api/data
+ok   page http://ngx-ver:8084/ (200): Server: nginx (product name only)
+FAIL page http://ngx-ver:8084/api/data (200): X-Powered-By: Express
+ok   404-probe http://ngx-ver:8084/vd-probe-511467171321981046 (404): Server: nginx (product name only)
+ok   400-probe http://ngx-ver:8084/ (400): Server: nginx (product name only)
+exit 1
+
+$ /t/version-disclosure.sh http://ngx-ver:8084/
+ok   page http://ngx-ver:8084/ (200): Server: nginx (product name only)
+ok   404-probe http://ngx-ver:8084/vd-probe-96782452818898128 (404): Server: nginx (product name only)
+ok   400-probe http://ngx-ver:8084/ (400): Server: nginx (product name only)
+exit 0
+
+$ /t/version-disclosure.sh http://ngx-ver:8085/
+FAIL page http://ngx-ver:8085/ (404): Server header with a version: nginx/1.30.8
+FAIL page http://ngx-ver:8085/ (404): error page body shows nginx/1.30.8
+FAIL 404-probe http://ngx-ver:8085/vd-probe-339498585128163655 (404): Server header with a version: nginx/1.30.8
+FAIL 404-probe http://ngx-ver:8085/vd-probe-339498585128163655 (404): error page body shows nginx/1.30.8
+FAIL 400-probe http://ngx-ver:8085/ (400): Server header with a version: nginx/1.30.8
+FAIL 400-probe http://ngx-ver:8085/ (400): error page body shows nginx/1.30.8
+exit 1
+
+$ /t/version-disclosure.sh http://ngx-ver:8086/
+ok   page http://ngx-ver:8086/ (200): Server: nginx (product name only)
+ok   404-probe http://ngx-ver:8086/vd-probe-744347237978117263 (404): Server: nginx (product name only)
+ok   400-probe http://ngx-ver:8086/ (400): Server: nginx (product name only)
+exit 0
+
+$ /t/version-disclosure.sh http://ngx-ver:8087/
+FAIL page http://ngx-ver:8087/ (200): X-Powered-By: PHP/8.4.1
+FAIL 404-probe http://ngx-ver:8087/vd-probe-966779058751100991 (200): X-Powered-By: PHP/8.4.1
+ok   400-probe http://ngx-ver:8087/ (400): Server: nginx (product name only)
+exit 1
+
+$ /t/version-disclosure.sh https://ngx-ver:8443/
+FAIL page https://ngx-ver:8443/ (200): Server header with a version: nginx/1.30.8
+FAIL 404-probe https://ngx-ver:8443/vd-probe-729656040723920872 (404): Server header with a version: nginx/1.30.8
+FAIL 404-probe https://ngx-ver:8443/vd-probe-729656040723920872 (404): error page body shows nginx/1.30.8
+FAIL 400-probe https://ngx-ver:8443/ (400): Server header with a version: nginx/1.30.8
+FAIL 400-probe https://ngx-ver:8443/ (400): error page body shows nginx/1.30.8
+exit 1
+
+$ /t/version-disclosure.sh https://ngx-ver/
+ERROR page https://ngx-ver/: no HTTP answer, nothing tested
+ERROR 404-probe https://ngx-ver/vd-probe-714341311637260859: no HTTP answer, nothing tested
+ERROR 400-probe https://ngx-ver/: no HTTP answer, nothing tested
+exit 2
+
+$ /t/version-disclosure.sh http://hang:443/
+ERROR page http://hang:443/: no HTTP answer, nothing tested
+ERROR 404-probe http://hang:443/vd-probe-670364813406584182: no HTTP answer, nothing tested
+ERROR 400-probe http://hang:443/: no HTTP answer, nothing tested

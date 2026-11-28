@@ -1,0 +1,5 @@
+stub: no_end
+run: 3
+NOT TESTED: the answer was incomplete
+server said: super=off|roleattr=0|fileroles=0|dbcreate=0|schemacreate=0|owned=0|relwrite=0|seqwrite=0|readfiles=0|temp=0
+exit: 2

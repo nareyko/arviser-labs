@@ -1,0 +1,352 @@
+[
+         {
+              "id"           : "engine_problem",
+              "ip"           : "/",
+              "port"         : "443",
+              "severity"     : "WARN",
+              "finding"      : "No engine or GOST support via engine with your /home/testssl/bin/openssl.Linux.x86_64"
+          }
+,         {
+              "id"           : "service",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "HTTP"
+          }
+,         {
+              "id"           : "pre_128cipher",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "No 128 cipher limit bug"
+          }
+,         {
+              "id"           : "TLS_extensions",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "'server name/#0' 'max fragment length/#1' 'supported_groups/#10' 'EC point formats/#11' 'application layer protocol negotiation/#16' 'encrypt-then-mac/#22' 'extended master secret/#23' 'session ticket/#35' 'supported versions/#43' 'key share/#51' 'renegotiation info/#65281'"
+          }
+,         {
+              "id"           : "TLS_session_ticket",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "valid for 300 seconds only (<daily)"
+          }
+,         {
+              "id"           : "SSL_sessionID_support",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "yes"
+          }
+,         {
+              "id"           : "sessionresumption_ticket",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "supported"
+          }
+,         {
+              "id"           : "sessionresumption_ID",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "not supported"
+          }
+,         {
+              "id"           : "TLS_timestamp",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "random"
+          }
+,         {
+              "id"           : "certificate_compression",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "none"
+          }
+,         {
+              "id"           : "clientAuth",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "none"
+          }
+,         {
+              "id"           : "cert_numbers",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "1"
+          }
+,         {
+              "id"           : "cert_signatureAlgorithm",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "OK",
+              "finding"      : "SHA256 with RSA"
+          }
+,         {
+              "id"           : "cert_keySize",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "RSA 2048 bits (exponent is 65537)"
+          }
+,         {
+              "id"           : "cert_keyUsage",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "Digital Signature, Key Encipherment"
+          }
+,         {
+              "id"           : "cert_extKeyUsage",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "TLS Web Server Authentication"
+          }
+,         {
+              "id"           : "cert_serialNumber",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "52482E1E3715351960D9A3BFA8B9629190428C35"
+          }
+,         {
+              "id"           : "cert_serialNumberLen",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "20"
+          }
+,         {
+              "id"           : "cert_fingerprintSHA1",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "7BBAA83C6CABC1D5E5648E6951FD6BCB19157175"
+          }
+,         {
+              "id"           : "cert_fingerprintSHA256",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "A3C9DC0AD2C3489126D62D8C4E4511AF9A106D90763FD5419CB944BF3BC5CEB6"
+          }
+,         {
+              "id"           : "cert",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "-----BEGIN CERTIFICATE-----\nMIIDijCCAnKgAwIBAgIUUkguHjcVNRlg2aO/qLlikZBCjDUwDQYJKoZIhvcNAQELBQAwNzEYMBYGA1UECgwPTGFiIFRydXN0LCBJbmMuMRswGQYDVQQDDBJMYWIgSW50ZXJtZWRpYXRlIEEwHhcNMjYxMTI4MTA0MDQ3WhcNMjYxMjI4MTA0MDQ3WjATMREwDwYDVQQDDAhuZ3gtY2VydDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAOvdCAqXqwms1ShWI1Zsks6zBzM5VtL7ZgaR+W6FR5/VnZelcuYl0vtlc5hgr474XofS6zig2VWAK1QCPDo2Z5x6kD/kDJ98ur+yjS5taRAdNgxQfwIlawIEzA7NOBvKGFyxGdm4wqHrEUMhNaDT9WB8F28Wrn0zsY7UkEdsZc4wpAxefN6petOdF2fygu5Lc0VqUQXXgwrk5NZTsr7b1sLrXeMTeHj+qr1z8AmVkfrUzrUg2G4RrLEjx3uD6AQi+nHoof2/cKQYaX1iDlZnhCwsP0hRt1tFqw3Ho/LFiqlz8f79iXIS7veIBtOXZWg12+/YR1iSzjTaCC8N96WHEEcCAwEAAaOBsTCBrjAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIFoDATBgNVHSUEDDAKBggrBgEFBQcDATAdBgNVHQ4EFgQUL9XQ0/QERz/u7MG0rGJtPGX3ZeswHwYDVR0jBBgwFoAUcDyR6x2O7mHkbLgoLj2b0MwpLSswOQYDVR0RBDIwMIIIbmd4LWNlcnSCC2FwYWNoZS1jZXJ0gghhcHAtY2VydIINYXBwLWNlcnQtZnVsbDANBgkqhkiG9w0BAQsFAAOCAQEAP2GCmnvD1f0CmIhyBcHsP5eVwGQIFEtQtDhr8EVQeYHV2q7JqyaWepk9bAI/qT/QgVSvHBzJYxY4ti3ZOuF33SR9ZuAOTBXN1mZIJLsxsdcTKAMugv5CcfrM2BTyqim3eGIe2/CapelsYrliIWypQF3spj201pIN3I1BGf7HqOSU7qCIqaDH5QVeZ6aSHqwWNfk5DhlucYPYDvyZr2z/BFpBHga8REF5PXCSJ3uX9XkEJdzSsP63WiphUHBGbtw1KFmFkdDINy5gUTh0mE1QzfPJ6osL/BpWTW1uG9GfqwQjonhxWoJ+wNq4ri2ttl0Qhcwg5RWlTBmEzdSd55jjRQ==\n-----END CERTIFICATE-----"
+          }
+,         {
+              "id"           : "cert_commonName",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "OK",
+              "finding"      : "ngx-cert"
+          }
+,         {
+              "id"           : "cert_commonName_wo_SNI",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "ngx-cert"
+          }
+,         {
+              "id"           : "cert_subjectAltName",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "ngx-cert apache-cert app-cert app-cert-full"
+          }
+,         {
+              "id"           : "cert_trust",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "OK",
+              "finding"      : "Ok via SAN and CN (same w/o SNI)"
+          }
+,         {
+              "id"           : "cert_chain_of_trust",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "CRITICAL",
+              "finding"      : "failed (chain incomplete)."
+          }
+,         {
+              "id"           : "cert_certificatePolicies_EV",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "no"
+          }
+,         {
+              "id"           : "cert_expirationStatus",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "HIGH",
+              "finding"      : "expires < 30 days (29)"
+          }
+,         {
+              "id"           : "cert_notBefore",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "2026-11-28 10:40"
+          }
+,         {
+              "id"           : "cert_notAfter",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "HIGH",
+              "finding"      : "2026-12-28 10:40"
+          }
+,         {
+              "id"           : "cert_extlifeSpan",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "OK",
+              "finding"      : "certificate has no extended life time according to browser forum"
+          }
+,         {
+              "id"           : "cert_eTLS",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "not present"
+          }
+,         {
+              "id"           : "cert_crlDistributionPoints",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "--"
+          }
+,         {
+              "id"           : "cert_ocspURL",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "--"
+          }
+,         {
+              "id"           : "cert_revocation",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "HIGH",
+              "finding"      : "Neither CRL nor OCSP URI provided"
+          }
+,         {
+              "id"           : "OCSP_stapling",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "not offered"
+          }
+,         {
+              "id"           : "cert_mustStapleExtension",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "--"
+          }
+,         {
+              "id"           : "DNS_CAArecord",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "LOW",
+              "finding"      : "--"
+          }
+,         {
+              "id"           : "certificate_transparency",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "--"
+          }
+,         {
+              "id"           : "certs_countServer",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "2"
+          }
+,         {
+              "id"           : "certs_list_ordering_problem",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "LOW",
+              "finding"      : "yes"
+          }
+,         {
+              "id"           : "cert_caIssuers",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "Lab Intermediate A (Lab Trust, Inc.)"
+          }
+,         {
+              "id"           : "intermediate_cert <#1>",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "-----BEGIN CERTIFICATE-----\nMIIDXDCCAkSgAwIBAgIUTOqfSfMz8PUX7EDEN5hmlDtJAfMwDQYJKoZIhvcNAQELBQAwMDEZMBcGA1UECgwQTm9ib2R5IFRydXN0cyBNZTETMBEGA1UEAwwKTGFiIFJvb3QgQjAeFw0yNjExMjgxMDQwNDdaFw0yNjEyMjgxMDQwNDdaMDgxGTAXBgNVBAoMEE5vYm9keSBUcnVzdHMgTWUxGzAZBgNVBAMMEkxhYiBJbnRlcm1lZGlhdGUgQjCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBANpaWI+++5Yw9C3wrii51qqrNoucYfy8NK6mnlY2cTJfn+vR4eQ/4DaBSWZPQy1QiSihV2Y+cLoI7yMA/OuO+eHazOpKDM1doTwRupipovQgSNmcFQrRYsEczd2Qz8wUsRnQ649z4zzQXY3tuz3zzAfPD9Ch6X9Usj9K57pWuDu17F/8QrJDblg6ALbuIK1oH40IeDyi5ipR8tOQXgG3YKNA4cKc9UbWclbQOIKVhxnzFMZSGa/Qvu0LT4k1rDLAwBgQDP450g2Uk7x3ns1QtWa/KsBtQctMGP5M1D8YE3J5KV8Q7WPVvrNAAL+KE8lKqqGDpLuT7wtXSusq3DQLcZECAwEAAaNmMGQwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAQYwHQYDVR0OBBYEFMuxrZfm2MlIPcqaXnIJEfhifVo+MB8GA1UdIwQYMBaAFIiUo3PC1Mx+2WR+Kf/9zsCmdjVsMA0GCSqGSIb3DQEBCwUAA4IBAQDAxHvUuti1v2zfJ7co0u4MU/SeUMYH9o5CpLlS7wYKLpO250K1N6pXwnHgH+W4Fx8R/4CVzTRW+3XtZnjy+p2JdcwIOTF7LQGSOiBoU6NezqSqlQf5qKrEZE+yJeIjyG3Jy8CD2guSXWPlc9/jGDenD/MfLsclz9tDXt8RLNyv2beXUN7FJcr7r2JhclRKlg0BrCUXEX1sn13lGUOYbVid11Z6ZaYHjQrpkzhY7QX4Bo50VCpTnlbWbotme7559E/2F52PLwZ95Cda5GpjNZ++XYhhX1m0Pc3jPhg5pnTc1KG/6KMp9JtH5cQ6PdDnOAy0XKXXJKhmx9s0bGglQ2tL\n-----END CERTIFICATE-----"
+          }
+,         {
+              "id"           : "intermediate_cert_fingerprintSHA256 <#1>",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "C655612978F2F90AA5124937716123A0C014E5BB91E89EA36B62B26F4096A7FB"
+          }
+,         {
+              "id"           : "intermediate_cert_notBefore <#1>",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "2026-11-28 10:40"
+          }
+,         {
+              "id"           : "intermediate_cert_notAfter <#1>",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "MEDIUM",
+              "finding"      : "2026-12-28 10:40"
+          }
+,         {
+              "id"           : "intermediate_cert_expiration <#1>",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "MEDIUM",
+              "finding"      : "expires <= 40 days"
+          }
+,         {
+              "id"           : "intermediate_cert_chain <#1>",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "Lab Intermediate B <-- Lab Root B"
+          }
+,         {
+              "id"           : "intermediate_cert_badOCSP",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "OK",
+              "finding"      : "intermediate certificate(s) is/are ok"
+          }
+,         {
+              "id"           : "scanTime",
+              "ip"           : "ngx-cert/10.213.47.10",
+              "port"         : "15443",
+              "severity"     : "INFO",
+              "finding"      : "17"
+          }
+]
