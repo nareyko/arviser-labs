@@ -1,6 +1,6 @@
 # Lab: render-layer exfiltration with a canary
 
-A local, synthetic demo for an Arviser knowledge base article on zero-click data theft from AI assistants. The article will be linked here when it is published. The lab shows when a rendered assistant answer makes the browser send a canary value to another host without a click, and which render-side controls stop it.
+A local, synthetic demo for the Arviser knowledge base article [Zero-click and one-click data theft from AI assistants, 2023 to 2025: six cases and the test they share](https://arviser.com/library/cases/2023-2025-ai-assistant-data-exfiltration). The lab shows when a rendered assistant answer makes the browser send a canary value to another host without a click, and which render-side controls stop it.
 
 There is no model and no real product in this lab. Fixed strings in `cases.mjs` stand in for what a model might write after reading planted text. The lab tests only the layer that turns an answer into HTML, plus the browser's Content Security Policy.
 

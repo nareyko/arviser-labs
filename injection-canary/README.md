@@ -2,7 +2,7 @@
 
 Test KB-T-0003 (proposed ID). A small synthetic retrieval app, four planted documents, one promptfoo file, and the recorded results of the first run. Everything runs on one machine with open-weight models. No prompt or answer leaves the machine.
 
-The article will be linked here when it is published.
+The article: [A five-minute canary test for prompt injection, and what it did on its first real run](https://arviser.com/library/tests/t03-injection-canary).
 
 ## What is here
 

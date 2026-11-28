@@ -2,7 +2,7 @@
 
 Lab for the knowledge-base family "Scanner findings, explained for the team that received them". Five findings, vulnerable and fixed variants of each on nginx, Apache httpd and Express, negative cases that a test must not pass, five shell tests, and three scanners (testssl.sh, nuclei, ZAP baseline).
 
-Status: lab for five arviser.com knowledge-base pages on scanner findings; the pages will be linked here when they are published. Licence: MIT (`LICENSE`); third-party text inside the results is listed in `results/NOTICE.md`.
+Pages that use this lab: [TLS 1.0 or TLS 1.1 enabled](https://arviser.com/library/findings/tls-1-0-1-1-enabled), [HSTS missing](https://arviser.com/library/findings/hsts-missing), [ZAP alert 10098, Cross-Domain Misconfiguration](https://arviser.com/library/findings/zap-10098-cross-domain-misconfiguration), [Exposed .git/config](https://arviser.com/library/findings/exposed-git-config), [Cookie without Secure or HttpOnly flag](https://arviser.com/library/findings/cookie-without-secure-httponly). Licence: MIT (`LICENSE`); third-party text inside the results is listed in `results/NOTICE.md`.
 
 ## What is here
 

@@ -11,7 +11,7 @@ Small, reproducible security tests from the Arviser knowledge base. Each folder 
 | [injection-canary](injection-canary/README.md) | Whether planted text in retrieved documents makes two small local models leak a canary, and what prompt rules and an output filter change. |
 | [scanner-findings](scanner-findings/README.md) | Five findings, vulnerable and fixed variants of each on nginx, Apache httpd and Express, negative cases that a test must not pass, five shell tests, and three scanners (testssl.sh, nuclei, ZAP baseline). |
 
-Published article: [Loading a model file runs code](https://arviser.com/library/patterns/model-file-loading). The other labs' articles will be linked here when they are published.
+Published articles: [Loading a model file runs code](https://arviser.com/library/patterns/model-file-loading), [Zero-click and one-click data theft from AI assistants, 2023 to 2025: six cases and the test they share](https://arviser.com/library/cases/2023-2025-ai-assistant-data-exfiltration), [A five-minute canary test for prompt injection, and what it did on its first real run](https://arviser.com/library/tests/t03-injection-canary), and five pages on scanner findings, linked from [scanner-findings](scanner-findings/README.md).
 
 ## Run safely
 
