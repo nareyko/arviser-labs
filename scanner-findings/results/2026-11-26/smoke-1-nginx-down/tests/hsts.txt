@@ -1,0 +1,27 @@
+$ /t/hsts.sh https://ngx-vuln/ https://ngx-vuln/api/data
+FAIL https://ngx-vuln/ no Strict-Transport-Security header
+FAIL https://ngx-vuln/api/data no Strict-Transport-Security header
+exit 1
+
+$ /t/hsts.sh https://ngx-fixed/ https://ngx-fixed/api/data https://ngx-fixed/login https://ngx-fixed/no-such-page
+FAIL https://ngx-fixed/ no Strict-Transport-Security header
+FAIL https://ngx-fixed/api/data no Strict-Transport-Security header
+FAIL https://ngx-fixed/login no Strict-Transport-Security header
+FAIL https://ngx-fixed/no-such-page no Strict-Transport-Security header
+exit 1
+
+$ /t/hsts.sh https://ngx-traps:8443/ https://ngx-traps:8443/app/
+FAIL https://ngx-traps:8443/ no Strict-Transport-Security header
+FAIL https://ngx-traps:8443/app/ no Strict-Transport-Security header
+exit 1
+
+$ /t/hsts.sh https://app-vuln:8443/
+FAIL https://app-vuln:8443/ no Strict-Transport-Security header
+exit 1
+
+$ /t/hsts.sh https://app-fixed:8443/
+ok   https://app-fixed:8443/ Strict-Transport-Security: max-age=31536000; includeSubDomains
+exit 0
+
+$ curl -sI http://ngx-fixed/ (plain HTTP redirect)
+

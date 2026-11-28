@@ -1,0 +1,20 @@
+$ /t/git-exposure.sh https://ngx-vuln
+info HEAD 000, config 000, random 000
+ok   https://ngx-vuln no repository content in /.git/HEAD or /.git/config
+exit 0
+
+$ /t/git-exposure.sh https://ngx-fixed
+info HEAD 000, config 000, random 000
+ok   https://ngx-fixed no repository content in /.git/HEAD or /.git/config
+exit 0
+
+$ /t/git-exposure.sh https://ngx-traps:9443
+info HEAD 000, config 000, random 000
+ok   https://ngx-traps:9443 no repository content in /.git/HEAD or /.git/config
+exit 0
+
+$ /t/git-exposure.sh https://ngx-traps:10443
+info HEAD 000, config 000, random 000
+ok   https://ngx-traps:10443 no repository content in /.git/HEAD or /.git/config
+exit 0
+

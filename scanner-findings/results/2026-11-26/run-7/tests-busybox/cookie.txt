@@ -1,0 +1,72 @@
+$ /t/cookie-flags.sh https://ngx-vuln/login
+FAIL https://ngx-vuln/login cookie sid lacks: Secure HttpOnly (sid=lab-session-0001; Path=/)
+exit 1
+
+$ /t/cookie-flags.sh https://ngx-fixed/login
+ok   https://ngx-fixed/login cookie sid samesite=lax (sid=lab-session-0001; Path=/; Secure; HttpOnly; SameSite=Lax)
+exit 0
+
+$ /t/cookie-flags.sh https://app-vuln:8443/login
+FAIL https://app-vuln:8443/login cookie sid lacks: Secure HttpOnly (sid=lab-session-0001; Path=/)
+exit 1
+
+$ /t/cookie-flags.sh https://app-fixed:8443/login
+ok   https://app-fixed:8443/login cookie sid samesite=lax (sid=lab-session-0001; Path=/; HttpOnly; Secure; SameSite=Lax)
+exit 0
+
+$ /t/cookie-flags.sh https://app-partial:8443/login
+ok   https://app-partial:8443/login cookie sid samesite=lax (sid=lab-session-0001; Path=/; HttpOnly; Secure; SameSite=Lax)
+FAIL https://app-partial:8443/login cookie pref lacks: Secure HttpOnly (pref=compact; Path=/)
+exit 1
+
+$ /t/cookie-flags.sh https://ngx-proxy:9443/login
+ok   https://ngx-proxy:9443/login cookie sid samesite=lax (sid=lab-session-0001; Path=/; Secure; HttpOnly; SameSite=Lax)
+exit 0
+
+$ /t/cookie-flags.sh https://ngx-proxy/login
+FAIL https://ngx-proxy/login set no cookie, nothing tested
+exit 1
+
+$ /t/cookie-flags.sh https://ngx-proxy:8443/login
+ok   https://ngx-proxy:8443/login cookie connect.sid samesite=lax (connect.sid=s%3A1EyAxCQ6Ovolrh0Fe7IefzORnxe7k8vK.8exhv7%2FdkoXJ9YsUQrxdAGC32OdTAwZ9C%2B9bfJIUJ0E; Path=/; HttpOnly; Secure; SameSite=Lax)
+exit 0
+
+$ -e SAMESITE_NONE=sso /t/cookie-flags.sh https://ngx-proxy:12443/login
+ok   https://ngx-proxy:12443/login cookie sid samesite=lax (sid=lab-session-0001; Path=/; Secure; HttpOnly; SameSite=Lax)
+FAIL https://ngx-proxy:12443/login cookie sso lacks: SameSite=None(got lax) (sso=lab-sso-0001; Path=/; HttpOnly; Secure; SameSite=Lax)
+exit 1
+
+$ -e SAMESITE_NONE=sso /t/cookie-flags.sh https://ngx-proxy:13443/login
+ok   https://ngx-proxy:13443/login cookie sid samesite=unset (sid=lab-session-0001; Path=/; Secure; HttpOnly)
+ok   https://ngx-proxy:13443/login cookie sso samesite=none (sso=lab-sso-0001; Path=/; HttpOnly; Secure; SameSite=None)
+exit 0
+
+$ /t/cookie-flags.sh https://apache/app/login
+ok   https://apache/app/login cookie sid samesite=unset (sid=lab-session-0001; Path=/; Secure; HttpOnly)
+exit 0
+
+$ /t/cookie-flags.sh https://apache/secure-app/login
+ok   https://apache/secure-app/login cookie sid samesite=unset (sid=lab-session-0001; Path=/; Secure; HttpOnly)
+exit 0
+
+$ /t/cookie-flags.sh https://apache:9443/secure-app/login
+FAIL https://apache:9443/secure-app/login cookie sid lacks: HttpOnly (sid=lab-session-0001; Path=/; Secure)
+exit 1
+
+$ /t/cookie-flags.sh https://ngx-traps:32443/ok
+ok   https://ngx-traps:32443/ok cookie sid samesite=unset (sid=1;SECURE;HTTPONLY)
+ok   https://ngx-traps:32443/ok cookie a samesite=unset (a=2 ;	Secure	; HttpOnly)
+exit 0
+
+$ /t/cookie-flags.sh https://ngx-traps:32443/bad
+FAIL https://ngx-traps:32443/bad cookie sid lacks: Secure (sid=secure; Path=/secure; HttpOnly)
+exit 1
+
+$ /t/cookie-flags.sh https://apache:8443/app/login
+FAIL https://apache:8443/app/login cookie sid lacks: Secure HttpOnly (sid=lab-session-0001; Path=/)
+exit 1
+
+$ /t/cookie-flags.sh https://hang:8443/login
+ERROR https://hang:8443/login unreachable, nothing tested
+exit 2
+

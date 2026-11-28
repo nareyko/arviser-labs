@@ -1,0 +1,21 @@
+$ /t/git-exposure.sh https://ngx-vuln
+info HEAD 200, config 200, random 404
+FAIL https://ngx-vuln serves a Git repository
+FAIL https://ngx-vuln .git/config holds a remote URL with a credential
+exit 1
+
+$ /t/git-exposure.sh https://ngx-fixed
+info HEAD 404, config 404, random 404
+ok   https://ngx-fixed no repository content in /.git/HEAD or /.git/config
+exit 0
+
+$ /t/git-exposure.sh https://ngx-traps:9443
+info HEAD 200, config 200, random 200
+ok   https://ngx-traps:9443 catch-all: /.git/config and a random path return the same 200 body; no repository
+exit 0
+
+$ /t/git-exposure.sh https://ngx-traps:10443
+info HEAD 200, config 200, random 200
+ok   https://ngx-traps:10443 catch-all: /.git/config and a random path return the same 200 body; no repository
+exit 0
+

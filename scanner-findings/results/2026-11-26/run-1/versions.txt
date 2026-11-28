@@ -1,0 +1,7 @@
+nginx version: nginx/1.30.7
+express 5.3.0
+cors 2.8.6
+helmet 8.3.0
+express-session 1.19.0
+node v22.23.5
+OpenSSL 3.5.7 9 Jun 2026 (Library: OpenSSL 3.5.7 9 Jun 2026)

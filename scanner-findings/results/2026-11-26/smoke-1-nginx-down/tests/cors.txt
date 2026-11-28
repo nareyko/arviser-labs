@@ -1,0 +1,20 @@
+$ /t/cors.sh https://ngx-vuln/api/data https://app.example.test
+ok   https://ngx-vuln/api/data unlisted origin gets Access-Control-Allow-Origin: none
+info https://ngx-vuln/api/data trusted origin https://app.example.test gets Access-Control-Allow-Origin: none
+exit 0
+
+$ /t/cors.sh https://ngx-fixed/api/data https://app.example.test
+ok   https://ngx-fixed/api/data unlisted origin gets Access-Control-Allow-Origin: none
+info https://ngx-fixed/api/data trusted origin https://app.example.test gets Access-Control-Allow-Origin: none
+exit 0
+
+$ /t/cors.sh https://app-vuln:8443/api/data https://app.example.test
+FAIL https://app-vuln:8443/api/data allows any origin (Access-Control-Allow-Origin: *, credentials: none)
+info https://app-vuln:8443/api/data trusted origin https://app.example.test gets Access-Control-Allow-Origin: *
+exit 1
+
+$ /t/cors.sh https://app-fixed:8443/api/data https://app.example.test
+ok   https://app-fixed:8443/api/data unlisted origin gets Access-Control-Allow-Origin: none
+info https://app-fixed:8443/api/data trusted origin https://app.example.test gets Access-Control-Allow-Origin: https://app.example.test
+exit 0
+

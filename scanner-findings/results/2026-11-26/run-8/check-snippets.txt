@@ -1,0 +1,3 @@
+skip line   zap-10098-cross-domain-misconfiguration.md: proxy_pass http://app:3000; (upstream address)
+skip line   cookie-without-secure-httponly.md: proxy_pass http://app:3000; (upstream address)
+32 printed lines checked, 0 not found in the lab targets, 2 upstream lines skipped

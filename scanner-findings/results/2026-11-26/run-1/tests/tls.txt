@@ -1,0 +1,25 @@
+$ /t/tls-old-versions.sh ngx-vuln:443
+FAIL ngx-vuln:443 accepts tls1 (protocol TLSv1, cipher ECDHE-RSA-AES256-SHA)
+FAIL ngx-vuln:443 accepts tls1_1 (protocol TLSv1.1, cipher ECDHE-RSA-AES256-SHA)
+exit 1
+
+$ /t/tls-old-versions.sh ngx-fixed:443
+ok   ngx-fixed:443 refuses tls1
+ok   ngx-fixed:443 refuses tls1_1
+exit 0
+
+$ /t/tls-old-versions.sh ngx-traps:443
+ok   ngx-traps:443 refuses tls1
+ok   ngx-traps:443 refuses tls1_1
+exit 0
+
+$ /t/tls-old-versions.sh app-vuln:8443
+ok   app-vuln:8443 refuses tls1
+ok   app-vuln:8443 refuses tls1_1
+exit 0
+
+$ openssl s_client -connect ngx-vuln:443 -tls1 (client default security level)
+80A7C063BA7F0000:error:0A0000BF:SSL routines:tls_setup_handshake:no protocols available:../ssl/statem/statem_lib.c:155:
+New, (NONE), Cipher is (NONE)
+Protocol: TLSv1.3
+

@@ -1,0 +1,39 @@
+$ /t/cors.sh https://ngx-vuln/api/data https://app.example.test
+FAIL https://ngx-vuln/api/data allows any origin (Access-Control-Allow-Origin: *, credentials: none)
+info https://ngx-vuln/api/data trusted origin https://app.example.test gets Access-Control-Allow-Origin: *
+exit 1
+
+$ /t/cors.sh https://ngx-fixed/api/data https://app.example.test
+ok   https://ngx-fixed/api/data unlisted origin gets Access-Control-Allow-Origin: none
+info https://ngx-fixed/api/data trusted origin https://app.example.test gets Access-Control-Allow-Origin: https://app.example.test
+exit 0
+
+$ /t/cors.sh https://app-vuln:8443/api/data https://app.example.test
+FAIL https://app-vuln:8443/api/data allows any origin (Access-Control-Allow-Origin: *, credentials: none)
+info https://app-vuln:8443/api/data trusted origin https://app.example.test gets Access-Control-Allow-Origin: *
+exit 1
+
+$ /t/cors.sh https://app-fixed:8443/api/data https://app.example.test
+ok   https://app-fixed:8443/api/data unlisted origin gets Access-Control-Allow-Origin: none
+info https://app-fixed:8443/api/data trusted origin https://app.example.test gets Access-Control-Allow-Origin: https://app.example.test
+exit 0
+
+$ /t/cors.sh https://app-reflect:8443/api/data https://app.example.test
+FAIL https://app-reflect:8443/api/data echoes unlisted origin https://evil.example.test (credentials: true)
+info https://app-reflect:8443/api/data trusted origin https://app.example.test gets Access-Control-Allow-Origin: https://app.example.test
+exit 1
+
+$ /t/cors.sh https://ngx-proxy:10443/api/data https://app.example.test
+FAIL https://ngx-proxy:10443/api/data allows any origin (Access-Control-Allow-Origin: *, credentials: none)
+FAIL https://ngx-proxy:10443/api/data sends 2 Access-Control-Allow-Origin headers to the trusted origin: * https://app.example.test
+exit 1
+
+$ /t/cors.sh https://ngx-proxy:11443/api/data https://app.example.test
+ok   https://ngx-proxy:11443/api/data unlisted origin gets Access-Control-Allow-Origin: none
+info https://ngx-proxy:11443/api/data trusted origin https://app.example.test gets Access-Control-Allow-Origin: https://app.example.test
+exit 0
+
+$ /t/cors.sh https://hang:8443/api/data
+ERROR https://hang:8443/api/data unreachable or no HTTP response, nothing tested
+exit 2
+

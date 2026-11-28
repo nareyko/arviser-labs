@@ -1,0 +1,96 @@
+$ /t/git-exposure.sh https://ngx-vuln
+FAIL https://ngx-vuln serves .git/HEAD (ref or hash)
+FAIL https://ngx-vuln serves .git/config ([core] section)
+FAIL https://ngx-vuln .git/config holds a remote URL with a credential
+FAIL https://ngx-vuln serves .git/index (DIRC index)
+FAIL https://ngx-vuln serves .git/logs/HEAD (reflog lines)
+FAIL https://ngx-vuln serves .git/packed-refs (packed refs)
+FAIL https://ngx-vuln serves .git/description (default description)
+info random=404 HEAD=200 config=200 index=200 logs/HEAD=200 packed-refs=200 description=200
+exit 1
+
+$ /t/git-exposure.sh https://ngx-fixed
+info random=404 HEAD=404 config=404 index=404 logs/HEAD=404 packed-refs=404 description=404
+ok   https://ngx-fixed no repository content in the six /.git/ files
+exit 0
+
+$ /t/git-exposure.sh https://ngx-traps:9443
+info random=200 HEAD=200 config=200 index=200 logs/HEAD=200 packed-refs=200 description=200
+ok   https://ngx-traps:9443 catch-all: every /.git/ path returns the same 200 body
+exit 0
+
+$ /t/git-exposure.sh https://ngx-traps:10443
+info random=200 HEAD=200 config=200 index=200 logs/HEAD=200 packed-refs=200 description=200
+ok   https://ngx-traps:10443 catch-all: every /.git/ path returns the same 200 body
+exit 0
+
+$ /t/git-exposure.sh https://ngx-traps:14443
+FAIL https://ngx-traps:14443 serves .git/HEAD (ref or hash)
+info random=200 HEAD=200 config=200 index=200 logs/HEAD=200 packed-refs=200 description=200
+exit 1
+
+$ /t/git-exposure.sh https://ngx-traps:15443
+info random=404 HEAD=404 config=404 index=404 logs/HEAD=404 packed-refs=404 description=404
+ok   https://ngx-traps:15443 no repository content in the six /.git/ files
+exit 0
+
+$ /t/git-exposure.sh https://ngx-traps:15443/static
+FAIL https://ngx-traps:15443/static serves .git/HEAD (ref or hash)
+FAIL https://ngx-traps:15443/static serves .git/config ([core] section)
+FAIL https://ngx-traps:15443/static .git/config holds a remote URL with a credential
+FAIL https://ngx-traps:15443/static serves .git/index (DIRC index)
+FAIL https://ngx-traps:15443/static serves .git/logs/HEAD (reflog lines)
+FAIL https://ngx-traps:15443/static serves .git/packed-refs (packed refs)
+FAIL https://ngx-traps:15443/static serves .git/description (default description)
+info random=404 HEAD=200 config=200 index=200 logs/HEAD=200 packed-refs=200 description=200
+exit 1
+
+$ /t/git-exposure.sh https://ngx-traps:16443/static
+info random=404 HEAD=404 config=404 index=404 logs/HEAD=404 packed-refs=404 description=404
+ok   https://ngx-traps:16443/static no repository content in the six /.git/ files
+exit 0
+
+$ /t/git-exposure.sh https://ngx-traps:25443
+FAIL https://ngx-traps:25443 serves .git/index (DIRC index)
+FAIL https://ngx-traps:25443 serves .git/logs/HEAD (reflog lines)
+FAIL https://ngx-traps:25443 serves .git/packed-refs (packed refs)
+FAIL https://ngx-traps:25443 serves .git/description (default description)
+info random=404 HEAD=404 config=404 index=200 logs/HEAD=200 packed-refs=200 description=200
+exit 1
+
+$ /t/git-exposure.sh https://ngx-traps:26443
+FAIL https://ngx-traps:26443 serves .git/packed-refs (packed refs)
+FAIL https://ngx-traps:26443 serves .git/description (default description)
+info random=404 HEAD=404 config=404 index=404 logs/HEAD=404 packed-refs=200 description=200
+exit 1
+
+$ /t/git-exposure.sh https://ngx-traps:35443
+FAIL https://ngx-traps:35443 serves .git/HEAD (ref or hash)
+info random=200 HEAD=200 config=200 index=200 logs/HEAD=200 packed-refs=200 description=200
+exit 1
+
+$ /t/git-exposure.sh https://ngx-traps:36443
+info random=403 HEAD=403 config=403 index=403 logs/HEAD=403 packed-refs=403 description=403
+ok   https://ngx-traps:36443 no repository content in the six /.git/ files
+exit 0
+
+$ /t/git-exposure.sh https://apache
+info random=404 HEAD=404 config=404 index=404 logs/HEAD=404 packed-refs=404 description=404
+ok   https://apache no repository content in the six /.git/ files
+exit 0
+
+$ /t/git-exposure.sh https://apache:8443
+FAIL https://apache:8443 serves .git/HEAD (ref or hash)
+FAIL https://apache:8443 serves .git/config ([core] section)
+FAIL https://apache:8443 .git/config holds a remote URL with a credential
+FAIL https://apache:8443 serves .git/index (DIRC index)
+FAIL https://apache:8443 serves .git/logs/HEAD (reflog lines)
+FAIL https://apache:8443 serves .git/packed-refs (packed refs)
+FAIL https://apache:8443 serves .git/description (default description)
+info random=404 HEAD=200 config=200 index=200 logs/HEAD=200 packed-refs=200 description=200
+exit 1
+
+$ /t/git-exposure.sh https://hang:8443
+ERROR https://hang:8443 unreachable, nothing tested
+exit 2
+

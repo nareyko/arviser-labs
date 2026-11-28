@@ -1,0 +1,32 @@
+
+                     __     _
+   ____  __  _______/ /__  (_)
+  / __ \/ / / / ___/ / _ \/ /
+ / / / / /_/ / /__/ /  __/ /
+/_/ /_/\__,_/\___/_/\___/_/   v3.11.1
+
+		projectdiscovery.io
+
+[ERR] Could not read nuclei-ignore file: open /tmp/.config/nuclei/.nuclei-ignore: no such file or directory
+[ERR] Could not read nuclei-ignore file: open /tmp/.config/nuclei/.nuclei-ignore: no such file or directory
+[INF] Current nuclei version: v3.11.1 (unknown) - remove '-duc' flag to enable update checks
+[INF] Current nuclei-templates version:  (unknown) - remove '-duc' flag to enable update checks
+[WRN] Scan results upload to cloud is disabled.
+[INF] New templates added in latest release: 0
+[INF] Templates loaded for current scan: 1
+[INF] Executing 1 signed templates from projectdiscovery/nuclei-templates
+[INF] Targets loaded for current scan: 1
+[DBG] [deprecated-tls] Dumped SSL request for ngx-vuln:443 address=ngx-vuln:443
+[DBG] [deprecated-tls] Dumped SSL response for ngx-vuln:443
+{"timestamp":"2026-11-26T15:59:01.837931609Z","host":"ngx-vuln","ip":"172.21.0.13","port":"443","probe_status":true,"tls_version":"tls11","cipher":"TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA","self_signed":true,"not_before":"2026-11-26T14:58:21Z","not_after":"2026-12-03T14:58:21Z","subject_dn":"CN=lab.test","subject_cn":"lab.test","subject_an":["ngx-vuln","ngx-fixed","ngx-traps","ngx-proxy","app-vuln","app-fixed"],"domains":["ngx-traps","ngx-proxy","app-vuln","app-fixed","lab.test","ngx-vuln","ngx-fixed"],"serial":"25:63:75:FE:39:66:62:70:AB:CB:13:22:7B:F0:38:72:18:C7:EA:0F","issuer_dn":"CN=lab.test","issuer_cn":"lab.test","fingerprint_hash":{"md5":"59aa71bc946cfbcb874e77f9bb64a2af","sha1":"2a954103f9a8c66efcb9c692e4f1219353a8ef7b","sha256":"e3e8e80d37c8e49cbd8473198fccdb75409a920f6fda59243fa740bf19361093"},"tls_connection":"ctls","sni":"ngx-vuln","client_cert_required":false}
+[DBG] [deprecated-tls] Dumped SSL request for ngx-vuln:443 address=ngx-vuln:443
+[DBG] [deprecated-tls] Dumped SSL response for ngx-vuln:443
+{"timestamp":"2026-11-26T15:59:01.846015944Z","host":"ngx-vuln","ip":"172.21.0.13","port":"443","probe_status":true,"tls_version":"tls10","cipher":"TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA","self_signed":true,"not_before":"2026-11-26T14:58:21Z","not_after":"2026-12-03T14:58:21Z","subject_dn":"CN=lab.test","subject_cn":"lab.test","subject_an":["ngx-vuln","ngx-fixed","ngx-traps","ngx-proxy","app-vuln","app-fixed"],"domains":["ngx-fixed","ngx-traps","ngx-proxy","app-vuln","app-fixed","lab.test","ngx-vuln"],"serial":"25:63:75:FE:39:66:62:70:AB:CB:13:22:7B:F0:38:72:18:C7:EA:0F","issuer_dn":"CN=lab.test","issuer_cn":"lab.test","fingerprint_hash":{"md5":"59aa71bc946cfbcb874e77f9bb64a2af","sha1":"2a954103f9a8c66efcb9c692e4f1219353a8ef7b","sha256":"e3e8e80d37c8e49cbd8473198fccdb75409a920f6fda59243fa740bf19361093"},"tls_connection":"ctls","sni":"ngx-vuln","client_cert_required":false}
+[INF] [deprecated-tls] Dumped Network request for ngx-vuln:443
+00000000  80 2e 01 00 02 00 15 00  00 00 10 01 00 80 02 00  |................|
+00000010  80 03 00 80 04 00 80 05  00 80 06 00 40 07 00 c0  |............@...|
+00000020  a3 f1 c2 d4 e5 b6 97 88  12 34 56 78 ab cd ef 01  |.........4Vx....| address=ngx-vuln:443
+[DBG] [deprecated-tls] Dumped Network response for ngx-vuln:443
+
+00000000  15 03 03 00 02 02 46                              |......F|
+[INF] Scan completed in 12.959581ms. 2 matches found.

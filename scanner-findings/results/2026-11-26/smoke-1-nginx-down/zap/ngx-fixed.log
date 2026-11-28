@@ -1,0 +1,4 @@
+2026-11-26 14:59:23,701 Failed to access summary file /home/zap/zap_out.json
+Using the Automation Framework
+Automation plan failures:
+	Job spider failed to access URL https://ngx-fixed/ check that it is valid : ngx-fixed: Temporary failure in name resolution

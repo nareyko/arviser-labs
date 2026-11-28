@@ -1,0 +1,23 @@
+$ /t/tls-old-versions.sh ngx-vuln:443
+ok   ngx-vuln:443 refuses tls1
+ok   ngx-vuln:443 refuses tls1_1
+exit 0
+
+$ /t/tls-old-versions.sh ngx-fixed:443
+ok   ngx-fixed:443 refuses tls1
+ok   ngx-fixed:443 refuses tls1_1
+exit 0
+
+$ /t/tls-old-versions.sh ngx-traps:443
+ok   ngx-traps:443 refuses tls1
+ok   ngx-traps:443 refuses tls1_1
+exit 0
+
+$ /t/tls-old-versions.sh app-vuln:8443
+ok   app-vuln:8443 refuses tls1
+ok   app-vuln:8443 refuses tls1_1
+exit 0
+
+$ openssl s_client -connect ngx-vuln:443 -tls1 (client default security level)
+8057024F357F0000:error:10080002:BIO routines:BIO_lookup_ex:system lib:../crypto/bio/bio_addr.c:767:Temporary failure in name resolution
+

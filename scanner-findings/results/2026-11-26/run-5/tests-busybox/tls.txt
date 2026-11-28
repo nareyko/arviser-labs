@@ -1,0 +1,48 @@
+$ /t/tls-old-versions.sh ngx-vuln:443
+FAIL ngx-vuln:443 accepts tls1 (cipher ECDHE-RSA-AES256-SHA)
+FAIL ngx-vuln:443 accepts tls1_1 (cipher ECDHE-RSA-AES256-SHA)
+exit 1
+
+$ /t/tls-old-versions.sh ngx-fixed:443
+ok   ngx-fixed:443 refuses tls1 (alert protocol version)
+ok   ngx-fixed:443 refuses tls1_1 (alert protocol version)
+exit 0
+
+$ /t/tls-old-versions.sh ngx-traps:443
+ok   ngx-traps:443 refuses tls1 (alert protocol version)
+ok   ngx-traps:443 refuses tls1_1 (alert protocol version)
+exit 0
+
+$ /t/tls-old-versions.sh ngx-traps:11443
+ok   ngx-traps:11443 refuses tls1 (alert protocol version)
+FAIL ngx-traps:11443 accepts tls1_1 (cipher ECDHE-RSA-AES256-SHA)
+exit 1
+
+$ /t/tls-old-versions.sh app-vuln:8443
+ok   app-vuln:8443 refuses tls1 (alert protocol version)
+ok   app-vuln:8443 refuses tls1_1 (alert protocol version)
+exit 0
+
+$ /t/tls-old-versions.sh apache:443
+ok   apache:443 refuses tls1 (alert protocol version)
+ok   apache:443 refuses tls1_1 (alert protocol version)
+exit 0
+
+$ /t/tls-old-versions.sh apache:8443
+FAIL apache:8443 accepts tls1 (cipher ECDHE-RSA-AES256-SHA)
+FAIL apache:8443 accepts tls1_1 (cipher ECDHE-RSA-AES256-SHA)
+exit 1
+
+$ /t/tls-old-versions.sh ngx-fixed:80
+ERROR ngx-fixed:80 tls1: the port did not answer with TLS, nothing tested
+exit 2
+
+$ /t/tls-old-versions.sh hang:443
+Terminated
+ERROR hang:443 tls1: no answer within 10 s, nothing tested
+exit 2
+
+$ /t/tls-old-versions.sh no-such-host:443
+ERROR no-such-host:443 tls1: no TCP connection (284B31ED33710000:error:10080002:BIO routines:BIO_lookup_ex:system lib:crypto/bio/bio_addr.c:772:Try again), nothing tested
+exit 2
+

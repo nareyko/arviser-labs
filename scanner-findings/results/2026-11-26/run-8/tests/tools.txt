@@ -1,0 +1,28 @@
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail cat dd cmp mkdir rm timeout openssl; do [ $x = awk ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/cors.sh https://ngx-vuln/api/data
+ERROR awk not found, nothing tested
+exit 2
+
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail cat dd cmp mkdir rm timeout openssl; do [ $x = awk ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/hsts.sh https://ngx-vuln/
+ERROR awk not found, nothing tested
+exit 2
+
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail cat dd cmp mkdir rm timeout openssl; do [ $x = awk ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/cookie-flags.sh https://ngx-vuln/login
+ERROR awk not found, nothing tested
+exit 2
+
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail cat dd cmp mkdir rm timeout openssl; do [ $x = cmp ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/git-exposure.sh https://ngx-vuln
+ERROR cmp not found, nothing tested
+exit 2
+
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail cat dd cmp mkdir rm timeout openssl; do [ $x = dd ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/git-exposure.sh https://ngx-vuln
+ERROR dd not found, nothing tested
+exit 2
+
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail cat dd cmp mkdir rm timeout openssl; do [ $x = curl ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/hsts.sh https://ngx-vuln/
+ERROR curl not found, nothing tested
+exit 2
+
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail cat dd cmp mkdir rm timeout openssl; do [ $x = timeout ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/tls-old-versions.sh ngx-vuln:443
+ERROR timeout not found, nothing tested
+exit 2
+

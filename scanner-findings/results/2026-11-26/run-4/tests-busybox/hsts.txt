@@ -1,0 +1,47 @@
+$ /t/hsts.sh https://ngx-vuln/ https://ngx-vuln/api/data
+FAIL https://ngx-vuln/ no Strict-Transport-Security header
+FAIL https://ngx-vuln/api/data no Strict-Transport-Security header
+exit 1
+
+$ /t/hsts.sh https://ngx-fixed/ https://ngx-fixed/api/data https://ngx-fixed/login https://ngx-fixed/no-such-page
+ok   https://ngx-fixed/ strict-transport-security: max-age=31536000; includesubdomains
+ok   https://ngx-fixed/api/data strict-transport-security: max-age=31536000; includesubdomains
+ok   https://ngx-fixed/login strict-transport-security: max-age=31536000; includesubdomains
+ok   https://ngx-fixed/no-such-page strict-transport-security: max-age=31536000; includesubdomains
+exit 0
+
+$ /t/hsts.sh https://ngx-traps:8443/ https://ngx-traps:8443/app/
+ok   https://ngx-traps:8443/ strict-transport-security: max-age=31536000; includesubdomains
+FAIL https://ngx-traps:8443/app/ no Strict-Transport-Security header
+exit 1
+
+$ /t/hsts.sh https://ngx-traps:12443/
+FAIL https://ngx-traps:12443/ 2 Strict-Transport-Security headers; browsers use the first: strict-transport-security: max-age=0
+exit 1
+
+$ /t/hsts.sh https://ngx-traps:13443/
+FAIL https://ngx-traps:13443/ max-age 300 < 31536000 (strict-transport-security: max-age=300)
+exit 1
+
+$ /t/hsts.sh https://app-vuln:8443/
+FAIL https://app-vuln:8443/ no Strict-Transport-Security header
+exit 1
+
+$ /t/hsts.sh https://app-fixed:8443/
+ok   https://app-fixed:8443/ strict-transport-security: max-age=31536000; includesubdomains
+exit 0
+
+$ /t/hsts.sh https://apache/ https://apache/helmet/ https://apache/no-such-page
+ok   https://apache/ strict-transport-security: max-age=63072000
+ok   https://apache/helmet/ strict-transport-security: max-age=63072000
+ok   https://apache/no-such-page strict-transport-security: max-age=63072000
+exit 0
+
+$ /t/hsts.sh https://apache:8443/helmet/
+FAIL https://apache:8443/helmet/ 2 Strict-Transport-Security headers; browsers use the first: strict-transport-security: max-age=63072000
+exit 1
+
+$ /t/hsts.sh https://hang:8443/
+ERROR https://hang:8443/ unreachable, nothing tested
+exit 2
+

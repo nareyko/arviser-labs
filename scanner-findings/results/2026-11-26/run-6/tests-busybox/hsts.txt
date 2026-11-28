@@ -1,0 +1,104 @@
+$ /t/hsts.sh https://ngx-vuln/ https://ngx-vuln/api/data
+FAIL no Strict-Transport-Security header (https://ngx-vuln/)
+     value:FAIL no Strict-Transport-Security header
+FAIL no Strict-Transport-Security header (https://ngx-vuln/api/data)
+     value:FAIL no Strict-Transport-Security header
+exit 1
+
+$ /t/hsts.sh https://ngx-fixed/ https://ngx-fixed/api/data https://ngx-fixed/login https://ngx-fixed/no-such-page
+ok   https://ngx-fixed/ strict-transport-security: max-age=31536000
+ok   https://ngx-fixed/api/data strict-transport-security: max-age=31536000
+ok   https://ngx-fixed/login strict-transport-security: max-age=31536000
+ok   https://ngx-fixed/no-such-page strict-transport-security: max-age=31536000
+exit 0
+
+$ /t/hsts.sh https://ngx-traps:8443/ https://ngx-traps:8443/app/
+ok   https://ngx-traps:8443/ strict-transport-security: max-age=31536000; includeSubDomains
+FAIL no Strict-Transport-Security header (https://ngx-traps:8443/app/)
+     value:FAIL no Strict-Transport-Security header
+exit 1
+
+$ /t/hsts.sh https://ngx-traps:12443/
+FAIL 2 Strict-Transport-Security headers; browsers use only the first (https://ngx-traps:12443/)
+     value: max-age=0
+exit 1
+
+$ /t/hsts.sh https://ngx-traps:13443/
+FAIL max-age 300 < 31536000 (https://ngx-traps:13443/)
+     value: max-age=300
+exit 1
+
+$ /t/hsts.sh https://ngx-traps:18443/
+FAIL directive max-age appears more than once (https://ngx-traps:18443/)
+     value: max-age=0; max-age=31536000
+exit 1
+
+$ /t/hsts.sh https://ngx-traps:19443/
+FAIL comma in the value (two headers joined into one?) (https://ngx-traps:19443/)
+     value: max-age=0, max-age=31536000
+exit 1
+
+$ /t/hsts.sh https://ngx-traps:20443/
+FAIL max-age is not a plain number (31536000abc) (https://ngx-traps:20443/)
+     value: max-age=31536000abc
+exit 1
+
+$ /t/hsts.sh https://ngx-traps:21443/
+FAIL directive includesubdomains appears more than once (https://ngx-traps:21443/)
+     value: max-age=31536000; includeSubDomains; includeSubDomains
+exit 1
+
+$ /t/hsts.sh https://ngx-traps:22443/
+ok   https://ngx-traps:22443/ strict-transport-security: Max-Age = "31536000" ;  includeSubDomains
+exit 0
+
+$ /t/hsts.sh https://ngx-traps:23443/
+FAIL max-age missing (https://ngx-traps:23443/)
+     value: includeSubDomains
+exit 1
+
+$ /t/hsts.sh https://ngx-traps:24443/
+ok   https://ngx-traps:24443/ strict-transport-security: 	max-age=31536000
+exit 0
+
+$ /t/hsts.sh http://ngx-traps:8080/
+ERROR http://ngx-traps:8080/ is not an https:// URL; browsers ignore HSTS on plain HTTP, nothing tested
+exit 2
+
+$ /t/hsts.sh https://app-nosub:8443/
+ok   https://app-nosub:8443/ strict-transport-security: max-age=31536000
+exit 0
+
+$ /t/hsts.sh https://ngx-proxy:14443/
+ok   https://ngx-proxy:14443/ strict-transport-security: max-age=31536000
+exit 0
+
+$ /t/hsts.sh https://ngx-proxy:15443/
+FAIL 2 Strict-Transport-Security headers; browsers use only the first (https://ngx-proxy:15443/)
+     value: max-age=31536000; includeSubDomains
+exit 1
+
+$ /t/hsts.sh https://app-vuln:8443/
+FAIL no Strict-Transport-Security header (https://app-vuln:8443/)
+     value:FAIL no Strict-Transport-Security header
+exit 1
+
+$ /t/hsts.sh https://app-fixed:8443/
+ok   https://app-fixed:8443/ strict-transport-security: max-age=31536000; includeSubDomains
+exit 0
+
+$ /t/hsts.sh https://apache/ https://apache/helmet/ https://apache/no-such-page
+ok   https://apache/ strict-transport-security: max-age=31536000
+ok   https://apache/helmet/ strict-transport-security: max-age=31536000
+ok   https://apache/no-such-page strict-transport-security: max-age=31536000
+exit 0
+
+$ /t/hsts.sh https://apache:8443/helmet/
+FAIL 2 Strict-Transport-Security headers; browsers use only the first (https://apache:8443/helmet/)
+     value: max-age=63072000
+exit 1
+
+$ /t/hsts.sh https://hang:8443/
+ERROR https://hang:8443/ unreachable, nothing tested
+exit 2
+

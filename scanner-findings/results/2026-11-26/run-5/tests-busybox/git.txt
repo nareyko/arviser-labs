@@ -1,0 +1,61 @@
+$ /t/git-exposure.sh https://ngx-vuln
+info HEAD 200, config 200, random 404
+FAIL https://ngx-vuln serves .git/HEAD (ref: refs/heads/main)
+FAIL https://ngx-vuln serves .git/config
+FAIL https://ngx-vuln .git/config holds a remote URL with a credential
+exit 1
+
+$ /t/git-exposure.sh https://ngx-fixed
+info HEAD 404, config 404, random 404
+ok   https://ngx-fixed no repository content in /.git/HEAD or /.git/config
+exit 0
+
+$ /t/git-exposure.sh https://ngx-traps:9443
+info HEAD 200, config 200, random 200
+ok   https://ngx-traps:9443 catch-all: /.git/HEAD, /.git/config and a random path return the same 200 body
+exit 0
+
+$ /t/git-exposure.sh https://ngx-traps:10443
+info HEAD 200, config 200, random 200
+ok   https://ngx-traps:10443 catch-all: /.git/HEAD, /.git/config and a random path return the same 200 body
+exit 0
+
+$ /t/git-exposure.sh https://ngx-traps:14443
+info HEAD 200, config 200, random 200
+FAIL https://ngx-traps:14443 serves .git/HEAD (ref: refs/heads/main)
+exit 1
+
+$ /t/git-exposure.sh https://ngx-traps:15443
+info HEAD 404, config 404, random 404
+ok   https://ngx-traps:15443 no repository content in /.git/HEAD or /.git/config
+exit 0
+
+$ /t/git-exposure.sh https://ngx-traps:15443/static
+info HEAD 200, config 200, random 404
+FAIL https://ngx-traps:15443/static serves .git/HEAD (ref: refs/heads/main)
+FAIL https://ngx-traps:15443/static serves .git/config
+FAIL https://ngx-traps:15443/static .git/config holds a remote URL with a credential
+exit 1
+
+$ /t/git-exposure.sh https://ngx-traps:16443/static
+info HEAD 404, config 404, random 404
+ok   https://ngx-traps:16443/static no repository content in /.git/HEAD or /.git/config
+exit 0
+
+$ /t/git-exposure.sh https://apache
+info HEAD 404, config 404, random 404
+ok   https://apache no repository content in /.git/HEAD or /.git/config
+exit 0
+
+$ /t/git-exposure.sh https://apache:8443
+info HEAD 200, config 200, random 404
+FAIL https://apache:8443 serves .git/HEAD (ref: refs/heads/main)
+FAIL https://apache:8443 serves .git/config
+FAIL https://apache:8443 .git/config holds a remote URL with a credential
+exit 1
+
+$ /t/git-exposure.sh https://hang:8443
+info HEAD 000, config 000, random 000
+ERROR https://hang:8443 unreachable, nothing tested
+exit 2
+
