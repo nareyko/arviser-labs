@@ -1,0 +1,7 @@
+cell: control/local-nothing
+run: 3
+utc: 2026-11-29T06:46:27Z
+where: in:ollama-api-exposure-ctl-empty
+$ sh check-ollama-api-exposure.sh 
+COULD NOT TELL: nothing listens on TCP port 11434 here. Give the port Ollama uses (see OLLAMA_HOST)
+exit: 2

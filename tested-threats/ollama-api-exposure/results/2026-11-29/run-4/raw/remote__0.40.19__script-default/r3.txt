@@ -1,0 +1,9 @@
+cell: remote/0.40.19/script-default
+run: 3
+utc: 2026-11-29T06:48:12Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-oll-script-default:11434
+COULD NOT TELL: no HTTP answer from http://ollama-api-exposure-oll-script-default:11434/api/version (curl exit 7). Seen from this machine only
+exit: 2
+container: status=running exit_code=0 ready=0
+ollama log: Listening on 127.0.0.1:11434 (version 0.40.19)

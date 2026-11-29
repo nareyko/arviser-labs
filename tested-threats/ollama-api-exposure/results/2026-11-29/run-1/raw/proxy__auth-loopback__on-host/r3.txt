@@ -1,0 +1,10 @@
+cell: proxy/auth-loopback/on-host
+run: 3
+utc: 2026-11-29T06:14:39Z
+where: in:ollama-api-exposure-oll-lo1
+$ sh check-ollama-api-exposure.sh 
+info: listening on port 11434: 127.0.0.1 
+info: Ollama 0.40.19 answered GET /api/version at 127.0.0.1:11434
+PASS: NOT EXPOSED. Ollama listens on loopback only (port 11434)
+info: this does not cover a reverse proxy or tunnel on this host that forwards to it, other ports, or containers on the same Docker network as an Ollama container
+exit: 0

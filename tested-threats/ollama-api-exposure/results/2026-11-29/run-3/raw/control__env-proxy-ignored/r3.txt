@@ -1,0 +1,9 @@
+cell: control/env-proxy-ignored
+run: 3
+utc: 2026-11-29T06:30:28Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-ctl-nginx:9005
+info: asked GET http://ollama-api-exposure-ctl-nginx:9005/api/version with no credentials
+FAIL: EXPOSED. Ollama 0.0.0 answered with no credentials. Anyone who reaches this URL can use the whole API (list, pull, delete and run models)
+exit: 1
+client extra: -e http_proxy=http://ollama-api-exposure-ctl-nginx:9009 -e HTTP_PROXY=http://ollama-api-exposure-ctl-nginx:9009 -e https_proxy=http://ollama-api-exposure-ctl-nginx:9009 -e ALL_PROXY=http://ollama-api-exposure-ctl-nginx:9009

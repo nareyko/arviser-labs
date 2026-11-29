@@ -1,0 +1,8 @@
+cell: control/proxy-407
+run: 2
+utc: 2026-11-29T06:30:08Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-ctl-nginx:9009
+info: asked GET http://ollama-api-exposure-ctl-nginx:9009/api/version with no credentials
+NOT TESTED: HTTP 407. Your own proxy answered, not Ollama. Run it from a machine without a forced proxy
+exit: 2

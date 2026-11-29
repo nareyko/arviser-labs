@@ -1,0 +1,8 @@
+cell: control/refused-port
+run: 3
+utc: 2026-11-29T06:15:52Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-ctl-nginx:9999
+NOT TESTED: no HTTP answer from http://ollama-api-exposure-ctl-nginx:9999/api/version (curl exit 7)
+info: refused or timed out from this machine. That does not show that other machines, networks or ports cannot reach Ollama
+exit: 2

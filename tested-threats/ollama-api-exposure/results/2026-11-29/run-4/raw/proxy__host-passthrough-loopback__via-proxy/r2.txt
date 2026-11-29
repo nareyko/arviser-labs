@@ -1,0 +1,8 @@
+cell: proxy/host-passthrough-loopback/via-proxy
+run: 2
+utc: 2026-11-29T06:48:06Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-oll-lo3:8080
+info: asked GET http://ollama-api-exposure-oll-lo3:8080/api/version with no credentials
+OPEN: Ollama 0.40.19 answered at http://ollama-api-exposure-oll-lo3:8080 with no credentials. Anyone who reaches this URL can use the whole API
+exit: 1

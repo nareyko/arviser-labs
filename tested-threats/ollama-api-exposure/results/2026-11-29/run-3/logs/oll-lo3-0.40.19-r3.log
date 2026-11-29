@@ -1,0 +1,17 @@
+Couldn't find '/root/.ollama/id_ed25519'. Generating new private key.
+Your new public key is: 
+
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIC1zcPHA90VMXauiDyTeoOXy139BcLzQmph4XOUCNk7p
+
+time=2026-11-29T06:32:18.033Z level=INFO source=routes.go:2484 msg="server config" env="map[CUDA_VISIBLE_DEVICES: GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: LLAMA_ARG_FIT: LLAMA_ARG_FIT_TARGET: NO_PROXY: OLLAMA_CONTEXT_LENGTH:0 OLLAMA_CREATE_REMOTE:false OLLAMA_DEBUG:INFO OLLAMA_DEBUG_LOG_REQUESTS:false OLLAMA_EDITOR: OLLAMA_FLASH_ATTENTION:false OLLAMA_GO_TEMPLATE:true OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://127.0.0.1:11434 OLLAMA_IGPU_ENABLE: OLLAMA_KEEP_ALIVE:5m0s OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:0 OLLAMA_MAX_QUEUE:512 OLLAMA_MAX_TRANSFER_STREAMS:4 OLLAMA_MODELS:/root/.ollama/models OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NO_CLOUD:false OLLAMA_NUM_PARALLEL:0 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_REMOTES:[ollama.com] OLLAMA_SCHED_SPREAD:false OLLAMA_VULKAN:true ROCR_VISIBLE_DEVICES: http_proxy: https_proxy: no_proxy:]"
+time=2026-11-29T06:32:18.033Z level=INFO source=routes.go:2486 msg="Ollama cloud disabled: false"
+time=2026-11-29T06:32:18.033Z level=INFO source=images.go:1033 msg="total blobs: 0"
+time=2026-11-29T06:32:18.033Z level=INFO source=images.go:1042 msg="total unused blobs removed: 0"
+time=2026-11-29T06:32:18.033Z level=INFO source=routes.go:2546 msg="Listening on 127.0.0.1:11434 (version 0.40.19)"
+time=2026-11-29T06:32:18.033Z level=INFO source=runner.go:60 msg="discovering available GPUs..."
+time=2026-11-29T06:32:18.034Z level=WARN source=model_recommendations.go:168 msg="model recommendations refresh failed" error="Get \"https://ollama.com/api/experimental/model-recommendations?ts=1795933938\": dial tcp: lookup ollama.com on 127.0.0.11:53: server misbehaving"
+time=2026-11-29T06:32:18.034Z level=WARN source=model_show_cache.go:144 msg="model show cloud cache hydration failed" error="Get \"https://ollama.com:443/api/tags?ts=1795933938\": dial tcp: lookup ollama.com on 127.0.0.11:53: server misbehaving"
+time=2026-11-29T06:32:18.034Z level=INFO source=model_recommendations.go:177 msg="model recommendations cache sleep scheduled" wait=4m43.03404395s consecutive_failures=1
+time=2026-11-29T06:32:18.278Z level=INFO source=types.go:50 msg="inference compute" id=cpu library=cpu compute="" name=cpu description=cpu libdirs=ollama driver="" pci_id="" type="" total="3.0 GiB" available="2.8 GiB"
+time=2026-11-29T06:32:18.278Z level=INFO source=routes.go:2596 msg="vram-based default context" total_vram="0 B" default_num_ctx=4096
+[GIN] 2026/11/29 - 06:32:28 | 403 | 29.245µs |       127.0.0.1 | GET      "/api/version"

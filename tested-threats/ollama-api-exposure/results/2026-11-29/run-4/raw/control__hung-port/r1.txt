@@ -1,0 +1,7 @@
+cell: control/hung-port
+run: 1
+utc: 2026-11-29T06:45:39Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-ctl-hung:9000
+COULD NOT TELL: no HTTP answer from http://ollama-api-exposure-ctl-hung:9000/api/version (curl exit 28). Seen from this machine only
+exit: 2

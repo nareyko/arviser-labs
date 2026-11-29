@@ -1,0 +1,8 @@
+cell: control/local-fake-ollama-loopback
+run: 1
+utc: 2026-11-29T06:45:48Z
+where: in:ollama-api-exposure-ctl-fake-lo
+$ sh check-ollama-api-exposure.sh 
+info: listening on port 11434: 127.0.0.1 
+COULD NOT TELL: seen: Ollama answers on 127.0.0.1:11434, and no non-loopback listener on port 11434 in this network namespace. A reverse proxy, a tunnel, a Docker port forward or another port can still reach it; ask from another machine with a URL
+exit: 2

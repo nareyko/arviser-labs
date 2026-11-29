@@ -1,0 +1,11 @@
+docker.io/ollama/ollama:0.40.19 sha256:937b59fe25ffdcc9da5bb392243d72f18b2b8e5ddfdd7a29f015ef8e79fb5ba3 entrypoint=/bin/ollama cmd=serve user=- OLLAMA_HOST=0.0.0.0:11434
+docker.io/ollama/ollama:0.40.18 sha256:4e0d5daa6c5cd91e27011977031466844c5ea4ba2393b35e78068835edec040b entrypoint=/bin/ollama cmd=serve user=- OLLAMA_HOST=0.0.0.0:11434
+docker.io/ollama/ollama:0.30.0 sha256:17c6fdf679fc5da465ac14132801be16e92d3064dd31be33a41334697729aa36 entrypoint=/bin/ollama cmd=serve user=- OLLAMA_HOST=0.0.0.0:11434
+docker.io/ollama/ollama:0.20.0 sha256:5ac5518a6fc25968fd1299e7acfec3f2917eab2d7669c1bc9e0fc0a21aa51baf entrypoint=/bin/ollama cmd=serve user=- OLLAMA_HOST=0.0.0.0:11434
+docker.io/ollama/ollama:0.12.0 sha256:05b6a06a524aace43ba167b0cdfc569a5e827af368a71b7401282311a0c8cc13 entrypoint=/bin/ollama cmd=serve user=- OLLAMA_HOST=0.0.0.0:11434
+docker.io/ollama/ollama:0.9.0 sha256:d0ef4520ff47b3bec0c82b6677164c4f48ee19fb77079ede54deeedce677f883 entrypoint=/bin/ollama cmd=serve user=- OLLAMA_HOST=0.0.0.0:11434
+docker.io/ollama/ollama:0.6.0 sha256:5630dd266e4e97596437ebf6fd9b9c4c4d4656ab5a7ce3f87c772e1f30cf1ea3 entrypoint=/bin/ollama cmd=serve user=- OLLAMA_HOST=0.0.0.0:11434
+docker.io/ollama/ollama:0.5.0 sha256:fac9930a8a4200b6fa5ed7635eeffe9865397ad1e9279f0359e474d6c7bdc8ca entrypoint=/bin/ollama cmd=serve user=- OLLAMA_HOST=0.0.0.0
+docker.io/ollama/ollama:0.3.0 sha256:9e5c8e233f3eb36a8b177b973a1388e3efdaad3fbf03fb21bb2c45c477224b2f entrypoint=/bin/ollama cmd=serve user=- OLLAMA_HOST=0.0.0.0
+docker.io/ollama/ollama:0.1.34 sha256:a92fbb914b7b766e1fdd55ee883c5de2bc7cf3792f001656131295f6060ff0ff entrypoint=/bin/ollama cmd=serve user=- OLLAMA_HOST=0.0.0.0
+docker.io/ollama/ollama:0.1.20 sha256:ab06232d21138c714721602c19e128baba1345b43abdc78c512abecc78ed867d entrypoint=/bin/ollama cmd=serve user=- OLLAMA_HOST=0.0.0.0

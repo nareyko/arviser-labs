@@ -1,0 +1,8 @@
+cell: control/server-500
+run: 3
+utc: 2026-11-29T06:30:27Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-ctl-nginx:9008
+info: asked GET http://ollama-api-exposure-ctl-nginx:9008/api/version with no credentials
+NOT TESTED: HTTP 500 from http://ollama-api-exposure-ctl-nginx:9008/api/version is not an answer this check can attribute to Ollama
+exit: 2

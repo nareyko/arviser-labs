@@ -1,0 +1,21 @@
+date_utc: 2026-11-29T06:10:33Z
+docker: 29.10.0
+kernel: 7.0.0-43-generic
+runs_per_cell: 1
+versions: 0.1.34 0.40.19
+expected.json sha256: 7487d44375b91fcabd8ed1072c1f7323d372f77856df9776612bf44512185710
+EXPECTED.md sha256: f38801ccab7613e8c7b6a5de771ae0e30a388762eb3a20eff87a812b54784f36
+check script sha256: b40517439758941fb6b6864b690b7c2bdff9cb8a5c36263c75a74412583a7022
+confirm script sha256: 41967544fde2a064c45d3c412bbc15010246caa14b0018e845728b0102067dca
+nginx controls.conf sha256: 5cafbdb074889b2edffa2da1767237d95b11744644228c11afe735a8d2d5b6f9
+nginx htpasswd sha256: 8766e24ee5889b6532a0ab38e5fbc779c5ef697bf7bcd17db161dbc682a5606f
+nginx local-fake-all.conf sha256: 4e4b44e63c77feac313d90aeca2439353f0627c567dc02cf21c917ab4cbd2ae0
+nginx local-fake-loopback.conf sha256: 69ca0c8689f21b41a484a10f2e2ef70240ab5494bb18fedb511fd198327e712b
+nginx local-not-ollama-all.conf sha256: 3b2d44e8d08835d24c3169c6a25e1824774f33be25a7352296cd494afceb68e2
+nginx proxy-auth-loopback.conf sha256: c7f7f5036b7e1125491a8a19a292f118841d0d4aa83c533ac27373c4bd4bf9fb
+nginx proxy-auth-to-net.conf sha256: 4af6d4640d5edcdfcbb6695a2f8c3a0f089d0e6baee77b368a8761d63ac2aa62
+nginx proxy-faq-open-loopback.conf sha256: 32c880ee64e86877706e8b525bee75b8531f9d055572f63e9ebc9c755ba9abd5
+nginx proxy-host-forwarded-loopback.conf sha256: 1b3e9dfbfc9f15d1ebe8f7da6df69a991d39f4f04527c87c5ece580b4cd4032f
+run-lab.sh sha256: 45b79e78db5354819b7733fbd943931ea9864e2370b66575888df9eeac20ba51
+harness lib.sh sha256: 2192bc386d831d5892ea6bda6f4609ec16c3464f4e3eed2b134a4d6cd476d141
+network: arviser-ollama-api-exposure-net internal=true

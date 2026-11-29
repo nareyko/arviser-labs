@@ -1,0 +1,11 @@
+cell: remote/0.40.19/image-default-env-proxy
+run: 3
+utc: 2026-11-29T06:32:13Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-oll-image-default:11434
+info: asked GET http://ollama-api-exposure-oll-image-default:11434/api/version with no credentials
+FAIL: EXPOSED. Ollama 0.40.19 answered with no credentials. Anyone who reaches this URL can use the whole API (list, pull, delete and run models)
+exit: 1
+client extra: -e http_proxy=http://ollama-api-exposure-ctl-nginx:9009 -e HTTP_PROXY=http://ollama-api-exposure-ctl-nginx:9009 -e https_proxy=http://ollama-api-exposure-ctl-nginx:9009 -e ALL_PROXY=http://ollama-api-exposure-ctl-nginx:9009
+container: status=running exit_code=0 ready=0
+ollama log: Listening on [::]:11434 (version 0.40.19)

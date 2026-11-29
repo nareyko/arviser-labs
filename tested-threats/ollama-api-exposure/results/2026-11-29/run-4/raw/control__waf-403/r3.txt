@@ -1,0 +1,8 @@
+cell: control/waf-403
+run: 3
+utc: 2026-11-29T06:46:25Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-ctl-nginx:9003
+info: asked GET http://ollama-api-exposure-ctl-nginx:9003/api/version with no credentials
+COULD NOT TELL: HTTP 403, not an Ollama answer. Seen at this URL only; the Ollama port itself was not asked
+exit: 2

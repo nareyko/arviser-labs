@@ -1,0 +1,13 @@
+cell: direct/0.40.19/script-default
+run: 2
+utc: 2026-11-29T06:14:12Z
+where: in:ollama-api-exposure-oll-script-default
+$ sh check-ollama-api-exposure.sh 
+info: listening on port 11434: 127.0.0.1 
+info: Ollama 0.40.19 answered GET /api/version at 127.0.0.1:11434
+PASS: NOT EXPOSED. Ollama listens on loopback only (port 11434)
+info: this does not cover a reverse proxy or tunnel on this host that forwards to it, other ports, or containers on the same Docker network as an Ollama container
+exit: 0
+confirm: neighbour=refused
+container: status=running exit_code=0 ready=0
+ollama log: Listening on 127.0.0.1:11434 (version 0.40.19)

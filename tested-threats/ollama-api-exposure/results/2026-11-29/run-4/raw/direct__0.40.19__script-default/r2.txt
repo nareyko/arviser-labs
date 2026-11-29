@@ -1,0 +1,11 @@
+cell: direct/0.40.19/script-default
+run: 2
+utc: 2026-11-29T06:47:54Z
+where: in:ollama-api-exposure-oll-script-default
+$ sh check-ollama-api-exposure.sh 
+info: listening on port 11434: 127.0.0.1 
+COULD NOT TELL: seen: Ollama answers on 127.0.0.1:11434, and no non-loopback listener on port 11434 in this network namespace. A reverse proxy, a tunnel, a Docker port forward or another port can still reach it; ask from another machine with a URL
+exit: 2
+confirm: neighbour=refused
+container: status=running exit_code=0 ready=0
+ollama log: Listening on 127.0.0.1:11434 (version 0.40.19)

@@ -1,0 +1,9 @@
+cell: control/local-fake-ollama-all
+run: 2
+utc: 2026-11-29T06:46:07Z
+where: in:ollama-api-exposure-ctl-fake-all
+$ sh check-ollama-api-exposure.sh 
+info: listening on port 11434: 0.0.0.0 
+OPEN: Ollama 0.0.0 answered at 172.20.0.4:11434, a non-loopback address of this host, with no credentials. Any machine that can route to it can use the whole API; your firewall decides who that is
+info: run inside a container, that address is the container's: other containers on its networks, plus any port Docker publishes for it
+exit: 1

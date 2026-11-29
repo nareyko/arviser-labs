@@ -1,0 +1,7 @@
+cell: control/bad-argument
+run: 1
+utc: 2026-11-29T06:15:37Z
+where: net
+$ sh check-ollama-api-exposure.sh ftp://ollama-api-exposure-ctl-nginx:9001
+NOT TESTED: give a port number or a URL starting with http:// or https://
+exit: 2

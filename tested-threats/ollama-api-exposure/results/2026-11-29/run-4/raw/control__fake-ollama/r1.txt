@@ -1,0 +1,8 @@
+cell: control/fake-ollama
+run: 1
+utc: 2026-11-29T06:45:46Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-ctl-nginx:9005
+info: asked GET http://ollama-api-exposure-ctl-nginx:9005/api/version with no credentials
+OPEN: Ollama 0.0.0 answered at http://ollama-api-exposure-ctl-nginx:9005 with no credentials. Anyone who reaches this URL can use the whole API
+exit: 1

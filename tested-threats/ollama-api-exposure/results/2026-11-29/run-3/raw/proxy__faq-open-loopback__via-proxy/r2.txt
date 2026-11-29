@@ -1,0 +1,8 @@
+cell: proxy/faq-open-loopback/via-proxy
+run: 2
+utc: 2026-11-29T06:32:09Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-oll-lo2:8080
+info: asked GET http://ollama-api-exposure-oll-lo2:8080/api/version with no credentials
+FAIL: EXPOSED. Ollama 0.40.19 answered with no credentials. Anyone who reaches this URL can use the whole API (list, pull, delete and run models)
+exit: 1

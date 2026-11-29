@@ -1,0 +1,9 @@
+cell: proxy/auth-loopback/via-proxy
+run: 1
+utc: 2026-11-29T06:17:13Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-oll-lo1:8080
+info: asked GET http://ollama-api-exposure-oll-lo1:8080/api/version with no credentials
+BLOCKED: HTTP 401 in front of Ollama on this URL
+info: this protects this URL only. Check the Ollama port itself: run this script with no URL on the Ollama host, and with http://<host>:11434 from another machine
+exit: 3

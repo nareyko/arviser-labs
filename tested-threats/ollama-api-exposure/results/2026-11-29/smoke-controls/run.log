@@ -1,0 +1,23 @@
+06:10:33Z preflight: docker root /var/lib/docker, free 119 GB, budget 12 GB
+06:10:35Z pulled: curlimages/curl@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93 (24240729 bytes)
+06:10:37Z pulled: nginx@sha256:755983e0e0e568e4c86297cc91485d7a6f9fb73e42d8a19cdba3eac9e8b8cfc9 (162528618 bytes)
+06:10:37Z image present before this run, will not remove: alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+06:10:51Z control/hung-port r1 exit 2
+06:10:52Z control/catchall-200 r1 exit 2
+06:10:52Z control/all-404 r1 exit 2
+06:10:57Z control/unknown-host r1 exit 2
+06:10:57Z control/refused-port r1 exit 2
+06:10:58Z control/waf-403 r1 exit 3
+06:10:58Z control/json-401 r1 exit 3
+06:10:58Z control/fake-ollama r1 exit 1
+06:10:58Z control/redirect-301 r1 exit 2
+06:10:59Z control/other-json r1 exit 2
+06:10:59Z control/server-500 r1 exit 2
+06:10:59Z control/bad-argument r1 exit 2
+06:10:59Z control/local-nothing r1 exit 2
+06:10:59Z control/local-not-ollama-all r1 exit 2
+06:11:00Z control/local-fake-ollama-all r1 exit 1
+06:11:00Z control/local-fake-ollama-loopback r1 exit 0
+06:11:00Z removed our image curlimages/curl@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93
+06:11:00Z removed our image nginx@sha256:755983e0e0e568e4c86297cc91485d7a6f9fb73e42d8a19cdba3eac9e8b8cfc9
+06:11:00Z done: results/2026-11-29/smoke-controls

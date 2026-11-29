@@ -1,0 +1,10 @@
+cell: proxy/host-forwarded-loopback/via-proxy
+run: 2
+utc: 2026-11-29T06:32:09Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-oll-lo3:8080
+info: asked GET http://ollama-api-exposure-oll-lo3:8080/api/version with no credentials
+BLOCKED: HTTP 403 in front of Ollama on this URL
+info: an empty 403 can also be Ollama's own Host check when a proxy forwards a public host name to a loopback-bound Ollama
+info: this protects this URL only. Check the Ollama port itself: run this script with no URL on the Ollama host, and with http://<host>:11434 from another machine
+exit: 3

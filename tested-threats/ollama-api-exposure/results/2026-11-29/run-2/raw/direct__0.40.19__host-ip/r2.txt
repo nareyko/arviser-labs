@@ -1,0 +1,15 @@
+cell: direct/0.40.19/host-ip
+run: 2
+utc: 2026-11-29T06:17:20Z
+where: in:ollama-api-exposure-oll-host-ip
+$ sh check-ollama-api-exposure.sh 
+info: listening on port 11434: 172.20.0.4 
+info: Ollama 0.40.19 answered GET /api/version at 172.20.0.4:11434
+FAIL: EXPOSED. Ollama listens on 172.20.0.4 (port 11434). Any machine that can route to this host on port 11434 can use the whole API with no key; your firewall decides who that is
+info: run inside a container, this means other containers on its networks, plus any port Docker publishes for it
+fix: install-script setup: remove OLLAMA_HOST=0.0.0.0 from the service (systemctl edit ollama), then systemctl restart ollama
+fix: in a container: keep OLLAMA_HOST as the image sets it, and publish to loopback only (-p 127.0.0.1:11434:11434) or not at all
+exit: 1
+confirm: neighbour=200
+container: status=running exit_code=0 ready=0
+ollama log: Listening on 172.20.0.4:11434 (version 0.40.19)

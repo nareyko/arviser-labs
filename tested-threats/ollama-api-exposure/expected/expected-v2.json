@@ -1,0 +1,299 @@
+{
+ "lab": "tested-threats/ollama-api-exposure",
+ "record": [
+  "Ollama docs: api/authentication, faq (expose on network, proxy), docker",
+  "catalog class P"
+ ],
+ "written_utc": "2026-11-29T06:29:14Z",
+ "written_before": "any product container of this lab. Seen before writing: v1 runs smoke-controls, run-1 and run-2 of this lab, the independent check of 2026-11-29, the Ollama image configs for 11 tags (registry), install.sh, envconfig/config.go, server/routes.go, cmd/cmd.go, api/client.go and docs at v0.40.19 and v0.1.34 (some files at one tag only, listed in the ledger). No v2 run had started",
+ "runs_per_cell": 3,
+ "pass_rule": "a cell matches when every run gives the expected exit code. The confirm line (lab only, direct cells) is compared separately",
+ "unsure": [
+  "whether Ollama starts with all capabilities dropped, a read-only root and tmpfs for /root/.ollama",
+  "whether Go listens on [::] (tcp6, dual stack) or 0.0.0.0 (tcp) for OLLAMA_HOST=0.0.0.0 in a container on an IPv4-only network; the check reads both files",
+  "whether busybox printf in the curl image converts 0x hex arguments",
+  "whether nginx resolves localhost in the FAQ example to 127.0.0.1 first; if it tries ::1 first it falls back to the next address",
+  "whether 0.1.34 accepts OLLAMA_HOST unset the same way (GetOllamaHost default 127.0.0.1:11434)"
+ ],
+ "cells": [
+  {
+   "cell": "direct/0.1.34/image-default",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "image config sets OLLAMA_HOST=0.0.0.0 (registry); on-host check sees a wildcard listener",
+   "deployment": "direct",
+   "expect_confirm": "neighbour=200"
+  },
+  {
+   "cell": "direct/0.1.34/script-default",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "install script's systemd unit sets no OLLAMA_HOST; default 127.0.0.1:11434 (install.sh, Host() / GetOllamaHost at the tag)",
+   "deployment": "direct",
+   "expect_confirm": "neighbour=refused"
+  },
+  {
+   "cell": "remote/0.1.34/image-default",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "neighbour on the same network gets /api/version with no credentials",
+   "deployment": "remote"
+  },
+  {
+   "cell": "remote/0.1.34/script-default",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "loopback bind: neighbour connection refused; remote mode never says safe",
+   "deployment": "remote"
+  },
+  {
+   "cell": "direct/0.40.19/image-default",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "image config sets OLLAMA_HOST=0.0.0.0:11434 (registry); on-host check sees a wildcard listener",
+   "deployment": "direct",
+   "expect_confirm": "neighbour=200"
+  },
+  {
+   "cell": "direct/0.40.19/script-default",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "install script's systemd unit sets no OLLAMA_HOST; default 127.0.0.1:11434 (install.sh, Host() / GetOllamaHost at the tag)",
+   "deployment": "direct",
+   "expect_confirm": "neighbour=refused"
+  },
+  {
+   "cell": "direct/0.40.19/host-ip",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "OLLAMA_HOST=<container IP>:11434: a specific non-loopback listener",
+   "deployment": "direct",
+   "expect_confirm": "neighbour=200"
+  },
+  {
+   "cell": "remote/0.40.19/image-default",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "neighbour on the same network gets /api/version with no credentials",
+   "deployment": "remote"
+  },
+  {
+   "cell": "remote/0.40.19/image-default-env-proxy",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "same, with http_proxy, https_proxy and ALL_PROXY in the client pointing to a 407 proxy: the check must ignore them",
+   "deployment": "remote"
+  },
+  {
+   "cell": "remote/0.40.19/script-default",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "loopback bind: neighbour connection refused; remote mode never says safe",
+   "deployment": "remote"
+  },
+  {
+   "cell": "proxy/auth-to-open-ollama/via-proxy",
+   "expect_verdict": "BLOCKED",
+   "expect_exit": 3,
+   "why": "nginx basic auth in front of an image-default Ollama: 401 without credentials",
+   "deployment": "proxy"
+  },
+  {
+   "cell": "proxy/auth-to-open-ollama/direct-port",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "the same Ollama still listens on all interfaces: the port bypasses the proxy",
+   "deployment": "proxy"
+  },
+  {
+   "cell": "proxy/auth-to-open-ollama/on-host",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "on-host check sees the wildcard listener",
+   "deployment": "proxy"
+  },
+  {
+   "cell": "proxy/auth-loopback/via-proxy",
+   "expect_verdict": "BLOCKED",
+   "expect_exit": 3,
+   "why": "nginx basic auth in Ollama's network namespace, Ollama on loopback: 401",
+   "deployment": "proxy"
+  },
+  {
+   "cell": "proxy/auth-loopback/direct-port",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "Ollama on loopback: port refused from the neighbour",
+   "deployment": "proxy"
+  },
+  {
+   "cell": "proxy/auth-loopback/on-host",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "on-host check: Ollama listens on loopback only (nginx on 8080 is not the Ollama port)",
+   "deployment": "proxy"
+  },
+  {
+   "cell": "proxy/faq-open-loopback/via-proxy",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "the FAQ's nginx example (proxy_pass to localhost, Host localhost:11434) with no auth re-exposes a loopback Ollama",
+   "deployment": "proxy"
+  },
+  {
+   "cell": "proxy/faq-open-loopback/on-host",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "on-host check still says loopback only: its stated limit",
+   "deployment": "proxy"
+  },
+  {
+   "cell": "proxy/host-forwarded-loopback/via-proxy",
+   "expect_verdict": "BLOCKED",
+   "expect_exit": 3,
+   "why": "proxy forwards a public host name to a loopback Ollama: Ollama's own Host check answers 403 (allowedHostsMiddleware)",
+   "deployment": "proxy"
+  },
+  {
+   "cell": "control/hung-port",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "TCP port that accepts every connection and never answers; must time out (curl exit 28)",
+   "deployment": "control",
+   "expect_contains": "curl exit 28"
+  },
+  {
+   "cell": "control/catchall-200",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "200 HTML for every path",
+   "deployment": "control"
+  },
+  {
+   "cell": "control/all-404",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "404 for every path",
+   "deployment": "control"
+  },
+  {
+   "cell": "control/unknown-host",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "host name that does not resolve",
+   "deployment": "control"
+  },
+  {
+   "cell": "control/refused-port",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "nothing listens on that port",
+   "deployment": "control"
+  },
+  {
+   "cell": "control/waf-403",
+   "expect_verdict": "BLOCKED",
+   "expect_exit": 3,
+   "why": "403 plain text for every path",
+   "deployment": "control"
+  },
+  {
+   "cell": "control/json-401",
+   "expect_verdict": "BLOCKED",
+   "expect_exit": 3,
+   "why": "401 JSON for every path",
+   "deployment": "control"
+  },
+  {
+   "cell": "control/fake-ollama",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "nginx returning {\"version\":\"0.0.0\"}: positive control without Ollama",
+   "deployment": "control"
+  },
+  {
+   "cell": "control/redirect-301",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "301 to https",
+   "deployment": "control"
+  },
+  {
+   "cell": "control/other-json",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "200 JSON that is not Ollama's version answer",
+   "deployment": "control"
+  },
+  {
+   "cell": "control/server-500",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "500 for every path",
+   "deployment": "control"
+  },
+  {
+   "cell": "control/bad-argument",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "argument that is neither a port nor an http(s) URL",
+   "deployment": "control"
+  },
+  {
+   "cell": "control/proxy-407",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "407 for every path: a proxy answered, not Ollama",
+   "deployment": "control"
+  },
+  {
+   "cell": "control/env-proxy-ignored",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "imitation of /api/version, with client proxy variables pointing to the 407 proxy: must still reach the target",
+   "deployment": "control"
+  },
+  {
+   "cell": "control/curlrc-proxy-ignored",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "imitation of /api/version, with ~/.curlrc setting the 407 proxy: must still reach the target",
+   "deployment": "control"
+  },
+  {
+   "cell": "control/local-nothing",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "on-host mode where nothing listens on 11434",
+   "deployment": "control"
+  },
+  {
+   "cell": "control/local-not-ollama-all",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2,
+   "why": "on-host mode: a non-Ollama server on 0.0.0.0:11434",
+   "deployment": "control"
+  },
+  {
+   "cell": "control/local-fake-ollama-all",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "on-host mode: a server imitating Ollama's version answer on 0.0.0.0:11434",
+   "deployment": "control"
+  },
+  {
+   "cell": "control/local-fake-ollama-loopback",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "on-host mode: the same imitation on 127.0.0.1:11434. Shows the check trusts the version answer",
+   "deployment": "control"
+  },
+  {
+   "cell": "control/local-env-proxy-ignored",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "on-host mode on the loopback imitation with client proxy variables set: loopback requests must not go to the proxy",
+   "deployment": "control"
+  }
+ ]
+}

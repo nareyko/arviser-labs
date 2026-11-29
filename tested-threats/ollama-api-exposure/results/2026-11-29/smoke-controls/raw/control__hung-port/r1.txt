@@ -1,0 +1,8 @@
+cell: control/hung-port
+run: 1
+utc: 2026-11-29T06:10:51Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-ctl-hung:9000
+NOT TESTED: no HTTP answer from http://ollama-api-exposure-ctl-hung:9000/api/version (curl exit 28)
+info: refused or timed out from this machine. That does not show that other machines, networks or ports cannot reach Ollama
+exit: 2

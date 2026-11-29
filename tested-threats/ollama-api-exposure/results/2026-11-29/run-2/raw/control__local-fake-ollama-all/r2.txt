@@ -1,0 +1,12 @@
+cell: control/local-fake-ollama-all
+run: 2
+utc: 2026-11-29T06:15:46Z
+where: in:ollama-api-exposure-ctl-fake-all
+$ sh check-ollama-api-exposure.sh 
+info: listening on port 11434: 0.0.0.0 
+info: Ollama 0.0.0 answered GET /api/version at 127.0.0.1:11434
+FAIL: EXPOSED. Ollama listens on 0.0.0.0 (port 11434). Any machine that can route to this host on port 11434 can use the whole API with no key; your firewall decides who that is
+info: run inside a container, this means other containers on its networks, plus any port Docker publishes for it
+fix: install-script setup: remove OLLAMA_HOST=0.0.0.0 from the service (systemctl edit ollama), then systemctl restart ollama
+fix: in a container: keep OLLAMA_HOST as the image sets it, and publish to loopback only (-p 127.0.0.1:11434:11434) or not at all
+exit: 1

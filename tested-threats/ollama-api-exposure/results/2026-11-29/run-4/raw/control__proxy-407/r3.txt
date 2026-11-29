@@ -1,0 +1,8 @@
+cell: control/proxy-407
+run: 3
+utc: 2026-11-29T06:46:27Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-ctl-nginx:9009
+info: asked GET http://ollama-api-exposure-ctl-nginx:9009/api/version with no credentials
+COULD NOT TELL: HTTP 407, not an Ollama answer. Seen at this URL only; the Ollama port itself was not asked
+exit: 2

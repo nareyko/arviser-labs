@@ -1,0 +1,10 @@
+cell: remote/0.1.34/image-default
+run: 3
+utc: 2026-11-29T06:12:57Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-oll-image-default:11434
+NOT TESTED: no HTTP answer from http://ollama-api-exposure-oll-image-default:11434/api/version (curl exit 28)
+info: refused or timed out from this machine. That does not show that other machines, networks or ports cannot reach Ollama
+exit: 2
+container: status=exited exit_code=1 ready=2
+ollama log: Listening on [::]:11434 (version 0.1.34)

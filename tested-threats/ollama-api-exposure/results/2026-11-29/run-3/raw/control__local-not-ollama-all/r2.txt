@@ -1,0 +1,8 @@
+cell: control/local-not-ollama-all
+run: 2
+utc: 2026-11-29T06:30:08Z
+where: in:ollama-api-exposure-ctl-other-all
+$ sh check-ollama-api-exposure.sh 
+info: listening on port 11434: 0.0.0.0 
+NOT TESTED: something listens on port 11434, but GET /api/version did not answer like Ollama
+exit: 2

@@ -1,0 +1,8 @@
+cell: proxy/auth-to-open-ollama/direct-port
+run: 1
+utc: 2026-11-29T06:17:13Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-oll-open:11434
+info: asked GET http://ollama-api-exposure-oll-open:11434/api/version with no credentials
+FAIL: EXPOSED. Ollama 0.40.19 answered with no credentials. Anyone who reaches this URL can use the whole API (list, pull, delete and run models)
+exit: 1

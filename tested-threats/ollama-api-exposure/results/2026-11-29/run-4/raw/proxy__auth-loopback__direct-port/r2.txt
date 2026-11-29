@@ -1,0 +1,7 @@
+cell: proxy/auth-loopback/direct-port
+run: 2
+utc: 2026-11-29T06:48:05Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-oll-lo1:11434
+COULD NOT TELL: no HTTP answer from http://ollama-api-exposure-oll-lo1:11434/api/version (curl exit 7). Seen from this machine only
+exit: 2

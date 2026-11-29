@@ -7,6 +7,7 @@ Labs for one record or failure class each, run in our own containers in several 
 | [`harness/lib.sh`](harness/lib.sh) | Shared helpers: internal Docker network, safe `docker run` flags, pulls by digest only, cleanup that removes only what the run pulled, disk preflight, hash lists |
 | [`db-mcp-read-only/`](db-mcp-read-only/README.md) | What a PostgreSQL login's rights allow when a database tool's read-only mode does not hold, and a script that reads those rights for your own login |
 | [`litellm-public-mcp-hub/`](litellm-public-mcp-hub/README.md) | LiteLLM `/public/mcp_hub` without credentials (GHSA-28j3-9x3h-556f) in six versions and four setups, and a check for your own instance |
+| [`ollama-api-exposure/`](ollama-api-exposure/README.md) | Which addresses answer Ollama's API with no key (no CVE), the official image and an install-script start in two versions, four nginx setups, and a check for your own host or URL |
 
 Rules for every lab here: expected results written and hashed before the first product container starts; positive, negative and not-testable controls; tests fail closed; no published ports, nothing privileged, no real secrets; images by digest; at least three runs per cell, each in a fresh container; raw output kept with a `SHA256SUMS` per run.
 

@@ -1,0 +1,8 @@
+cell: control/all-404
+run: 1
+utc: 2026-11-29T06:11:27Z
+where: net
+$ sh check-ollama-api-exposure.sh http://ollama-api-exposure-ctl-nginx:9002
+info: asked GET http://ollama-api-exposure-ctl-nginx:9002/api/version with no credentials
+NOT TESTED: HTTP 404 from http://ollama-api-exposure-ctl-nginx:9002/api/version is not an answer this check can attribute to Ollama
+exit: 2
