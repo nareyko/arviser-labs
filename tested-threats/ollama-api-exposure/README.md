@@ -1,6 +1,6 @@
 # Lab: who can reach the Ollama API
 
-No CVE: Ollama's local API has no key, and the bind address differs by install method. The knowledge-base page will be linked here when it is published.
+No CVE: Ollama's local API has no key, and the bind address differs by install method. The knowledge-base page: [Ollama: who can reach the API](https://arviser.com/library/tests/ollama-api-exposure).
 
 ## The check
 
