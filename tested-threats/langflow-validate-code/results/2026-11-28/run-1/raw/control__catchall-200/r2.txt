@@ -1,0 +1,7 @@
+cell: control/catchall-200
+run: 2
+utc: 2026-11-28T09:46:56Z
+$ sh check-langflow-validate-code.sh http://ctl-nginx:9001
+info: sent POST http://ctl-nginx:9001/api/v1/validate/code with body {} and no credentials
+NOT TESTED: HTTP 200 from http://ctl-nginx:9001/api/v1/validate/code. Not an answer this check can attribute to Langflow.
+exit: 2

@@ -1,0 +1,11 @@
+cell: direct/1.3.0/image-default
+run: 3
+utc: 2026-11-28T10:49:01Z
+$ sh check-langflow-validate-code.sh http://lvc-lf-image-default:7860
+info: sent POST http://lvc-lf-image-default:7860/api/v1/validate/code with body {} and no credentials
+FAIL: EXPOSED. http://lvc-lf-image-default:7860/api/v1/validate/code accepted a request with no credentials and checked its body (422, field "code" required)
+info: no code was sent; the validator did not run. A request with a code field would reach it
+fix: upgrade to a current release; set LANGFLOW_AUTO_LOGIN=false with LANGFLOW_SUPERUSER_PASSWORD; do not set LANGFLOW_SKIP_AUTH_AUTO_LOGIN=true
+fix: if anyone you do not trust could reach it, treat the host as compromised (CISA KEV lists this endpoint as exploited)
+exit: 1
+chain: auto_login_status=200 token=yes validate_status=422 loc_body_code=yes

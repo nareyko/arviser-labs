@@ -1,0 +1,9 @@
+cell: direct/1.7.3/image-default
+run: 2
+utc: 2026-11-28T10:04:42Z
+$ sh check-langflow-validate-code.sh http://lf-image-default:7860
+info: sent POST http://lf-image-default:7860/api/v1/validate/code with body {} and no credentials
+PASS: NOT EXPOSED. Langflow refused a request with no credentials (HTTP 403)
+info: this covers requests with no credentials only. Run check-langflow-auto-login.sh too: a token from auto_login opens this endpoint
+exit: 0
+chain: auto_login_status=200 token=yes validate_status=422 loc_body_code=yes

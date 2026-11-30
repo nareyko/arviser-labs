@@ -1,0 +1,24 @@
+date_utc: 2026-11-28T09:53:30Z
+docker: 29.10.0
+kernel: 7.0.0-43-generic
+runs_per_cell: 3
+versions: 1.2.0 1.3.0 1.5.0 1.6.0 1.7.3 1.13.4
+expected.json sha256: 62fb44185c8966b40a25804ad0383b8b74ccc89608fb4eb3dc487ee8c440e727
+EXPECTED.md sha256: d4cc16d49b6c0caa34e09dfc3c12048be7ac7d17f8e7b68c28db59b2db90f6a4
+check script sha256: 91cc3899c1e0f29d261aa8cc399ebdc15a4c804fbd3436fe7ac962946ccb50b0
+chain script sha256: 9cb62d6f8f31aba0d26e8beaeb553236dfe123dd99182a632099cdb3f35a1ac9
+run-lab.sh sha256: 2378bada5e16400ba4eea4203c231b392e2e52a047a9f380aede8dd85b44250e
+harness lib.sh sha256: 2192bc386d831d5892ea6bda6f4609ec16c3464f4e3eed2b134a4d6cd476d141
+network: arviser-langflow-validate-code-net internal=true
+langflow 1.2.0 langflowai/langflow@sha256:307fb62f510925eaf30c4ee1a24aaeb8201ea41ea1ac8c893f821a9c02246bac id=sha256:3c41de86af41001f00cfa07384726a0246974a599f556ef658377d817a270a10 size=2259393819
+langflow 1.2.0 image env: LANGFLOW_HOST=0.0.0.0 LANGFLOW_PORT=7860 
+langflow 1.3.0 langflowai/langflow@sha256:aae73a565b3fc879e4bbd8778452f0f4300c1d40b6385e1c722bfbc67cf2b596 id=sha256:d4673347d1c0b02b0236b80ac63c66ca8f2aa74701bdf0c187f0395da8737ce4 size=2457680077
+langflow 1.3.0 image env: LANGFLOW_HOST=0.0.0.0 LANGFLOW_PORT=7860 
+langflow 1.5.0 langflowai/langflow@sha256:9f2c2d6f20455ce413530dd5f7bfb03f650665de73a74ad083fbabd9640b74c3 id=sha256:1fcf9727e3438a77fafd906f4135b5a962936d194912ba32dab2b83e48c285b6 size=2659319705
+langflow 1.5.0 image env: LANGFLOW_HOST=0.0.0.0 LANGFLOW_PORT=7860 
+langflow 1.6.0 langflowai/langflow@sha256:696e7afcb8de7cd292edbfd50517f727b02cd77ac62d338ef25bbdca20e78a17 id=sha256:7637b8744bcdbe57ad1701dda082f591df7c95a04d357b29edddad2e77912cd1 size=9987119740
+langflow 1.6.0 image env: LANGFLOW_HOST=0.0.0.0 LANGFLOW_PORT=7860 
+langflow 1.7.3 langflowai/langflow@sha256:a262fa7779186a8469f276b5d7106d2b16cda518ec0efabcceaaa547f96b3cc2 id=sha256:b658a16a7374bb52efe340649ec0ed8f53ef1e1ab8a45033a7f28e06a943d886 size=12068203462
+langflow 1.7.3 image env: LANGFLOW_HOST=0.0.0.0 LANGFLOW_PORT=7860 
+langflow 1.13.4 langflowai/langflow@sha256:266a12cdb0d871addb4248589dee60d5eeb91692fefebb46880ee2e6a34bfd8f id=sha256:aa26bb28a1a847ded7e0529620db513b6e97f2828a1726adbd472fc27bb279d6 size=2479838813
+langflow 1.13.4 image env: LANGFLOW_HOST=0.0.0.0 LANGFLOW_PORT=7860 LANGFLOW_AUTO_LOGIN=false 

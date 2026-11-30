@@ -1,0 +1,12 @@
+docker.io/langflowai/langflow:1.2.0 sha256:307fb62f510925eaf30c4ee1a24aaeb8201ea41ea1ac8c893f821a9c02246bac entrypoint= cmd=langflow run user=user LANGFLOW_HOST=0.0.0.0 LANGFLOW_PORT=7860
+docker.io/langflowai/langflow:1.3.0 sha256:aae73a565b3fc879e4bbd8778452f0f4300c1d40b6385e1c722bfbc67cf2b596 entrypoint= cmd=langflow run user=user LANGFLOW_HOST=0.0.0.0 LANGFLOW_PORT=7860
+docker.io/langflowai/langflow:1.5.0 sha256:9f2c2d6f20455ce413530dd5f7bfb03f650665de73a74ad083fbabd9640b74c3 entrypoint= cmd=langflow run user=user LANGFLOW_HOST=0.0.0.0 LANGFLOW_PORT=7860
+docker.io/langflowai/langflow:1.6.0 sha256:696e7afcb8de7cd292edbfd50517f727b02cd77ac62d338ef25bbdca20e78a17 entrypoint= cmd=langflow run user=user LANGFLOW_HOST=0.0.0.0 LANGFLOW_PORT=7860
+docker.io/langflowai/langflow:1.7.3 sha256:a262fa7779186a8469f276b5d7106d2b16cda518ec0efabcceaaa547f96b3cc2 entrypoint= cmd=langflow run user=user LANGFLOW_HOST=0.0.0.0 LANGFLOW_PORT=7860
+docker.io/langflowai/langflow:1.13.4 sha256:266a12cdb0d871addb4248589dee60d5eeb91692fefebb46880ee2e6a34bfd8f entrypoint= cmd=langflow run user=user LANGFLOW_HOST=0.0.0.0 LANGFLOW_PORT=7860 LANGFLOW_AUTO_LOGIN=false
+# added 2026-11-28 after the independent check, same script, metadata only:
+docker.io/langflowai/langflow:1.10.0 sha256:0a496cd7f76f765e53611da90c565039e3413c93940f4d403039c5d8e7f80c6a entrypoint= cmd=langflow run user=user LANGFLOW_HOST=0.0.0.0 LANGFLOW_PORT=7860
+docker.io/langflowai/langflow:1.10.1 sha256:ca13f27718ad7523f2ee720cbcca03a94e276fbbb7fb3fe973b6d981527beff4 entrypoint= cmd=langflow run user=user LANGFLOW_HOST=0.0.0.0 LANGFLOW_PORT=7860
+docker.io/langflowai/langflow:1.10.2 sha256:aad04c3dd3cf42bdcf5fca851f7551c72e786f14301cc5e2acfa14958c3f469b entrypoint= cmd=langflow run user=user LANGFLOW_HOST=0.0.0.0 LANGFLOW_PORT=7860 LANGFLOW_AUTO_LOGIN=false
+docker.io/langflowai/langflow:1.12.0 sha256:b9271cc9d5d6287da3946ec65cc3c6279c500f3974486c95077cc076c99481cf entrypoint= cmd=langflow run user=user LANGFLOW_HOST=0.0.0.0 LANGFLOW_PORT=7860 LANGFLOW_AUTO_LOGIN=false
+docker.io/langflowai/langflow:1.13.0 sha256:36a1cf1e329a94dba77980fd0b0db3237d49d5a30df39cdad703a6a9bf67782b entrypoint= cmd=langflow run user=user LANGFLOW_HOST=0.0.0.0 LANGFLOW_PORT=7860 LANGFLOW_AUTO_LOGIN=false

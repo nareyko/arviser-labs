@@ -1,0 +1,109 @@
+10:45:40Z preflight: docker root /var/lib/docker, free 143 GB, budget 8 GB
+10:45:40Z image present before this run, will not remove: curlimages/curl@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93
+10:45:40Z image present before this run, will not remove: nginx@sha256:755983e0e0e568e4c86297cc91485d7a6f9fb73e42d8a19cdba3eac9e8b8cfc9
+10:45:40Z image present before this run, will not remove: alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+10:46:04Z control/hung-port r1 exit 2
+10:46:04Z control/catchall-200 r1 exit 2
+10:46:04Z control/all-404 r1 exit 2
+10:46:10Z control/unknown-host r1 exit 2
+10:46:10Z control/waf-403 r1 exit 3
+10:46:10Z control/fake-exposed r1 exit 1
+10:46:10Z control/redirect-301 r1 exit 2
+10:46:11Z control/other-422 r1 exit 2
+10:46:11Z control/method-405 r1 exit 2
+10:46:11Z control/json-403-generic r1 exit 3
+10:46:11Z control/no-url r1 exit 2
+10:46:12Z control/hung-port r2 exit 2
+10:46:12Z control/catchall-200 r2 exit 2
+10:46:12Z control/all-404 r2 exit 2
+10:46:17Z control/unknown-host r2 exit 2
+10:46:18Z control/waf-403 r2 exit 3
+10:46:18Z control/fake-exposed r2 exit 1
+10:46:18Z control/redirect-301 r2 exit 2
+10:46:19Z control/other-422 r2 exit 2
+10:46:19Z control/method-405 r2 exit 2
+10:46:19Z control/json-403-generic r2 exit 3
+10:46:19Z control/no-url r2 exit 2
+10:46:20Z control/hung-port r3 exit 2
+10:46:20Z control/catchall-200 r3 exit 2
+10:46:20Z control/all-404 r3 exit 2
+10:46:25Z control/unknown-host r3 exit 2
+10:46:26Z control/waf-403 r3 exit 3
+10:46:26Z control/fake-exposed r3 exit 1
+10:46:26Z control/redirect-301 r3 exit 2
+10:46:26Z control/other-422 r3 exit 2
+10:46:27Z control/method-405 r3 exit 2
+10:46:27Z control/json-403-generic r3 exit 3
+10:46:27Z control/no-url r3 exit 2
+10:46:28Z disk: 143G free; docker images Images 25.3GB
+10:46:48Z pulled: langflowai/langflow@sha256:307fb62f510925eaf30c4ee1a24aaeb8201ea41ea1ac8c893f821a9c02246bac (2259393819 bytes)
+10:47:03Z direct/1.2.0/image-default r1 exit 1
+10:47:04Z direct/1.2.0/hardened r1 exit 1
+10:47:20Z direct/1.2.0/image-default r2 exit 1
+10:47:21Z direct/1.2.0/hardened r2 exit 1
+10:47:37Z direct/1.2.0/image-default r3 exit 1
+10:47:38Z direct/1.2.0/hardened r3 exit 1
+10:47:40Z removed our image langflowai/langflow@sha256:307fb62f510925eaf30c4ee1a24aaeb8201ea41ea1ac8c893f821a9c02246bac
+10:47:41Z disk: 143G free; docker images Images 25.3GB
+10:47:42Z disk: 143G free; docker images Images 25.3GB
+10:48:03Z pulled: langflowai/langflow@sha256:aae73a565b3fc879e4bbd8778452f0f4300c1d40b6385e1c722bfbc67cf2b596 (2457680077 bytes)
+10:48:21Z direct/1.3.0/image-default r1 exit 1
+10:48:21Z direct/1.3.0/hardened r1 exit 0
+10:48:44Z direct/1.3.0/image-default r2 exit 1
+10:48:45Z direct/1.3.0/hardened r2 exit 0
+10:49:01Z direct/1.3.0/image-default r3 exit 1
+10:49:02Z direct/1.3.0/hardened r3 exit 0
+10:49:03Z removed our image langflowai/langflow@sha256:aae73a565b3fc879e4bbd8778452f0f4300c1d40b6385e1c722bfbc67cf2b596
+10:49:04Z disk: 142G free; docker images Images 25.3GB
+10:49:05Z disk: 142G free; docker images Images 25.3GB
+10:49:27Z pulled: langflowai/langflow@sha256:9f2c2d6f20455ce413530dd5f7bfb03f650665de73a74ad083fbabd9640b74c3 (2659319705 bytes)
+10:49:43Z direct/1.5.0/image-default r1 exit 1
+10:49:44Z direct/1.5.0/hardened r1 exit 0
+10:50:02Z direct/1.5.0/image-default r2 exit 1
+10:50:03Z direct/1.5.0/hardened r2 exit 0
+10:50:20Z direct/1.5.0/image-default r3 exit 1
+10:50:21Z direct/1.5.0/hardened r3 exit 0
+10:50:23Z removed our image langflowai/langflow@sha256:9f2c2d6f20455ce413530dd5f7bfb03f650665de73a74ad083fbabd9640b74c3
+10:50:24Z disk: 142G free; docker images Images 25.3GB
+10:50:25Z disk: 142G free; docker images Images 25.3GB
+10:51:54Z pulled: langflowai/langflow@sha256:696e7afcb8de7cd292edbfd50517f727b02cd77ac62d338ef25bbdca20e78a17 (9987119740 bytes)
+10:52:11Z direct/1.6.0/image-default r1 exit 0
+10:52:12Z direct/1.6.0/hardened r1 exit 0
+10:52:29Z direct/1.6.0/image-default r2 exit 0
+10:52:30Z direct/1.6.0/hardened r2 exit 0
+10:52:48Z direct/1.6.0/image-default r3 exit 0
+10:52:49Z direct/1.6.0/hardened r3 exit 0
+10:52:51Z removed our image langflowai/langflow@sha256:696e7afcb8de7cd292edbfd50517f727b02cd77ac62d338ef25bbdca20e78a17
+10:52:52Z disk: 142G free; docker images Images 25.3GB
+10:52:53Z disk: 142G free; docker images Images 25.3GB
+10:54:35Z pulled: langflowai/langflow@sha256:a262fa7779186a8469f276b5d7106d2b16cda518ec0efabcceaaa547f96b3cc2 (12068203462 bytes)
+10:55:14Z direct/1.7.3/image-default r1 exit 0
+10:55:15Z direct/1.7.3/skip-auth r1 exit 1
+10:55:17Z direct/1.7.3/hardened r1 exit 0
+10:55:56Z direct/1.7.3/image-default r2 exit 0
+10:55:57Z direct/1.7.3/skip-auth r2 exit 1
+10:55:58Z direct/1.7.3/hardened r2 exit 0
+10:56:35Z direct/1.7.3/image-default r3 exit 0
+10:56:36Z direct/1.7.3/skip-auth r3 exit 1
+10:56:36Z direct/1.7.3/hardened r3 exit 0
+10:56:39Z removed our image langflowai/langflow@sha256:a262fa7779186a8469f276b5d7106d2b16cda518ec0efabcceaaa547f96b3cc2
+10:56:40Z disk: 141G free; docker images Images 25.3GB
+10:56:41Z disk: 142G free; docker images Images 25.3GB
+10:56:41Z image present before this run, will not remove: langflowai/langflow@sha256:266a12cdb0d871addb4248589dee60d5eeb91692fefebb46880ee2e6a34bfd8f
+10:57:26Z direct/1.13.4/image-default r1 exit 2
+10:57:26Z direct/1.13.4/image-default r1: not ready (status=exited exit_code=3)
+10:57:27Z direct/1.13.4/auto-login-true r1 exit 0
+10:57:28Z direct/1.13.4/skip-auth r1 exit 1
+10:57:29Z direct/1.13.4/hardened r1 exit 0
+10:58:25Z direct/1.13.4/image-default r2 exit 2
+10:58:25Z direct/1.13.4/image-default r2: not ready (status=exited exit_code=3)
+10:58:26Z direct/1.13.4/auto-login-true r2 exit 0
+10:58:27Z direct/1.13.4/skip-auth r2 exit 1
+10:58:27Z direct/1.13.4/hardened r2 exit 0
+10:59:14Z direct/1.13.4/image-default r3 exit 2
+10:59:14Z direct/1.13.4/image-default r3: not ready (status=exited exit_code=3)
+10:59:15Z direct/1.13.4/auto-login-true r3 exit 0
+10:59:16Z direct/1.13.4/skip-auth r3 exit 1
+10:59:17Z direct/1.13.4/hardened r3 exit 0
+10:59:18Z disk: 145G free; docker images Images 22.64GB
+10:59:18Z done: results/2026-11-28/run-4

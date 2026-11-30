@@ -1,0 +1,6 @@
+cell: control/no-url
+run: 1
+utc: 2026-11-28T09:46:56Z
+$ sh check-langflow-validate-code.sh 
+NOT TESTED: give the base URL, for example https://langflow.internal.example
+exit: 2

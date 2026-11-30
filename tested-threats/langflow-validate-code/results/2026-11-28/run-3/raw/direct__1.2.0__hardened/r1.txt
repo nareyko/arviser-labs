@@ -1,0 +1,10 @@
+cell: direct/1.2.0/hardened
+run: 1
+utc: 2026-11-28T10:32:35Z
+$ sh check-langflow-validate-code.sh http://lf-hardened:7860
+NOT TESTED: no HTTP answer from http://lf-hardened:7860/api/v1/validate/code (curl exit 6)
+exit: 2
+container: 
+error: no such object: lf-hardened ready=2
+container log, last error lines:
+Error response from daemon: No such container: lf-hardened

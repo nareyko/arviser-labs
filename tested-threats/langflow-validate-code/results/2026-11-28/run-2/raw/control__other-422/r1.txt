@@ -1,0 +1,7 @@
+cell: control/other-422
+run: 1
+utc: 2026-11-28T09:54:02Z
+$ sh check-langflow-validate-code.sh http://ctl-nginx:9006
+info: sent POST http://ctl-nginx:9006/api/v1/validate/code with body {} and no credentials
+NOT TESTED: HTTP 422 without the missing-field error for "code". Not an answer this check can attribute to Langflow
+exit: 2

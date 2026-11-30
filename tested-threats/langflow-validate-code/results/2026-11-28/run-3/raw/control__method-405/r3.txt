@@ -1,0 +1,7 @@
+cell: control/method-405
+run: 3
+utc: 2026-11-28T10:29:56Z
+$ sh check-langflow-validate-code.sh http://ctl-nginx:9007
+info: sent POST http://ctl-nginx:9007/api/v1/validate/code with body {} and no credentials
+NOT TESTED: HTTP 405 from http://ctl-nginx:9007/api/v1/validate/code. Not an answer this check can attribute to Langflow.
+exit: 2

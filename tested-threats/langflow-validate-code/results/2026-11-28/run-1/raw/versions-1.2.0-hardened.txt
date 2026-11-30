@@ -1,0 +1,1 @@
+installed langflow 1.2.0

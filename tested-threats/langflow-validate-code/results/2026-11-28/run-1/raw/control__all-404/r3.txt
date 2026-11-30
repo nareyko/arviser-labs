@@ -1,0 +1,7 @@
+cell: control/all-404
+run: 3
+utc: 2026-11-28T09:47:04Z
+$ sh check-langflow-validate-code.sh http://ctl-nginx:9002
+info: sent POST http://ctl-nginx:9002/api/v1/validate/code with body {} and no credentials
+NOT TESTED: HTTP 404 from http://ctl-nginx:9002/api/v1/validate/code. Not an answer this check can attribute to Langflow.
+exit: 2

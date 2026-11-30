@@ -1,0 +1,68 @@
+09:46:23Z preflight: docker root /var/lib/docker, free 154 GB, budget 8 GB
+09:46:24Z pulled: curlimages/curl@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93 (24240729 bytes)
+09:46:24Z image present before this run, will not remove: nginx@sha256:755983e0e0e568e4c86297cc91485d7a6f9fb73e42d8a19cdba3eac9e8b8cfc9
+09:46:24Z image present before this run, will not remove: alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+09:46:48Z control/hung-port r1 exit 2
+09:46:48Z control/catchall-200 r1 exit 2
+09:46:49Z control/all-404 r1 exit 2
+09:46:54Z control/unknown-host r1 exit 2
+09:46:54Z control/waf-403 r1 exit 3
+09:46:54Z control/fake-exposed r1 exit 1
+09:46:55Z control/redirect-301 r1 exit 2
+09:46:55Z control/other-422 r1 exit 2
+09:46:55Z control/method-405 r1 exit 2
+09:46:55Z control/json-403-generic r1 exit 3
+09:46:56Z control/no-url r1 exit 2
+09:46:56Z control/hung-port r2 exit 2
+09:46:56Z control/catchall-200 r2 exit 2
+09:46:56Z control/all-404 r2 exit 2
+09:47:02Z control/unknown-host r2 exit 2
+09:47:02Z control/waf-403 r2 exit 3
+09:47:02Z control/fake-exposed r2 exit 1
+09:47:02Z control/redirect-301 r2 exit 2
+09:47:03Z control/other-422 r2 exit 2
+09:47:03Z control/method-405 r2 exit 2
+09:47:03Z control/json-403-generic r2 exit 3
+09:47:03Z control/no-url r2 exit 2
+09:47:04Z control/hung-port r3 exit 2
+09:47:04Z control/catchall-200 r3 exit 2
+09:47:04Z control/all-404 r3 exit 2
+09:47:10Z control/unknown-host r3 exit 2
+09:47:10Z control/waf-403 r3 exit 3
+09:47:10Z control/fake-exposed r3 exit 1
+09:47:11Z control/redirect-301 r3 exit 2
+09:47:11Z control/other-422 r3 exit 2
+09:47:11Z control/method-405 r3 exit 2
+09:47:12Z control/json-403-generic r3 exit 3
+09:47:12Z control/no-url r3 exit 2
+09:47:17Z disk: 154G free; docker images Images 22.81GB
+09:47:36Z pulled: langflowai/langflow@sha256:307fb62f510925eaf30c4ee1a24aaeb8201ea41ea1ac8c893f821a9c02246bac (2259393819 bytes)
+09:47:50Z direct/1.2.0/image-default r1 exit 1
+09:47:51Z direct/1.2.0/hardened r1 exit 1
+09:48:06Z direct/1.2.0/image-default r2 exit 1
+09:48:07Z direct/1.2.0/hardened r2 exit 1
+09:48:23Z direct/1.2.0/image-default r3 exit 1
+09:48:24Z direct/1.2.0/hardened r3 exit 1
+09:48:25Z removed our image langflowai/langflow@sha256:307fb62f510925eaf30c4ee1a24aaeb8201ea41ea1ac8c893f821a9c02246bac
+09:48:26Z disk: 154G free; docker images Images 22.82GB
+09:48:27Z disk: 154G free; docker images Images 22.82GB
+09:49:06Z pulled: langflowai/langflow@sha256:aae73a565b3fc879e4bbd8778452f0f4300c1d40b6385e1c722bfbc67cf2b596 (2457680077 bytes)
+09:49:22Z direct/1.3.0/image-default r1 exit 1
+09:49:23Z direct/1.3.0/hardened r1 exit 0
+09:49:38Z direct/1.3.0/image-default r2 exit 1
+09:49:39Z direct/1.3.0/hardened r2 exit 0
+09:49:56Z direct/1.3.0/image-default r3 exit 1
+09:49:57Z direct/1.3.0/hardened r3 exit 0
+09:49:59Z removed our image langflowai/langflow@sha256:aae73a565b3fc879e4bbd8778452f0f4300c1d40b6385e1c722bfbc67cf2b596
+09:50:00Z disk: 153G free; docker images Images 22.82GB
+09:50:02Z disk: 153G free; docker images Images 22.82GB
+09:50:35Z pulled: langflowai/langflow@sha256:9f2c2d6f20455ce413530dd5f7bfb03f650665de73a74ad083fbabd9640b74c3 (2659319705 bytes)
+09:50:52Z direct/1.5.0/image-default r1 exit 1
+09:50:53Z direct/1.5.0/hardened r1 exit 0
+09:51:11Z direct/1.5.0/image-default r2 exit 1
+09:51:12Z direct/1.5.0/hardened r2 exit 0
+09:51:28Z direct/1.5.0/image-default r3 exit 1
+09:51:30Z direct/1.5.0/hardened r3 exit 0
+09:51:32Z removed our image langflowai/langflow@sha256:9f2c2d6f20455ce413530dd5f7bfb03f650665de73a74ad083fbabd9640b74c3
+09:51:33Z disk: 153G free; docker images Images 22.82GB
+09:51:34Z disk: 153G free; docker images Images 22.82GB
