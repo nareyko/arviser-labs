@@ -1,0 +1,6 @@
+cell: control/waf-403
+run: 1
+utc: 2026-11-26T18:12:50Z
+$ sh check-langflow-auto-login.sh http://ctl-nginx:9003
+sh: can't open '/t/check.sh': Permission denied
+exit: 2

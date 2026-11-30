@@ -1,0 +1,9 @@
+cell: proxy-block-advisory-path/1.12.10/auto-login-true
+run: 2
+utc: 2026-11-26T18:31:49Z
+$ sh check-langflow-auto-login.sh http://lf-proxy:8081
+info: asked http://lf-proxy:8081/api/v1/auto_login
+FAIL: EXPOSED. http://lf-proxy:8081/api/v1/auto_login gave an access token to a request with no credentials (187 characters, not shown, discarded)
+fix: upgrade to 1.13.0 or later and do not set LANGFLOW_AUTO_LOGIN=true on a shared or reachable instance
+exit: 1
+confirm: token_type_claim=access lifetime_s=3600 whoami_is_superuser=true

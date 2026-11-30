@@ -1,0 +1,7 @@
+cell: control/redirect-301
+run: 3
+utc: 2026-11-26T18:20:55Z
+$ sh check-langflow-auto-login.sh http://ctl-nginx:9005
+info: asked http://ctl-nginx:9005/api/v1/auto_login
+NOT TESTED: HTTP 301 redirect to [https://lf.lab.invalid/api/v1/auto_login]. Run the check against the final base URL.
+exit: 2

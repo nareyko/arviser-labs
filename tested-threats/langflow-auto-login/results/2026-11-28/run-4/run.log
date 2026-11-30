@@ -1,0 +1,110 @@
+10:23:22Z preflight: docker root /var/lib/docker, free 150 GB, budget 8 GB
+10:23:23Z pulled: curlimages/curl@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93 (24240729 bytes)
+10:23:26Z pulled: nginx@sha256:755983e0e0e568e4c86297cc91485d7a6f9fb73e42d8a19cdba3eac9e8b8cfc9 (162528618 bytes)
+10:23:26Z image present before this run, will not remove: alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+10:23:46Z control/hung-port r1 exit 2
+10:23:46Z control/catchall-200 r1 exit 2
+10:23:47Z control/all-404 r1 exit 2
+10:23:52Z control/unknown-host r1 exit 2
+10:23:53Z control/waf-403 r1 exit 3
+10:23:53Z control/fake-exposed r1 exit 1
+10:23:54Z control/redirect-301 r1 exit 2
+10:23:54Z control/json-200-no-token r1 exit 2
+10:23:55Z control/no-url r1 exit 2
+10:23:55Z control/hung-port r2 exit 2
+10:23:56Z control/catchall-200 r2 exit 2
+10:23:56Z control/all-404 r2 exit 2
+10:24:02Z control/unknown-host r2 exit 2
+10:24:02Z control/waf-403 r2 exit 3
+10:24:02Z control/fake-exposed r2 exit 1
+10:24:03Z control/redirect-301 r2 exit 2
+10:24:03Z control/json-200-no-token r2 exit 2
+10:24:04Z control/no-url r2 exit 2
+10:24:04Z control/hung-port r3 exit 2
+10:24:05Z control/catchall-200 r3 exit 2
+10:24:05Z control/all-404 r3 exit 2
+10:24:11Z control/unknown-host r3 exit 2
+10:24:11Z control/waf-403 r3 exit 3
+10:24:12Z control/fake-exposed r3 exit 1
+10:24:12Z control/redirect-301 r3 exit 2
+10:24:12Z control/json-200-no-token r3 exit 2
+10:24:13Z control/no-url r3 exit 2
+10:24:14Z disk: 150G free; docker images Images 20.32GB
+10:24:49Z pulled: langflowai/langflow@sha256:0a496cd7f76f765e53611da90c565039e3413c93940f4d403039c5d8e7f80c6a (4131063383 bytes)
+10:24:50Z disk: 146G free; docker images Images 24.45GB
+10:25:06Z direct/1.10.0/image-default r1 exit 1
+10:25:08Z direct/1.10.0/package-default r1 exit 1
+10:25:09Z direct/1.10.0/auto-login-true r1 exit 1
+10:25:11Z direct/1.10.0/hardened r1 exit 0
+10:25:28Z direct/1.10.0/image-default r2 exit 1
+10:25:29Z direct/1.10.0/package-default r2 exit 1
+10:25:31Z direct/1.10.0/auto-login-true r2 exit 1
+10:25:32Z direct/1.10.0/hardened r2 exit 0
+10:25:49Z direct/1.10.0/image-default r3 exit 1
+10:25:51Z direct/1.10.0/package-default r3 exit 1
+10:25:53Z direct/1.10.0/auto-login-true r3 exit 1
+10:25:54Z direct/1.10.0/hardened r3 exit 0
+10:25:56Z removed our image langflowai/langflow@sha256:0a496cd7f76f765e53611da90c565039e3413c93940f4d403039c5d8e7f80c6a
+10:25:58Z disk: 150G free; docker images Images 20.32GB
+10:25:59Z disk: 150G free; docker images Images 20.32GB
+10:26:22Z pulled: langflowai/langflow@sha256:b490f1aaf5f79729726c8bf106cb8e4c09c5baafae1f3a9fcffcad039199a6c9 (2517913044 bytes)
+10:26:23Z disk: 147G free; docker images Images 22.84GB
+10:27:11Z direct/1.12.10/image-default r1 exit 2
+10:27:11Z direct/1.12.10/image-default r1: not ready (status=exited exit_code=3)
+10:27:13Z direct/1.12.10/package-default r1 exit 1
+10:27:15Z direct/1.12.10/auto-login-true r1 exit 1
+10:27:15Z direct/1.12.10/hardened r1 exit 0
+10:27:16Z proxy-pass/1.12.10/auto-login-true r1 exit 1
+10:27:17Z proxy-block-advisory-path/1.12.10/auto-login-true r1 exit 1
+10:27:18Z proxy-block-source-path/1.12.10/auto-login-true r1 exit 3
+10:27:19Z proxy-block-inside/1.12.10/auto-login-true r1 exit 1
+10:28:06Z direct/1.12.10/image-default r2 exit 2
+10:28:06Z direct/1.12.10/image-default r2: not ready (status=exited exit_code=3)
+10:28:07Z direct/1.12.10/package-default r2 exit 1
+10:28:09Z direct/1.12.10/auto-login-true r2 exit 1
+10:28:09Z direct/1.12.10/hardened r2 exit 0
+10:28:10Z proxy-pass/1.12.10/auto-login-true r2 exit 1
+10:28:11Z proxy-block-advisory-path/1.12.10/auto-login-true r2 exit 1
+10:28:12Z proxy-block-source-path/1.12.10/auto-login-true r2 exit 3
+10:28:13Z proxy-block-inside/1.12.10/auto-login-true r2 exit 1
+10:29:00Z direct/1.12.10/image-default r3 exit 2
+10:29:00Z direct/1.12.10/image-default r3: not ready (status=exited exit_code=3)
+10:29:01Z direct/1.12.10/package-default r3 exit 1
+10:29:03Z direct/1.12.10/auto-login-true r3 exit 1
+10:29:03Z direct/1.12.10/hardened r3 exit 0
+10:29:04Z proxy-pass/1.12.10/auto-login-true r3 exit 1
+10:29:05Z proxy-block-advisory-path/1.12.10/auto-login-true r3 exit 1
+10:29:05Z proxy-block-source-path/1.12.10/auto-login-true r3 exit 3
+10:29:06Z proxy-block-inside/1.12.10/auto-login-true r3 exit 1
+10:29:08Z removed our image langflowai/langflow@sha256:b490f1aaf5f79729726c8bf106cb8e4c09c5baafae1f3a9fcffcad039199a6c9
+10:29:09Z disk: 149G free; docker images Images 20.32GB
+10:29:10Z disk: 149G free; docker images Images 20.32GB
+10:29:34Z pulled: langflowai/langflow@sha256:36a1cf1e329a94dba77980fd0b0db3237d49d5a30df39cdad703a6a9bf67782b (2452779892 bytes)
+10:29:35Z disk: 147G free; docker images Images 22.77GB
+10:30:22Z direct/1.13.0/image-default r1 exit 2
+10:30:22Z direct/1.13.0/image-default r1: not ready (status=exited exit_code=3)
+10:30:28Z direct/1.13.0/package-default r1 exit 2
+10:30:28Z direct/1.13.0/package-default r1: not ready (status=exited exit_code=3)
+10:30:30Z direct/1.13.0/auto-login-true r1 exit 1
+10:30:31Z direct/1.13.0/hardened r1 exit 0
+10:30:32Z proxy-pass/1.13.0/image-default r1 exit 2
+10:30:33Z proxy-pass/1.13.0/hardened r1 exit 0
+10:31:20Z direct/1.13.0/image-default r2 exit 2
+10:31:20Z direct/1.13.0/image-default r2: not ready (status=exited exit_code=3)
+10:31:26Z direct/1.13.0/package-default r2 exit 2
+10:31:26Z direct/1.13.0/package-default r2: not ready (status=exited exit_code=3)
+10:31:27Z direct/1.13.0/auto-login-true r2 exit 1
+10:31:28Z direct/1.13.0/hardened r2 exit 0
+10:31:28Z proxy-pass/1.13.0/image-default r2 exit 2
+10:31:29Z proxy-pass/1.13.0/hardened r2 exit 0
+10:32:18Z direct/1.13.0/image-default r3 exit 2
+10:32:18Z direct/1.13.0/image-default r3: not ready (status=exited exit_code=3)
+10:32:24Z direct/1.13.0/package-default r3 exit 2
+10:32:24Z direct/1.13.0/package-default r3: not ready (status=exited exit_code=3)
+10:32:25Z direct/1.13.0/auto-login-true r3 exit 1
+10:32:26Z direct/1.13.0/hardened r3 exit 0
+10:32:26Z proxy-pass/1.13.0/image-default r3 exit 2
+10:32:26Z proxy-pass/1.13.0/hardened r3 exit 0
+10:32:28Z removed our image langflowai/langflow@sha256:36a1cf1e329a94dba77980fd0b0db3237d49d5a30df39cdad703a6a9bf67782b
+10:32:30Z disk: 144G free; docker images Images 25.08GB
+10:32:31Z disk: 144G free; docker images Images 25.08GB

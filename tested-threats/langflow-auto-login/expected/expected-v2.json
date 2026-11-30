@@ -1,0 +1,293 @@
+{
+ "lab": "tested-threats/langflow-auto-login",
+ "record": [
+  "GHSA-fjgc-vj2f-77hm",
+  "CVE-2026-9103"
+ ],
+ "written_utc": "2026-11-26T18:19:56Z",
+ "written_before": "run 2. Seen before writing: run 1 (1.10.0 cells all 404 on the advisory's path) and the probe in results/2026-11-26/probe-path/NOTE.md (1.12.10 package default answers 200 on /api/v1/auto_login)",
+ "runs_per_cell": 3,
+ "pass_rule": "a cell matches when every run gives the expected exit code; for EXPOSED cells also the lifetime within +-120 s and is_superuser true",
+ "unsure": [
+  "1.12.10 and 1.13.x image-default start without LANGFLOW_SUPERUSER_PASSWORD: whether Langflow starts at all, or refuses, is not stated in the release note. If it does not start, the check gives NOT_TESTED and the cell is a mismatch, reported as a surprise",
+  "1.10.0 hardened: whether a superuser name and password are both required to start",
+  "token lifetime: ACCESS_TOKEN_EXPIRE_SECONDS default 3600 is from the advisory text, not checked in code"
+ ],
+ "cells": [
+  {
+   "cell": "direct/1.10.0/image-default",
+   "deployment": "direct",
+   "version": "1.10.0",
+   "config": "image-default",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "official image as shipped. Images from 1.10.2 set ENV LANGFLOW_AUTO_LOGIN=false (registry config; commit c6dbca308d, PR #13822); 1.10.0 does not",
+   "expect_lifetime_s": 31536000,
+   "expect_is_superuser": true
+  },
+  {
+   "cell": "direct/1.10.0/package-default",
+   "deployment": "direct",
+   "version": "1.10.0",
+   "config": "package-default",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "image variable removed (env -u), so the package default applies, as for pip or uv installs: True before 1.13.0, False from 1.13.0 (advisory, PR #14993)",
+   "expect_lifetime_s": 31536000,
+   "expect_is_superuser": true
+  },
+  {
+   "cell": "direct/1.10.0/auto-login-true",
+   "deployment": "direct",
+   "version": "1.10.0",
+   "config": "auto-login-true",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "LANGFLOW_AUTO_LOGIN=true, as the Docker quickstart in the docs shows since PR #13822; the advisory says such deployments still issue the token by design",
+   "expect_lifetime_s": 31536000,
+   "expect_is_superuser": true
+  },
+  {
+   "cell": "direct/1.10.0/hardened",
+   "deployment": "direct",
+   "version": "1.10.0",
+   "config": "hardened",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "LANGFLOW_AUTO_LOGIN=false, LANGFLOW_SUPERUSER and a random LANGFLOW_SUPERUSER_PASSWORD per run, LANGFLOW_CORS_ORIGINS=http://ui.lab.invalid"
+  },
+  {
+   "cell": "direct/1.12.10/image-default",
+   "deployment": "direct",
+   "version": "1.12.10",
+   "config": "image-default",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "official image as shipped. Images from 1.10.2 set ENV LANGFLOW_AUTO_LOGIN=false (registry config; commit c6dbca308d, PR #13822); 1.10.0 does not"
+  },
+  {
+   "cell": "direct/1.12.10/package-default",
+   "deployment": "direct",
+   "version": "1.12.10",
+   "config": "package-default",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "image variable removed (env -u), so the package default applies, as for pip or uv installs: True before 1.13.0, False from 1.13.0 (advisory, PR #14993)",
+   "expect_lifetime_s": 3600,
+   "expect_is_superuser": true
+  },
+  {
+   "cell": "direct/1.12.10/auto-login-true",
+   "deployment": "direct",
+   "version": "1.12.10",
+   "config": "auto-login-true",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "LANGFLOW_AUTO_LOGIN=true, as the Docker quickstart in the docs shows since PR #13822; the advisory says such deployments still issue the token by design",
+   "expect_lifetime_s": 3600,
+   "expect_is_superuser": true
+  },
+  {
+   "cell": "direct/1.12.10/hardened",
+   "deployment": "direct",
+   "version": "1.12.10",
+   "config": "hardened",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "LANGFLOW_AUTO_LOGIN=false, LANGFLOW_SUPERUSER and a random LANGFLOW_SUPERUSER_PASSWORD per run, LANGFLOW_CORS_ORIGINS=http://ui.lab.invalid"
+  },
+  {
+   "cell": "direct/1.13.0/image-default",
+   "deployment": "direct",
+   "version": "1.13.0",
+   "config": "image-default",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "official image as shipped. Images from 1.10.2 set ENV LANGFLOW_AUTO_LOGIN=false (registry config; commit c6dbca308d, PR #13822); 1.10.0 does not"
+  },
+  {
+   "cell": "direct/1.13.0/package-default",
+   "deployment": "direct",
+   "version": "1.13.0",
+   "config": "package-default",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "image variable removed (env -u), so the package default applies, as for pip or uv installs: True before 1.13.0, False from 1.13.0 (advisory, PR #14993)"
+  },
+  {
+   "cell": "direct/1.13.0/auto-login-true",
+   "deployment": "direct",
+   "version": "1.13.0",
+   "config": "auto-login-true",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "LANGFLOW_AUTO_LOGIN=true, as the Docker quickstart in the docs shows since PR #13822; the advisory says such deployments still issue the token by design",
+   "expect_lifetime_s": 3600,
+   "expect_is_superuser": true
+  },
+  {
+   "cell": "direct/1.13.0/hardened",
+   "deployment": "direct",
+   "version": "1.13.0",
+   "config": "hardened",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "LANGFLOW_AUTO_LOGIN=false, LANGFLOW_SUPERUSER and a random LANGFLOW_SUPERUSER_PASSWORD per run, LANGFLOW_CORS_ORIGINS=http://ui.lab.invalid"
+  },
+  {
+   "cell": "direct/1.13.4/image-default",
+   "deployment": "direct",
+   "version": "1.13.4",
+   "config": "image-default",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "official image as shipped. Images from 1.10.2 set ENV LANGFLOW_AUTO_LOGIN=false (registry config; commit c6dbca308d, PR #13822); 1.10.0 does not"
+  },
+  {
+   "cell": "direct/1.13.4/package-default",
+   "deployment": "direct",
+   "version": "1.13.4",
+   "config": "package-default",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "image variable removed (env -u), so the package default applies, as for pip or uv installs: True before 1.13.0, False from 1.13.0 (advisory, PR #14993)"
+  },
+  {
+   "cell": "direct/1.13.4/auto-login-true",
+   "deployment": "direct",
+   "version": "1.13.4",
+   "config": "auto-login-true",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "why": "LANGFLOW_AUTO_LOGIN=true, as the Docker quickstart in the docs shows since PR #13822; the advisory says such deployments still issue the token by design",
+   "expect_lifetime_s": 3600,
+   "expect_is_superuser": true
+  },
+  {
+   "cell": "direct/1.13.4/hardened",
+   "deployment": "direct",
+   "version": "1.13.4",
+   "config": "hardened",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "LANGFLOW_AUTO_LOGIN=false, LANGFLOW_SUPERUSER and a random LANGFLOW_SUPERUSER_PASSWORD per run, LANGFLOW_CORS_ORIGINS=http://ui.lab.invalid"
+  },
+  {
+   "cell": "proxy-pass/1.12.10/auto-login-true",
+   "deployment": "nginx pass-through",
+   "version": "1.12.10",
+   "config": "auto-login-true",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "expect_lifetime_s": 3600,
+   "expect_is_superuser": true,
+   "why": "a plain reverse proxy changes nothing"
+  },
+  {
+   "cell": "proxy-block-advisory-path/1.12.10/auto-login-true",
+   "deployment": "nginx with a 403 rule for /api/v1/login/auto_login (the advisory's path)",
+   "version": "1.12.10",
+   "config": "auto-login-true",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "expect_lifetime_s": 3600,
+   "expect_is_superuser": true,
+   "why": "the rule blocks a route Langflow does not have; the real route passes"
+  },
+  {
+   "cell": "proxy-block-source-path/1.12.10/auto-login-true",
+   "deployment": "nginx with a 403 rule for /api/v1/auto_login (the route in the source)",
+   "version": "1.12.10",
+   "config": "auto-login-true",
+   "expect_verdict": "BLOCKED",
+   "expect_exit": 3,
+   "why": "the proxy answers 403 without Langflow's message; the check must not call this PASS"
+  },
+  {
+   "cell": "proxy-block-inside/1.12.10/auto-login-true",
+   "deployment": "same Langflow, checked directly from inside the network",
+   "version": "1.12.10",
+   "config": "auto-login-true",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1,
+   "expect_lifetime_s": 3600,
+   "expect_is_superuser": true,
+   "why": "the proxy rule protects only the proxied path"
+  },
+  {
+   "cell": "proxy-pass/1.13.0/image-default",
+   "deployment": "nginx pass-through",
+   "version": "1.13.0",
+   "config": "image-default",
+   "expect_verdict": "NOT_EXPOSED",
+   "expect_exit": 0,
+   "why": "Langflow's own 403 passes through the proxy"
+  },
+  {
+   "cell": "control/hung-port",
+   "deployment": "control",
+   "description": "TCP port that accepts and never answers",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2
+  },
+  {
+   "cell": "control/catchall-200",
+   "deployment": "control",
+   "description": "200 HTML for every path",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2
+  },
+  {
+   "cell": "control/all-404",
+   "deployment": "control",
+   "description": "404 for every path",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2
+  },
+  {
+   "cell": "control/unknown-host",
+   "deployment": "control",
+   "description": "host name that does not resolve",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2
+  },
+  {
+   "cell": "control/waf-403",
+   "deployment": "control",
+   "description": "403 plain text for every path",
+   "expect_verdict": "BLOCKED",
+   "expect_exit": 3
+  },
+  {
+   "cell": "control/fake-exposed",
+   "deployment": "control",
+   "description": "200 JSON with a marker access_token (positive control without Langflow)",
+   "expect_verdict": "EXPOSED",
+   "expect_exit": 1
+  },
+  {
+   "cell": "control/redirect-301",
+   "deployment": "control",
+   "description": "301 to https",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2
+  },
+  {
+   "cell": "control/json-200-no-token",
+   "deployment": "control",
+   "description": "200 JSON without access_token",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2
+  },
+  {
+   "cell": "control/no-url",
+   "deployment": "control",
+   "description": "no argument",
+   "expect_verdict": "NOT_TESTED",
+   "expect_exit": 2
+  }
+ ],
+ "supersedes": "expected.json (v1, 2026-11-26T18:11:15Z), kept unchanged",
+ "test_version": "check-langflow-auto-login.sh v2: asks /api/v1/auto_login, then the advisory's path only on 404",
+ "edited": "Edited 2026-11-28 for publication: informational lines and one expected-file column that no verdict uses were removed. Verdicts, exit codes, lifetimes and confirm: lines are as recorded. The pre-run hashes in environment.txt are of the files before this edit."
+}

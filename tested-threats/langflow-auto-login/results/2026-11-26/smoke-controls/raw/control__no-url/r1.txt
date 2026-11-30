@@ -1,0 +1,6 @@
+cell: control/no-url
+run: 1
+utc: 2026-11-26T18:12:51Z
+$ sh check-langflow-auto-login.sh 
+sh: can't open '/t/check.sh': Permission denied
+exit: 2

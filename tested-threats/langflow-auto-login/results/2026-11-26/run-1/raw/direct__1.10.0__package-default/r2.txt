@@ -1,0 +1,6 @@
+cell: direct/1.10.0/package-default
+run: 2
+utc: 2026-11-26T18:15:34Z
+$ sh check-langflow-auto-login.sh http://lf-package-default:7860
+NOT TESTED: HTTP 404 from http://lf-package-default:7860/api/v1/login/auto_login. Not an answer this check can attribute to Langflow.
+exit: 2

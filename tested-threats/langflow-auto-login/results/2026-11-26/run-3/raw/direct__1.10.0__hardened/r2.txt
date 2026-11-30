@@ -1,0 +1,7 @@
+cell: direct/1.10.0/hardened
+run: 2
+utc: 2026-11-26T18:29:27Z
+$ sh check-langflow-auto-login.sh http://lf-hardened:7860
+info: asked http://lf-hardened:7860/api/v1/auto_login
+PASS: NOT EXPOSED. Langflow answered 403 with auto_login false
+exit: 0

@@ -1,0 +1,8 @@
+cell: proxy-block-source-path/1.12.10/auto-login-true
+run: 3
+utc: 2026-11-26T18:32:40Z
+$ sh check-langflow-auto-login.sh http://lf-proxy:8082
+info: asked http://lf-proxy:8082/api/v1/auto_login
+BLOCKED: HTTP 403 without Langflow's own message. Something in front refused this path.
+This protects only this network path. Run the check again from inside the network, or set LANGFLOW_AUTO_LOGIN=false and upgrade.
+exit: 3

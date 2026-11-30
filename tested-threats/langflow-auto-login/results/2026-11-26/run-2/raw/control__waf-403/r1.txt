@@ -1,0 +1,8 @@
+cell: control/waf-403
+run: 1
+utc: 2026-11-26T18:20:40Z
+$ sh check-langflow-auto-login.sh http://ctl-nginx:9003
+info: asked http://ctl-nginx:9003/api/v1/auto_login
+BLOCKED: HTTP 403 without Langflow's own message. Something in front refused this path.
+This protects only this network path. Run the check again from inside the network, or set LANGFLOW_AUTO_LOGIN=false and upgrade.
+exit: 3

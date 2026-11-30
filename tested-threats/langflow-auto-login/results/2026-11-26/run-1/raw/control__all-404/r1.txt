@@ -1,0 +1,6 @@
+cell: control/all-404
+run: 1
+utc: 2026-11-26T18:14:03Z
+$ sh check-langflow-auto-login.sh http://ctl-nginx:9002
+NOT TESTED: HTTP 404 from http://ctl-nginx:9002/api/v1/login/auto_login. Not an answer this check can attribute to Langflow.
+exit: 2

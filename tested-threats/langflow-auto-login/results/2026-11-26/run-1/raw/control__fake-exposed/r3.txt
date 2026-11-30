@@ -1,0 +1,7 @@
+cell: control/fake-exposed
+run: 3
+utc: 2026-11-26T18:14:23Z
+$ sh check-langflow-auto-login.sh http://ctl-nginx:9004
+FAIL: EXPOSED. http://ctl-nginx:9004/api/v1/login/auto_login gave an access token to a request with no credentials (22 characters, not shown, discarded)
+fix: upgrade to 1.13.0 or later and do not set LANGFLOW_AUTO_LOGIN=true on a shared or reachable instance
+exit: 1

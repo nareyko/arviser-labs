@@ -1,0 +1,14 @@
+# The container was removed by the runner's exit trap before its log could be
+# saved. These lines were read with `docker logs lf-image-default | tail` at
+# 18:26:28Z, while the container still existed (status "Exited (3)"):
+  File "/app/.venv/lib64/python3.14/site-packages/langflow/main.py", line 267, in lifespan
+    await initialize_services(fix_migration=fix_migration)
+  File "/app/.venv/lib64/python3.14/site-packages/langflow/services/utils.py", line 748, in initialize_services
+    await setup_superuser(settings_service, session)
+  File "/app/.venv/lib64/python3.14/site-packages/langflow/services/utils.py", line 225, in setup_superuser
+    raise ValueError(msg)
+ValueError: Username and password must be set
+2026-11-26T18:23:26.148787Z [error    ] Application startup failed. Exiting. [uvicorn.error] service=langflow
+2026-11-26T18:23:26.165693Z [error    ] Worker (pid:57) exited with code 3. [gunicorn.error] service=langflow
+2026-11-26T18:23:26.166779Z [error    ] Shutting down: Master         [gunicorn.error] service=langflow
+2026-11-26T18:23:26.166872Z [error    ] Reason: Worker failed to boot. [gunicorn.error] service=langflow

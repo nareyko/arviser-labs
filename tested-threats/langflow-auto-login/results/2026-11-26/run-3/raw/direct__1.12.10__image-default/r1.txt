@@ -1,0 +1,11 @@
+cell: direct/1.12.10/image-default
+run: 1
+utc: 2026-11-26T18:30:55Z
+$ sh check-langflow-auto-login.sh http://lf-image-default:7860
+NOT TESTED: no HTTP answer from http://lf-image-default:7860/api/v1/auto_login (curl exit 6)
+exit: 2
+container: status=exited exit_code=3 ready=2
+container log, last error lines:
+ValueError: Username and password must be set
+[2m2026-11-26T18:30:47.535916Z[0m [[31m[1merror    [0m] [1mApplication startup failed. Exiting.[0m [[0m[1m[34muvicorn.error[0m][0m [36mservice[0m=[35mlangflow[0m
+[2m2026-11-26T18:30:47.558922Z[0m [[31m[1merror    [0m] [1mReason: Worker failed to boot.[0m [[0m[1m[34mgunicorn.error[0m][0m [36mservice[0m=[35mlangflow[0m

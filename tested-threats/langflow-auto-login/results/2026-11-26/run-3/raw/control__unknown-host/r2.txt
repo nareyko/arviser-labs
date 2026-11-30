@@ -1,0 +1,6 @@
+cell: control/unknown-host
+run: 2
+utc: 2026-11-26T18:28:11Z
+$ sh check-langflow-auto-login.sh http://no-such-host.lab.invalid:7860
+NOT TESTED: no HTTP answer from http://no-such-host.lab.invalid:7860/api/v1/auto_login (curl exit 6)
+exit: 2

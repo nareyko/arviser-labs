@@ -1,0 +1,12 @@
+date_utc: 2026-11-26T18:12:43Z
+docker: 29.10.0
+kernel: 7.0.0-43-generic
+runs_per_cell: 1
+versions: 1.10.0 1.12.10 1.13.0 1.13.4
+expected.json sha256: 8098d412299c2787ae5eb3a0d1355560694573064eb4bbc049e87ba026aca39e
+EXPECTED.md sha256: 27f8e2b02978162268fc65a6451d76b30c5290b7053e42f1ded81d88d82c465a
+check script sha256: d71d4076428f5e5b3995386a9be1b5f47daa4c0d9c851b4d6bf56a88d98d0593
+confirm script sha256: fbfdf00e38cb17afeccad0233f642b517316ffaa99b4b775d0802573600477be
+run-lab.sh sha256: 2c1a8319d8f7102a375a3a64704492cae6ce00d3c8ae5a5dab37ad9340a1afc3
+harness lib.sh sha256: 2192bc386d831d5892ea6bda6f4609ec16c3464f4e3eed2b134a4d6cd476d141
+network: arviser-langflow-auto-login-net internal=true

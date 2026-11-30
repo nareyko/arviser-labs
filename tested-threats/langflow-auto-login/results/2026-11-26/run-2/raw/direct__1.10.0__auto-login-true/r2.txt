@@ -1,0 +1,9 @@
+cell: direct/1.10.0/auto-login-true
+run: 2
+utc: 2026-11-26T18:22:04Z
+$ sh check-langflow-auto-login.sh http://lf-auto-login-true:7860
+info: asked http://lf-auto-login-true:7860/api/v1/auto_login
+FAIL: EXPOSED. http://lf-auto-login-true:7860/api/v1/auto_login gave an access token to a request with no credentials (187 characters, not shown, discarded)
+fix: upgrade to 1.13.0 or later and do not set LANGFLOW_AUTO_LOGIN=true on a shared or reachable instance
+exit: 1
+confirm: token_type_claim=access lifetime_s=31536000 whoami_is_superuser=true

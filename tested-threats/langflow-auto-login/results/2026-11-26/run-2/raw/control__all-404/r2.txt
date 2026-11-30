@@ -1,0 +1,8 @@
+cell: control/all-404
+run: 2
+utc: 2026-11-26T18:20:42Z
+$ sh check-langflow-auto-login.sh http://ctl-nginx:9002
+info: http://ctl-nginx:9002/api/v1/auto_login answered 404, trying the advisory's path
+info: asked http://ctl-nginx:9002/api/v1/login/auto_login
+NOT TESTED: HTTP 404 from http://ctl-nginx:9002/api/v1/login/auto_login. Not an answer this check can attribute to Langflow.
+exit: 2

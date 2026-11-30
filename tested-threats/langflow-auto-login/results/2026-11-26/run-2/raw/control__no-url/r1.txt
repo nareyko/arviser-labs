@@ -1,0 +1,6 @@
+cell: control/no-url
+run: 1
+utc: 2026-11-26T18:20:41Z
+$ sh check-langflow-auto-login.sh 
+NOT TESTED: give the base URL, for example https://langflow.internal.example
+exit: 2

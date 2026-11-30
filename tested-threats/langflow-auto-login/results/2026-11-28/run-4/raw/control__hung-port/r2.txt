@@ -1,0 +1,6 @@
+cell: control/hung-port
+run: 2
+utc: 2026-11-28T10:23:55Z
+$ sh check-langflow-auto-login.sh http://ctl-hung:9000
+NOT TESTED: no HTTP answer from http://ctl-hung:9000/api/v1/auto_login (curl exit 7)
+exit: 2
