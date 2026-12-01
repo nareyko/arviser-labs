@@ -1,0 +1,47 @@
+
+                     __     _
+   ____  __  _______/ /__  (_)
+  / __ \/ / / / ___/ / _ \/ /
+ / / / / /_/ / /__/ /  __/ /
+/_/ /_/\__,_/\___/_/\___/_/   v3.11.1
+
+		projectdiscovery.io
+
+[ERR] Could not read nuclei-ignore file: open /tmp/.config/nuclei/.nuclei-ignore: no such file or directory
+[ERR] Could not read nuclei-ignore file: open /tmp/.config/nuclei/.nuclei-ignore: no such file or directory
+[INF] Current nuclei version: v3.11.1 (unknown) - remove '-duc' flag to enable update checks
+[INF] Current nuclei-templates version:  (unknown) - remove '-duc' flag to enable update checks
+[WRN] Scan results upload to cloud is disabled.
+[INF] New templates added in latest release: 0
+[INF] Templates loaded for current scan: 1
+[INF] Executing 1 signed templates from projectdiscovery/nuclei-templates
+[INF] Targets loaded for current scan: 1
+[INF] [http-missing-security-headers] Dumped HTTP request for http://ngx-xfo:8098
+
+GET / HTTP/1.1
+Host: ngx-xfo:8098
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_5) AppleWebKit/601.4.4 (KHTML, like Gecko) Version/9.0.3 Safari/537.86.4
+Accept: */*
+Accept-Language: en
+Accept-Encoding: gzip
+
+[DBG] [http-missing-security-headers] Dumped HTTP response http://ngx-xfo:8098
+
+HTTP/1.1 301 Moved Permanently
+Content-Length: 169
+Connection: keep-alive
+Content-Type: text/html
+Date: Sun, 29 Nov 2026 06:38:06 GMT
+Location: https://ngx-xfo:8444/
+Server: nginx/1.30.8
+X-Frame-Options: DENY
+
+<html>
+<head><title>301 Moved Permanently</title></head>
+<body>
+<center><h1>301 Moved Permanently</h1></center>
+<hr><center>nginx/1.30.8</center>
+</body>
+</html>
+[INF] Scan completed in 3.935132ms. No results found.
+[INF] HTTP connections: 1 total, 1 new, 0 reused (0.0%)

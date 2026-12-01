@@ -1,0 +1,367 @@
+$ /t/frame-options.sh http://ngx-xfo/
+FINDING http://ngx-xfo/ (200): no X-Frame-Options and no frame-ancestors
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8080/
+info http://ngx-xfo:8080/: the response carried frame-ancestors (policy 1): 'self'
+info http://ngx-xfo:8080/: the response carried X-Frame-Options [SAMEORIGIN]; browsers ignore it when frame-ancestors is present
+COULD NOT TELL http://ngx-xfo:8080/ (200): the response carried a frame-ancestors without a wildcard; no finding
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://ngx-xfo:8081/
+info http://ngx-xfo:8081/: the response carried frame-ancestors (policy 1): 'self'
+info http://ngx-xfo:8081/: the response carried X-Frame-Options [SAMEORIGIN]; browsers ignore it when frame-ancestors is present
+COULD NOT TELL http://ngx-xfo:8081/ (200): the response carried a frame-ancestors without a wildcard; no finding
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://ngx-xfo:8081/ http://ngx-xfo:8081/app/
+info http://ngx-xfo:8081/: the response carried frame-ancestors (policy 1): 'self'
+info http://ngx-xfo:8081/: the response carried X-Frame-Options [SAMEORIGIN]; browsers ignore it when frame-ancestors is present
+COULD NOT TELL http://ngx-xfo:8081/ (200): the response carried a frame-ancestors without a wildcard; no finding
+FINDING http://ngx-xfo:8081/app/ (200): no X-Frame-Options and no frame-ancestors
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8082/ http://ngx-xfo:8082/app/
+info http://ngx-xfo:8082/: the response carried frame-ancestors (policy 1): 'self'
+info http://ngx-xfo:8082/: the response carried X-Frame-Options [SAMEORIGIN]; browsers ignore it when frame-ancestors is present
+COULD NOT TELL http://ngx-xfo:8082/ (200): the response carried a frame-ancestors without a wildcard; no finding
+info http://ngx-xfo:8082/app/: the response carried frame-ancestors (policy 1): 'self'
+info http://ngx-xfo:8082/app/: the response carried X-Frame-Options [SAMEORIGIN]; browsers ignore it when frame-ancestors is present
+COULD NOT TELL http://ngx-xfo:8082/app/ (200): the response carried a frame-ancestors without a wildcard; no finding
+COULD NOT TELL: no finding on the 2 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://ngx-xfo:8083/
+info http://ngx-xfo:8083/: the response carried frame-ancestors (policy 1): * [allows any site]
+FINDING http://ngx-xfo:8083/ (200): frame-ancestors allows any site; browsers then ignore X-Frame-Options [DENY]
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8084/
+FINDING http://ngx-xfo:8084/ (200): no X-Frame-Options and no frame-ancestors
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8085/
+FINDING http://ngx-xfo:8085/ (200): X-Frame-Options [ALLOW-FROM https://partner.example.test] is not DENY or SAMEORIGIN; browsers treat it as absent
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8086/
+FINDING http://ngx-xfo:8086/ (200): X-Frame-Options has 2 values in 2 header line(s): [SAMEORIGIN], [SAMEORIGIN]; it needs exactly one
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8087/
+COULD NOT TELL http://ngx-xfo:8087/ (200): the response carried X-Frame-Options [SAMEORIGIN] and no frame-ancestors; no finding
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://ngx-xfo:8088/
+note http://ngx-xfo:8088/: a <meta> tag sets X-Frame-Options or a CSP; browsers ignore both for framing
+FINDING http://ngx-xfo:8088/ (200): no X-Frame-Options and no frame-ancestors
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8089/
+note http://ngx-xfo:8089/: the response carried Content-Security-Policy-Report-Only with frame-ancestors; report-only is not enforced
+FINDING http://ngx-xfo:8089/ (200): no X-Frame-Options and no frame-ancestors
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8090/
+note http://ngx-xfo:8090/: a second frame-ancestors in one policy is ignored by browsers: frame-ancestors 'none'
+info http://ngx-xfo:8090/: the response carried frame-ancestors (policy 1): * [allows any site]
+FINDING http://ngx-xfo:8090/ (200): frame-ancestors allows any site; browsers then ignore X-Frame-Options (none sent)
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8091/ http://ngx-xfo:8091/x/
+info http://ngx-xfo:8091/: the response carried frame-ancestors (policy 1): 'SELF'
+COULD NOT TELL http://ngx-xfo:8091/ (200): the response carried a frame-ancestors without a wildcard; no finding
+COULD NOT TELL http://ngx-xfo:8091/x/ (200): the response carried X-Frame-Options [sameorigin] and no frame-ancestors; no finding
+COULD NOT TELL: no finding on the 2 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://ngx-xfo:8092/
+info http://ngx-xfo:8092/: the response carried frame-ancestors (policy 1): 'none'
+COULD NOT TELL http://ngx-xfo:8092/ (200): the response carried a frame-ancestors without a wildcard; no finding
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://ngx-xfo:8093/
+info http://ngx-xfo:8093/: the response carried frame-ancestors (policy 1): * [allows any site]
+info http://ngx-xfo:8093/: the response carried frame-ancestors (policy 2): 'self'
+note http://ngx-xfo:8093/: a frame has to be allowed by every policy; a site missing from one list cannot frame the page
+COULD NOT TELL http://ngx-xfo:8093/ (200): the response carried a frame-ancestors without a wildcard; no finding
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://ngx-xfo:8094/
+FINDING http://ngx-xfo:8094/ (200): X-Frame-Options has 2 values in 1 header line(s): [SAMEORIGIN], [DENY]; it needs exactly one
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8095/
+info http://ngx-xfo:8095/: the response carried frame-ancestors (policy 1): https: [allows any site]
+FINDING http://ngx-xfo:8095/ (200): frame-ancestors allows any site; browsers then ignore X-Frame-Options (none sent)
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8096/
+info http://ngx-xfo:8096/: the response carried frame-ancestors (policy 1): self
+note http://ngx-xfo:8096/: unquoted self or none in frame-ancestors is read as a host name; the keywords are 'self' and 'none'
+COULD NOT TELL http://ngx-xfo:8096/ (200): the response carried a frame-ancestors without a wildcard; no finding
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://ngx-xfo:8097/
+COULD NOT TELL http://ngx-xfo:8097/: redirects (301) to http://ngx-xfo:8097/home/; that URL is not listed, so the page behind the redirect was not read
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://ngx-xfo:8097/ http://ngx-xfo:8097/home/
+info http://ngx-xfo:8097/ redirects (301) to http://ngx-xfo:8097/home/, which is listed and read on its own
+FINDING http://ngx-xfo:8097/home/ (200): no X-Frame-Options and no frame-ancestors
+info http://ngx-xfo:8097/: the redirect chain ends at http://ngx-xfo:8097/home/, which was read
+note http://ngx-xfo:8097/ answered with a redirect; a signed-in page fetched without its cookie looks like this; run again with COOKIE=...
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8098/
+COULD NOT TELL http://ngx-xfo:8098/: redirects (301) to https://ngx-xfo:8444/; that URL is not listed, so the page behind the redirect was not read
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://ngx-xfo:8098/ https://ngx-xfo:8444/
+info http://ngx-xfo:8098/ redirects (301) to https://ngx-xfo:8444/, which is listed and read on its own
+FINDING https://ngx-xfo:8444/ (200): no X-Frame-Options and no frame-ancestors
+info http://ngx-xfo:8098/: the redirect chain ends at https://ngx-xfo:8444/, which was read
+note http://ngx-xfo:8098/ answered with a redirect; a signed-in page fetched without its cookie looks like this; run again with COOKIE=...
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8099/missing
+COULD NOT TELL http://ngx-xfo:8099/missing: status 404, not a page; list a URL that answers 2xx
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://ngx-xfo:8099/
+FINDING http://ngx-xfo:8099/ (200): no X-Frame-Options and no frame-ancestors
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8100/
+info http://ngx-xfo:8100/: the response carried frame-ancestors (policy 1): 'self' https://partner.example.test
+info http://ngx-xfo:8100/: the response carried frame-ancestors (policy 2): 'self'
+note http://ngx-xfo:8100/: a frame has to be allowed by every policy; a site missing from one list cannot frame the page
+info http://ngx-xfo:8100/: the response carried X-Frame-Options [SAMEORIGIN]; browsers ignore it when frame-ancestors is present
+COULD NOT TELL http://ngx-xfo:8100/ (200): the response carried a frame-ancestors without a wildcard; no finding
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh https://ngx-xfo:8443/
+info https://ngx-xfo:8443/: the response carried frame-ancestors (policy 1): 'self'
+info https://ngx-xfo:8443/: the response carried X-Frame-Options [SAMEORIGIN]; browsers ignore it when frame-ancestors is present
+COULD NOT TELL https://ngx-xfo:8443/ (200): the response carried a frame-ancestors without a wildcard; no finding
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://ngx-xfo:8443/
+COULD NOT TELL http://ngx-xfo:8443/: the URL itself was rejected (400), check scheme and port; nothing was read
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh https://ngx-xfo/
+COULD NOT TELL https://ngx-xfo/: no HTTP answer, nothing was read
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://ngx-xfo/data.json
+COULD NOT TELL http://ngx-xfo/data.json: Content-Type 'application/json' is not an HTML page
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://apache-xfo-vuln/ http://apache-xfo-vuln/app/
+FINDING http://apache-xfo-vuln/ (200): no X-Frame-Options and no frame-ancestors
+COULD NOT TELL http://apache-xfo-vuln/app/ (200): the response carried X-Frame-Options [SAMEORIGIN] and no frame-ancestors; no finding
+exit 1
+
+$ /t/frame-options.sh http://apache-xfo-fixed/
+COULD NOT TELL http://apache-xfo-fixed/ (200): the response carried X-Frame-Options [SAMEORIGIN] and no frame-ancestors; no finding
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://apache-xfo-fixed/ http://apache-xfo-fixed/app/
+COULD NOT TELL http://apache-xfo-fixed/ (200): the response carried X-Frame-Options [SAMEORIGIN] and no frame-ancestors; no finding
+FINDING http://apache-xfo-fixed/app/ (200): X-Frame-Options has 2 values in 2 header line(s): [SAMEORIGIN], [SAMEORIGIN]; it needs exactly one
+exit 1
+
+$ /t/frame-options.sh http://apache-xfo-fixed:8080/ http://apache-xfo-fixed:8080/app/
+info http://apache-xfo-fixed:8080/: the response carried frame-ancestors (policy 1): 'self'
+info http://apache-xfo-fixed:8080/: the response carried X-Frame-Options [SAMEORIGIN]; browsers ignore it when frame-ancestors is present
+COULD NOT TELL http://apache-xfo-fixed:8080/ (200): the response carried a frame-ancestors without a wildcard; no finding
+info http://apache-xfo-fixed:8080/app/: the response carried frame-ancestors (policy 1): 'self'
+info http://apache-xfo-fixed:8080/app/: the response carried X-Frame-Options [SAMEORIGIN]; browsers ignore it when frame-ancestors is present
+COULD NOT TELL http://apache-xfo-fixed:8080/app/ (200): the response carried a frame-ancestors without a wildcard; no finding
+COULD NOT TELL: no finding on the 2 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://apache-xfo-fixed:8081/app/
+info http://apache-xfo-fixed:8081/app/: the response carried frame-ancestors (policy 1): 'self'
+info http://apache-xfo-fixed:8081/app/: the response carried frame-ancestors (policy 2): 'self' https://partner.example.test
+note http://apache-xfo-fixed:8081/app/: a frame has to be allowed by every policy; a site missing from one list cannot frame the page
+info http://apache-xfo-fixed:8081/app/: the response carried X-Frame-Options [SAMEORIGIN]; browsers ignore it when frame-ancestors is present
+COULD NOT TELL http://apache-xfo-fixed:8081/app/ (200): the response carried a frame-ancestors without a wildcard; no finding
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://apache-xfo-fixed:8082/app/
+info http://apache-xfo-fixed:8082/app/: the response carried frame-ancestors (policy 1): 'self'
+info http://apache-xfo-fixed:8082/app/: the response carried X-Frame-Options [SAMEORIGIN]; browsers ignore it when frame-ancestors is present
+COULD NOT TELL http://apache-xfo-fixed:8082/app/ (200): the response carried a frame-ancestors without a wildcard; no finding
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://app-xfo-vuln:3000/
+FINDING http://app-xfo-vuln:3000/ (200): no X-Frame-Options and no frame-ancestors
+exit 1
+
+$ /t/frame-options.sh http://app-xfo-helmet:3000/
+info http://app-xfo-helmet:3000/: the response carried frame-ancestors (policy 1): 'self'
+info http://app-xfo-helmet:3000/: the response carried X-Frame-Options [SAMEORIGIN]; browsers ignore it when frame-ancestors is present
+COULD NOT TELL http://app-xfo-helmet:3000/ (200): the response carried a frame-ancestors without a wildcard; no finding
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://app-xfo-xfo:3000/
+COULD NOT TELL http://app-xfo-xfo:3000/ (200): the response carried X-Frame-Options [SAMEORIGIN] and no frame-ancestors; no finding
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://app-xfo-embed:3000/
+info http://app-xfo-embed:3000/: the response carried frame-ancestors (policy 1): 'self' https://partner.example.test
+info http://app-xfo-embed:3000/: the response carried X-Frame-Options [SAMEORIGIN]; browsers ignore it when frame-ancestors is present
+COULD NOT TELL http://app-xfo-embed:3000/ (200): the response carried a frame-ancestors without a wildcard; no finding
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://app-xfo-signin:3000/account
+COULD NOT TELL http://app-xfo-signin:3000/account: redirects (302) to http://app-xfo-signin:3000/login; that URL is not listed, so the page behind the redirect was not read
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://app-xfo-signin:3000/account http://app-xfo-signin:3000/login
+info http://app-xfo-signin:3000/account redirects (302) to http://app-xfo-signin:3000/login, which is listed and read on its own
+info http://app-xfo-signin:3000/login: the response carried frame-ancestors (policy 1): 'self'
+info http://app-xfo-signin:3000/login: the response carried X-Frame-Options [SAMEORIGIN]; browsers ignore it when frame-ancestors is present
+COULD NOT TELL http://app-xfo-signin:3000/login (200): the response carried a frame-ancestors without a wildcard; no finding
+info http://app-xfo-signin:3000/account: the redirect chain ends at http://app-xfo-signin:3000/login, which was read
+note http://app-xfo-signin:3000/account answered with a redirect; a signed-in page fetched without its cookie looks like this; run again with COOKIE=...
+COULD NOT TELL: no finding on the 2 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ -e COOKIE=sid=lab /t/frame-options.sh http://app-xfo-signin:3000/account http://app-xfo-signin:3000/login
+note requests carry the cookie from COOKIE
+FINDING http://app-xfo-signin:3000/account (200): no X-Frame-Options and no frame-ancestors
+info http://app-xfo-signin:3000/login: the response carried frame-ancestors (policy 1): 'self'
+info http://app-xfo-signin:3000/login: the response carried X-Frame-Options [SAMEORIGIN]; browsers ignore it when frame-ancestors is present
+COULD NOT TELL http://app-xfo-signin:3000/login (200): the response carried a frame-ancestors without a wildcard; no finding
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8101/
+info http://ngx-xfo:8101/ redirects (302) to http://ngx-xfo:8101/, which is listed and read on its own
+note http://ngx-xfo:8101/ answered with a redirect; a signed-in page fetched without its cookie looks like this; run again with COOKIE=...
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://ngx-xfo:8102/a http://ngx-xfo:8102/b
+info http://ngx-xfo:8102/a redirects (302) to http://ngx-xfo:8102/b, which is listed and read on its own
+info http://ngx-xfo:8102/b redirects (302) to http://ngx-xfo:8102/a, which is listed and read on its own
+note http://ngx-xfo:8102/a answered with a redirect; a signed-in page fetched without its cookie looks like this; run again with COOKIE=...
+note http://ngx-xfo:8102/b answered with a redirect; a signed-in page fetched without its cookie looks like this; run again with COOKIE=...
+COULD NOT TELL: no finding on the 2 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://hang:8085/
+info http://hang:8085/: the response carried frame-ancestors (policy 1): * [allows any site]
+FINDING http://hang:8085/ (200): frame-ancestors allows any site; browsers then ignore X-Frame-Options [DENY]
+exit 1
+
+$ /t/frame-options.sh http://hang:443/
+COULD NOT TELL http://hang:443/: no HTTP answer, nothing was read
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://hang:9922/
+COULD NOT TELL http://hang:9922/: no HTTP answer, nothing was read
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh http://no-such-host/
+COULD NOT TELL http://no-such-host/: no HTTP answer, nothing was read
+COULD NOT TELL: no finding on the 1 listed URL(s). Only missing protection is reported; the lines above show what the responses carried. URLs, route groups and signed-in pages that were not listed were not read.
+exit 2
+
+$ /t/frame-options.sh ftp://ngx-xfo/
+COULD NOT TELL: ftp://ngx-xfo/ is not an http:// or https:// URL, nothing was read
+exit 2
+
+$ /t/frame-options.sh
+COULD NOT TELL: usage: /t/frame-options.sh url...
+exit 2
+
+$ page section 2 command against ngx-xfo:80 and :8080
+-- 80
+HTTP/1.1 200 OK
+-- 8080
+HTTP/1.1 200 OK
+X-Frame-Options: SAMEORIGIN
+Content-Security-Policy: frame-ancestors 'self'
+
+$ raw frame headers, Express helmet() defaults
+HTTP/1.1 200 OK
+Content-Security-Policy: default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-Frame-Options: SAMEORIGIN
+
+$ raw folded header from hang:8085
+HTTP/1.1 200 OK
+Content-Type: text/html
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'self';
+ frame-ancestors *
+
+$ raw frame headers, 8083 (DENY plus frame-ancestors *), 8086 (two XFO), 8100 (two CSP)
+-- 8083
+HTTP/1.1 200 OK
+X-Frame-Options: DENY
+Content-Security-Policy: frame-ancestors *
+-- 8086
+HTTP/1.1 200 OK
+X-Frame-Options: SAMEORIGIN
+X-Frame-Options: SAMEORIGIN
+-- 8100
+HTTP/1.1 200 OK
+Content-Security-Policy: default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self' https://partner.example.test;img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-Frame-Options: SAMEORIGIN
+Content-Security-Policy: frame-ancestors 'self'
+
+$ raw frame headers, Apache fixed /app/ on 80, 8080, 8081 and 8082
+-- 80
+HTTP/1.1 200 OK
+X-Frame-Options: SAMEORIGIN
+X-Frame-Options: SAMEORIGIN
+-- 8080
+HTTP/1.1 200 OK
+X-Frame-Options: SAMEORIGIN
+Content-Security-Policy: frame-ancestors 'self'
+-- 8081
+HTTP/1.1 200 OK
+X-Frame-Options: SAMEORIGIN
+Content-Security-Policy: frame-ancestors 'self'
+Content-Security-Policy: default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self' https://partner.example.test;img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+-- 8082
+HTTP/1.1 200 OK
+Content-Security-Policy: frame-ancestors 'self'
+X-Frame-Options: SAMEORIGIN
+
+$ one-line check: curl -sI URL | grep -i x-frame-options, against 8083, 8097, 8098 and 8099/missing
+-- http://ngx-xfo:8083/
+X-Frame-Options: DENY
+-- http://ngx-xfo:8097/
+X-Frame-Options: DENY
+-- http://ngx-xfo:8098/
+X-Frame-Options: DENY
+-- http://ngx-xfo:8099/missing
+X-Frame-Options: DENY
+

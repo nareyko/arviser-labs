@@ -1,0 +1,313 @@
+$ /t/frame-options.sh http://ngx-xfo/
+FAIL http://ngx-xfo/ (200): no X-Frame-Options and no frame-ancestors
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8080/
+info http://ngx-xfo:8080/: frame-ancestors policy 1: 'self' [listed sources only]
+info http://ngx-xfo:8080/: X-Frame-Options [SAMEORIGIN] is ignored by browsers, frame-ancestors takes precedence
+ok   http://ngx-xfo:8080/ (200): frame-ancestors restricts framing
+note only the 1 listed URL(s) were checked; list one URL per route group and per proxied app
+exit 0
+
+$ /t/frame-options.sh http://ngx-xfo:8081/
+info http://ngx-xfo:8081/: frame-ancestors policy 1: 'self' [listed sources only]
+info http://ngx-xfo:8081/: X-Frame-Options [SAMEORIGIN] is ignored by browsers, frame-ancestors takes precedence
+ok   http://ngx-xfo:8081/ (200): frame-ancestors restricts framing
+note only the 1 listed URL(s) were checked; list one URL per route group and per proxied app
+exit 0
+
+$ /t/frame-options.sh http://ngx-xfo:8081/ http://ngx-xfo:8081/app/
+info http://ngx-xfo:8081/: frame-ancestors policy 1: 'self' [listed sources only]
+info http://ngx-xfo:8081/: X-Frame-Options [SAMEORIGIN] is ignored by browsers, frame-ancestors takes precedence
+ok   http://ngx-xfo:8081/ (200): frame-ancestors restricts framing
+FAIL http://ngx-xfo:8081/app/ (200): no X-Frame-Options and no frame-ancestors
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8082/ http://ngx-xfo:8082/app/
+info http://ngx-xfo:8082/: frame-ancestors policy 1: 'self' [listed sources only]
+info http://ngx-xfo:8082/: X-Frame-Options [SAMEORIGIN] is ignored by browsers, frame-ancestors takes precedence
+ok   http://ngx-xfo:8082/ (200): frame-ancestors restricts framing
+info http://ngx-xfo:8082/app/: frame-ancestors policy 1: 'self' [listed sources only]
+info http://ngx-xfo:8082/app/: X-Frame-Options [SAMEORIGIN] is ignored by browsers, frame-ancestors takes precedence
+ok   http://ngx-xfo:8082/app/ (200): frame-ancestors restricts framing
+note only the 2 listed URL(s) were checked; list one URL per route group and per proxied app
+exit 0
+
+$ /t/frame-options.sh http://ngx-xfo:8083/
+info http://ngx-xfo:8083/: frame-ancestors policy 1: * [any site]
+FAIL http://ngx-xfo:8083/ (200): frame-ancestors allows any site; browsers then ignore X-Frame-Options [DENY]
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8084/
+FAIL http://ngx-xfo:8084/ (200): no X-Frame-Options and no frame-ancestors
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8085/
+FAIL http://ngx-xfo:8085/ (200): X-Frame-Options [ALLOW-FROM https://partner.example.test] is not DENY or SAMEORIGIN; browsers ignore it
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8086/
+FAIL http://ngx-xfo:8086/ (200): X-Frame-Options has 2 values in 2 header line(s): [SAMEORIGIN], [SAMEORIGIN]; send exactly one
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8087/
+ok   http://ngx-xfo:8087/ (200): X-Frame-Options [SAMEORIGIN]
+note only the 1 listed URL(s) were checked; list one URL per route group and per proxied app
+exit 0
+
+$ /t/frame-options.sh http://ngx-xfo:8088/
+note http://ngx-xfo:8088/: a <meta> tag sets X-Frame-Options or a CSP; browsers ignore both for framing
+FAIL http://ngx-xfo:8088/ (200): no X-Frame-Options and no frame-ancestors
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8089/
+note http://ngx-xfo:8089/: Content-Security-Policy-Report-Only has frame-ancestors; report-only blocks nothing
+FAIL http://ngx-xfo:8089/ (200): no X-Frame-Options and no frame-ancestors
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8090/
+note http://ngx-xfo:8090/: a second frame-ancestors in one policy is ignored by browsers: frame-ancestors 'none'
+info http://ngx-xfo:8090/: frame-ancestors policy 1: * [any site]
+FAIL http://ngx-xfo:8090/ (200): frame-ancestors allows any site; browsers then ignore X-Frame-Options (none sent)
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8091/ http://ngx-xfo:8091/x/
+info http://ngx-xfo:8091/: frame-ancestors policy 1: 'SELF' [listed sources only]
+ok   http://ngx-xfo:8091/ (200): frame-ancestors restricts framing
+ok   http://ngx-xfo:8091/x/ (200): X-Frame-Options [sameorigin]
+note only the 2 listed URL(s) were checked; list one URL per route group and per proxied app
+exit 0
+
+$ /t/frame-options.sh http://ngx-xfo:8092/
+info http://ngx-xfo:8092/: frame-ancestors policy 1: 'none' [no site]
+ok   http://ngx-xfo:8092/ (200): frame-ancestors restricts framing
+note only the 1 listed URL(s) were checked; list one URL per route group and per proxied app
+exit 0
+
+$ /t/frame-options.sh http://ngx-xfo:8093/
+info http://ngx-xfo:8093/: frame-ancestors policy 1: * [any site]
+info http://ngx-xfo:8093/: frame-ancestors policy 2: 'self' [listed sources only]
+note http://ngx-xfo:8093/: a frame must be allowed by every policy; check that legitimate embedders appear in each list
+ok   http://ngx-xfo:8093/ (200): frame-ancestors restricts framing
+note only the 1 listed URL(s) were checked; list one URL per route group and per proxied app
+exit 0
+
+$ /t/frame-options.sh http://ngx-xfo:8094/
+FAIL http://ngx-xfo:8094/ (200): X-Frame-Options has 2 values in 1 header line(s): [SAMEORIGIN], [DENY]; send exactly one
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8095/
+info http://ngx-xfo:8095/: frame-ancestors policy 1: https: [any site]
+FAIL http://ngx-xfo:8095/ (200): frame-ancestors allows any site; browsers then ignore X-Frame-Options (none sent)
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8096/
+info http://ngx-xfo:8096/: frame-ancestors policy 1: self [listed sources only]
+note http://ngx-xfo:8096/: unquoted self or none in frame-ancestors is read as a host name; write 'self' or 'none'
+ok   http://ngx-xfo:8096/ (200): frame-ancestors restricts framing
+note only the 1 listed URL(s) were checked; list one URL per route group and per proxied app
+exit 0
+
+$ /t/frame-options.sh http://ngx-xfo:8097/
+ERROR http://ngx-xfo:8097/: redirects (301) to http://ngx-xfo:8097/home/; that URL is not listed, so the page behind the redirect was not checked; nothing tested
+exit 2
+
+$ /t/frame-options.sh http://ngx-xfo:8097/ http://ngx-xfo:8097/home/
+info http://ngx-xfo:8097/ redirects (301) to http://ngx-xfo:8097/home/, which is listed and checked on its own
+FAIL http://ngx-xfo:8097/home/ (200): no X-Frame-Options and no frame-ancestors
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8098/
+ERROR http://ngx-xfo:8098/: redirects (301) to https://ngx-xfo:8444/; that URL is not listed, so the page behind the redirect was not checked; nothing tested
+exit 2
+
+$ /t/frame-options.sh http://ngx-xfo:8098/ https://ngx-xfo:8444/
+info http://ngx-xfo:8098/ redirects (301) to https://ngx-xfo:8444/, which is listed and checked on its own
+FAIL https://ngx-xfo:8444/ (200): no X-Frame-Options and no frame-ancestors
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8099/missing
+ERROR http://ngx-xfo:8099/missing: status 404, not a page; list a URL that answers 2xx; nothing tested
+exit 2
+
+$ /t/frame-options.sh http://ngx-xfo:8099/
+FAIL http://ngx-xfo:8099/ (200): no X-Frame-Options and no frame-ancestors
+exit 1
+
+$ /t/frame-options.sh http://ngx-xfo:8100/
+info http://ngx-xfo:8100/: frame-ancestors policy 1: 'self' https://partner.example.test [listed sources only]
+info http://ngx-xfo:8100/: frame-ancestors policy 2: 'self' [listed sources only]
+note http://ngx-xfo:8100/: a frame must be allowed by every policy; check that legitimate embedders appear in each list
+info http://ngx-xfo:8100/: X-Frame-Options [SAMEORIGIN] is ignored by browsers, frame-ancestors takes precedence
+ok   http://ngx-xfo:8100/ (200): frame-ancestors restricts framing
+note only the 1 listed URL(s) were checked; list one URL per route group and per proxied app
+exit 0
+
+$ /t/frame-options.sh https://ngx-xfo:8443/
+info https://ngx-xfo:8443/: frame-ancestors policy 1: 'self' [listed sources only]
+info https://ngx-xfo:8443/: X-Frame-Options [SAMEORIGIN] is ignored by browsers, frame-ancestors takes precedence
+ok   https://ngx-xfo:8443/ (200): frame-ancestors restricts framing
+note only the 1 listed URL(s) were checked; list one URL per route group and per proxied app
+exit 0
+
+$ /t/frame-options.sh http://ngx-xfo:8443/
+ERROR http://ngx-xfo:8443/: the URL itself was rejected (400), check scheme and port; nothing tested
+exit 2
+
+$ /t/frame-options.sh https://ngx-xfo/
+ERROR https://ngx-xfo/: no HTTP answer, nothing tested
+exit 2
+
+$ /t/frame-options.sh http://ngx-xfo/data.json
+ERROR http://ngx-xfo/data.json: Content-Type 'application/json' is not an HTML page; nothing tested
+exit 2
+
+$ /t/frame-options.sh http://apache-xfo-vuln/ http://apache-xfo-vuln/app/
+FAIL http://apache-xfo-vuln/ (200): no X-Frame-Options and no frame-ancestors
+ok   http://apache-xfo-vuln/app/ (200): X-Frame-Options [SAMEORIGIN]
+exit 1
+
+$ /t/frame-options.sh http://apache-xfo-fixed/
+ok   http://apache-xfo-fixed/ (200): X-Frame-Options [SAMEORIGIN]
+note only the 1 listed URL(s) were checked; list one URL per route group and per proxied app
+exit 0
+
+$ /t/frame-options.sh http://apache-xfo-fixed/ http://apache-xfo-fixed/app/
+ok   http://apache-xfo-fixed/ (200): X-Frame-Options [SAMEORIGIN]
+FAIL http://apache-xfo-fixed/app/ (200): X-Frame-Options has 2 values in 2 header line(s): [SAMEORIGIN], [SAMEORIGIN]; send exactly one
+exit 1
+
+$ /t/frame-options.sh http://apache-xfo-fixed:8080/ http://apache-xfo-fixed:8080/app/
+info http://apache-xfo-fixed:8080/: frame-ancestors policy 1: 'self' [listed sources only]
+info http://apache-xfo-fixed:8080/: X-Frame-Options [SAMEORIGIN] is ignored by browsers, frame-ancestors takes precedence
+ok   http://apache-xfo-fixed:8080/ (200): frame-ancestors restricts framing
+info http://apache-xfo-fixed:8080/app/: frame-ancestors policy 1: 'self' [listed sources only]
+info http://apache-xfo-fixed:8080/app/: X-Frame-Options [SAMEORIGIN] is ignored by browsers, frame-ancestors takes precedence
+ok   http://apache-xfo-fixed:8080/app/ (200): frame-ancestors restricts framing
+note only the 2 listed URL(s) were checked; list one URL per route group and per proxied app
+exit 0
+
+$ /t/frame-options.sh http://apache-xfo-fixed:8081/app/
+info http://apache-xfo-fixed:8081/app/: frame-ancestors policy 1: 'self' [listed sources only]
+info http://apache-xfo-fixed:8081/app/: frame-ancestors policy 2: 'self' https://partner.example.test [listed sources only]
+note http://apache-xfo-fixed:8081/app/: a frame must be allowed by every policy; check that legitimate embedders appear in each list
+info http://apache-xfo-fixed:8081/app/: X-Frame-Options [SAMEORIGIN] is ignored by browsers, frame-ancestors takes precedence
+ok   http://apache-xfo-fixed:8081/app/ (200): frame-ancestors restricts framing
+note only the 1 listed URL(s) were checked; list one URL per route group and per proxied app
+exit 0
+
+$ /t/frame-options.sh http://apache-xfo-fixed:8082/app/
+info http://apache-xfo-fixed:8082/app/: frame-ancestors policy 1: 'self' [listed sources only]
+info http://apache-xfo-fixed:8082/app/: X-Frame-Options [SAMEORIGIN] is ignored by browsers, frame-ancestors takes precedence
+ok   http://apache-xfo-fixed:8082/app/ (200): frame-ancestors restricts framing
+note only the 1 listed URL(s) were checked; list one URL per route group and per proxied app
+exit 0
+
+$ /t/frame-options.sh http://app-xfo-vuln:3000/
+FAIL http://app-xfo-vuln:3000/ (200): no X-Frame-Options and no frame-ancestors
+exit 1
+
+$ /t/frame-options.sh http://app-xfo-helmet:3000/
+info http://app-xfo-helmet:3000/: frame-ancestors policy 1: 'self' [listed sources only]
+info http://app-xfo-helmet:3000/: X-Frame-Options [SAMEORIGIN] is ignored by browsers, frame-ancestors takes precedence
+ok   http://app-xfo-helmet:3000/ (200): frame-ancestors restricts framing
+note only the 1 listed URL(s) were checked; list one URL per route group and per proxied app
+exit 0
+
+$ /t/frame-options.sh http://app-xfo-xfo:3000/
+ok   http://app-xfo-xfo:3000/ (200): X-Frame-Options [SAMEORIGIN]
+note only the 1 listed URL(s) were checked; list one URL per route group and per proxied app
+exit 0
+
+$ /t/frame-options.sh http://app-xfo-embed:3000/
+info http://app-xfo-embed:3000/: frame-ancestors policy 1: 'self' https://partner.example.test [listed sources only]
+info http://app-xfo-embed:3000/: X-Frame-Options [SAMEORIGIN] is ignored by browsers, frame-ancestors takes precedence
+ok   http://app-xfo-embed:3000/ (200): frame-ancestors restricts framing
+note only the 1 listed URL(s) were checked; list one URL per route group and per proxied app
+exit 0
+
+$ /t/frame-options.sh http://app-xfo-signin:3000/account
+ERROR http://app-xfo-signin:3000/account: redirects (302) to http://app-xfo-signin:3000/login; that URL is not listed, so the page behind the redirect was not checked; nothing tested
+exit 2
+
+$ /t/frame-options.sh http://app-xfo-signin:3000/account http://app-xfo-signin:3000/login
+info http://app-xfo-signin:3000/account redirects (302) to http://app-xfo-signin:3000/login, which is listed and checked on its own
+info http://app-xfo-signin:3000/login: frame-ancestors policy 1: 'self' [listed sources only]
+info http://app-xfo-signin:3000/login: X-Frame-Options [SAMEORIGIN] is ignored by browsers, frame-ancestors takes precedence
+ok   http://app-xfo-signin:3000/login (200): frame-ancestors restricts framing
+note http://app-xfo-signin:3000/account answered with a redirect; a signed-in page seen without its cookie looks like this, run again with COOKIE=... to check it
+note only the 2 listed URL(s) were checked; list one URL per route group and per proxied app
+exit 0
+
+$ -e COOKIE=sid=lab /t/frame-options.sh http://app-xfo-signin:3000/account http://app-xfo-signin:3000/login
+note requests carry the cookie from COOKIE
+FAIL http://app-xfo-signin:3000/account (200): no X-Frame-Options and no frame-ancestors
+info http://app-xfo-signin:3000/login: frame-ancestors policy 1: 'self' [listed sources only]
+info http://app-xfo-signin:3000/login: X-Frame-Options [SAMEORIGIN] is ignored by browsers, frame-ancestors takes precedence
+ok   http://app-xfo-signin:3000/login (200): frame-ancestors restricts framing
+exit 1
+
+$ /t/frame-options.sh http://hang:443/
+ERROR http://hang:443/: no HTTP answer, nothing tested
+exit 2
+
+$ /t/frame-options.sh http://hang:9922/
+ERROR http://hang:9922/: no HTTP answer, nothing tested
+exit 2
+
+$ /t/frame-options.sh http://no-such-host/
+ERROR http://no-such-host/: no HTTP answer, nothing tested
+exit 2
+
+$ /t/frame-options.sh ftp://ngx-xfo/
+ERROR ftp://ngx-xfo/ is not an http:// or https:// URL, nothing tested
+exit 2
+
+$ /t/frame-options.sh
+usage: /t/frame-options.sh url...
+exit 2
+
+$ raw frame headers, 8083 (DENY plus frame-ancestors *), 8086 (two XFO), 8100 (two CSP)
+-- 8083
+HTTP/1.1 200 OK
+X-Frame-Options: DENY
+Content-Security-Policy: frame-ancestors *
+-- 8086
+HTTP/1.1 200 OK
+X-Frame-Options: SAMEORIGIN
+X-Frame-Options: SAMEORIGIN
+-- 8100
+HTTP/1.1 200 OK
+Content-Security-Policy: default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self' https://partner.example.test;img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-Frame-Options: SAMEORIGIN
+Content-Security-Policy: frame-ancestors 'self'
+
+$ raw frame headers, Apache fixed /app/ on 80, 8080, 8081 and 8082
+-- 80
+HTTP/1.1 200 OK
+X-Frame-Options: SAMEORIGIN
+X-Frame-Options: SAMEORIGIN
+-- 8080
+HTTP/1.1 200 OK
+X-Frame-Options: SAMEORIGIN
+Content-Security-Policy: frame-ancestors 'self'
+-- 8081
+HTTP/1.1 200 OK
+X-Frame-Options: SAMEORIGIN
+Content-Security-Policy: frame-ancestors 'self'
+Content-Security-Policy: default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self' https://partner.example.test;img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+-- 8082
+HTTP/1.1 200 OK
+Content-Security-Policy: frame-ancestors 'self'
+X-Frame-Options: SAMEORIGIN
+
+$ one-line check: curl -sI URL | grep -i x-frame-options, against 8083, 8097, 8098 and 8099/missing
+-- http://ngx-xfo:8083/
+X-Frame-Options: DENY
+-- http://ngx-xfo:8097/
+X-Frame-Options: DENY
+-- http://ngx-xfo:8098/
+X-Frame-Options: DENY
+-- http://ngx-xfo:8099/missing
+X-Frame-Options: DENY
+

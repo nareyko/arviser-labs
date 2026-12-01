@@ -1,0 +1,20 @@
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail mktemp cat rm mkdir; do [ $x = curl ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/frame-options.sh http://ngx-xfo/
+ERROR curl not found, nothing tested
+exit 2
+
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail mktemp cat rm mkdir; do [ $x = awk ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/frame-options.sh http://ngx-xfo/
+ERROR awk not found, nothing tested
+exit 2
+
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail mktemp cat rm mkdir; do [ $x = grep ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/frame-options.sh http://ngx-xfo/
+ERROR grep not found, nothing tested
+exit 2
+
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail mktemp cat rm mkdir; do [ $x = sed ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/frame-options.sh http://ngx-xfo/
+ERROR sed not found, nothing tested
+exit 2
+
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail mktemp cat rm mkdir; do [ $x = mktemp ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/frame-options.sh http://ngx-xfo/
+ERROR mktemp not found, nothing tested
+exit 2
+

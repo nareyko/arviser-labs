@@ -1,0 +1,2 @@
+Run 4 with the FINDING or COULD NOT TELL test, 2026-11-29 06:53 to 07:00Z. All 51 cases gave the exits in EXPECTED-run-4.md on both clients.
+Kept as history, not the record: the loop cases N31 and N32 exited 2 as expected but printed no "redirect chain loops" line (an empty chain end matched an empty list in the shell case pattern), and the Apache target host name contained the word "fixed". Both changed before run 7.

@@ -1,0 +1,4 @@
+First start of the lab, 2026-11-29 06:16Z. Not a counted run.
+The test ran from both clients and all 46 cases matched EXPECTED.md (see summary.md).
+The scanners did not run: run-lab.sh passed the relative OUT path to docker -v, which docker reads as a volume name (zap/*.log, nuclei/*.stderr).
+Fixed in run-lab.sh (OUT made absolute). summarize.py did not read rows with an empty Env column; fixed. Two Apache cases were then added (EXPECTED-additions.md).

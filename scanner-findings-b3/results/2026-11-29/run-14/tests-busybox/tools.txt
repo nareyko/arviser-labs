@@ -1,0 +1,24 @@
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail mktemp cat rm mkdir; do [ $x = curl ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/frame-options.sh http://ngx-xfo/
+COULD NOT TELL: curl not found, nothing was read
+exit 2
+
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail mktemp cat rm mkdir; do [ $x = awk ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/frame-options.sh http://ngx-xfo/
+COULD NOT TELL: awk not found, nothing was read
+exit 2
+
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail mktemp cat rm mkdir; do [ $x = grep ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/frame-options.sh http://ngx-xfo/
+COULD NOT TELL: grep not found, nothing was read
+exit 2
+
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail mktemp cat rm mkdir; do [ $x = sed ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/frame-options.sh http://ngx-xfo/
+COULD NOT TELL: sed not found, nothing was read
+exit 2
+
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail mktemp cat rm mkdir; do [ $x = tail ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/frame-options.sh http://ngx-xfo/
+COULD NOT TELL: tail not found, nothing was read
+exit 2
+
+$ -c mkdir -p /tmp/p && for x in sh curl awk grep sed tr head tail mktemp cat rm mkdir; do [ $x = mktemp ] && continue; y=$(command -v $x) && ln -sf $y /tmp/p/$x; done; PATH=/tmp/p /bin/sh /t/frame-options.sh http://ngx-xfo/
+COULD NOT TELL: mktemp not found, nothing was read
+exit 2
+

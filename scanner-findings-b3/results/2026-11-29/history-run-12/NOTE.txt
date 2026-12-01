@@ -1,0 +1,1 @@
+Run 12, kept as history: the test counted every bare scheme in frame-ancestors (for example chrome-extension:) as open to any site. The record is runs 13 to 15 (EXPECTED-run-13.md).

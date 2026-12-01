@@ -1,0 +1,1 @@
+Run 8 with the FINDING or COULD NOT TELL test, kept as history: it counted repeated or several X-Frame-Options values as a finding. The record is runs 10 to 12 (EXPECTED-run-10.md).
