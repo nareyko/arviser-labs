@@ -1,0 +1,11 @@
+
+ Start 2026-12-02 08:46:25        -->> 10.213.49.4:8443 (apache-old) <<--
+
+ rDNS (10.213.49.4):     sfb4-apache-old.sfb4. Oops: TCP connect problem/usr/local/bin/testssl.sh: connect: Connection refused
+/usr/local/bin/testssl.sh: line 12165: /dev/tcp/10.213.49.4/8443: Connection refused
+
+
+Unable to open a socket to 10.213.49.4:8443. 
+Fatal error: Can't connect to "10.213.49.4:8443"
+Make sure a firewall is not between you and your scanning target!
+

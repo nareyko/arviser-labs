@@ -1,0 +1,14 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-12-02 08:46 +0000
+Nmap scan report for apache-old (10.213.49.4)
+Host is up (0.000065s latency).
+rDNS record for 10.213.49.4: sfb4-apache-old.sfb4
+
+PORT     STATE  SERVICE
+443/tcp  closed https
+8443/tcp closed https-alt
+8444/tcp closed pcsync-http
+8445/tcp closed copy
+8446/tcp closed unknown
+8447/tcp closed unknown
+
+Nmap done: 1 IP address (1 host up) scanned in 0.56 seconds

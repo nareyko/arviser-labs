@@ -1,0 +1,31 @@
+$ without openssl-legacy: sh /t/sweet32.sh ngx-old:443
+ln: failed to create symbolic link '/tmp/bin/openssl-legacy' -> '': No such file or directory
+rm: cannot remove '/tmp/bin/openssl-legacy': No such file or directory
+COULD NOT TELL: openssl-legacy not found, nothing tested
+exit 2
+
+$ without timeout: sh /t/sweet32.sh ngx-old:443
+ln: failed to create symbolic link '/tmp/bin/openssl-legacy' -> '': No such file or directory
+COULD NOT TELL: openssl-legacy not found, nothing tested
+exit 2
+
+$ without grep: sh /t/sweet32.sh ngx-old:443
+ln: failed to create symbolic link '/tmp/bin/openssl-legacy' -> '': No such file or directory
+COULD NOT TELL: openssl-legacy not found, nothing tested
+exit 2
+
+$ without sed: sh /t/sweet32.sh ngx-old:443
+ln: failed to create symbolic link '/tmp/bin/openssl-legacy' -> '': No such file or directory
+COULD NOT TELL: openssl-legacy not found, nothing tested
+exit 2
+
+$ without head: sh /t/sweet32.sh ngx-old:443
+ln: failed to create symbolic link '/tmp/bin/openssl-legacy' -> '': No such file or directory
+COULD NOT TELL: openssl-legacy not found, nothing tested
+exit 2
+
+$ without tr: sh /t/sweet32.sh ngx-old:443
+ln: failed to create symbolic link '/tmp/bin/openssl-legacy' -> '': No such file or directory
+COULD NOT TELL: openssl-legacy not found, nothing tested
+exit 2
+

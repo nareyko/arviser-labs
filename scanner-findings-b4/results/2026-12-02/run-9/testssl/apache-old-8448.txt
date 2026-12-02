@@ -1,0 +1,27 @@
+
+ Start 2026-12-02 10:50:12        -->> 10.213.49.4:8448 (apache-old) <<--
+
+ Further IP addresses:   fd42:91::3 
+ rDNS (10.213.49.4):     sfb4-apache-old.sfb4.
+ Service detected:       certificate-based authentication without providing client certificate and private key => skipping all HTTP checks
+
+ Testing cipher categories 
+
+ NULL ciphers (no encryption)                      not offered (OK)
+ Anonymous NULL Ciphers (no authentication)        not offered (OK)
+ Export ciphers (w/o ADH+NULL)                     not offered (OK)
+ LOW: 64 Bit + DES, RC[2,4], MD5 (w/o export)      not offered (OK)
+ Triple DES Ciphers / IDEA                         offered
+ Obsoleted CBC ciphers (AES, ARIA etc.)            offered
+ Strong encryption (AEAD ciphers) with no FS       offered (OK)
+ Forward Secrecy strong encryption (AEAD ciphers)  offered (OK)
+
+
+ Testing for SWEET32 (Birthday Attacks on 64-bit Block Ciphers)       
+
+ SWEET32 (CVE-2016-2183, CVE-2016-6329)    VULNERABLE, uses 64 bit block ciphers
+
+
+ Done 2026-12-02 10:50:17 [   6s] -->> 10.213.49.4:8448 (apache-old) <<--
+
+

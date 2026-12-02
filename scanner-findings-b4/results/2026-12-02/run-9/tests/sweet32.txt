@@ -1,0 +1,337 @@
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old:443
+COULD NOT TELL: no 3DES handshake completed with ngx-old:443 (SNI ngx-old).
+  tls1_2: handshake failure: the server took none of the 3DES suites offered with tls1_2
+  tls1_1: handshake failure: the server took none of the 3DES suites offered with tls1_1
+  tls1: handshake failure: the server took none of the 3DES suites offered with tls1
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old:8443
+COULD NOT TELL: no 3DES handshake completed with ngx-old:8443 (SNI ngx-old).
+  tls1_2: handshake failure: the server took none of the 3DES suites offered with tls1_2
+  tls1_1: handshake failure: the server took none of the 3DES suites offered with tls1_1
+  tls1: handshake failure: the server took none of the 3DES suites offered with tls1
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old:8444
+FINDING: ngx-old:8444 (SNI ngx-old) chose a 3DES cipher suite:
+  tls1_2: server chose DES-CBC3-SHA (session protocol TLSv1.2)
+  tls1_1: server chose DES-CBC3-SHA (session protocol TLSv1.1)
+  tls1: server chose DES-CBC3-SHA (session protocol TLSv1)
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev)
+exit 1
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old:8445
+FINDING: ngx-old:8445 (SNI ngx-old) chose a 3DES cipher suite:
+  tls1_2: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.2)
+  tls1_1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.1)
+  tls1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1)
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev)
+exit 1
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old:8445 fixed.example.test
+COULD NOT TELL: no 3DES handshake completed with ngx-old:8445 (SNI fixed.example.test).
+  tls1_2: handshake failure: the server took none of the 3DES suites offered with tls1_2
+  tls1_1: handshake failure: the server took none of the 3DES suites offered with tls1_1
+  tls1: handshake failure: the server took none of the 3DES suites offered with tls1
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old:8445 -
+FINDING: ngx-old:8445 (SNI -) chose a 3DES cipher suite:
+  tls1_2: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.2)
+  tls1_1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.1)
+  tls1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1)
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev)
+exit 1
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old:8446
+COULD NOT TELL: no 3DES handshake completed with ngx-old:8446 (SNI ngx-old).
+  tls1_2: handshake failure: the server took none of the 3DES suites offered with tls1_2
+  tls1_1: handshake failure: the server took none of the 3DES suites offered with tls1_1
+  tls1: handshake failure: the server took none of the 3DES suites offered with tls1
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old:8446 legacy.example.test
+FINDING: ngx-old:8446 (SNI legacy.example.test) chose a 3DES cipher suite:
+  tls1_2: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.2)
+  tls1_1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.1)
+  tls1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1)
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev)
+exit 1
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old:8447
+FINDING: ngx-old:8447 (SNI ngx-old) chose a 3DES cipher suite:
+  tls1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1)
+Other versions:
+  tls1_2: no TLS answer of this version (wrong version number, unknown protocol or HTTP): not a TLS port, or a server that speaks only an older version
+  tls1_1: no TLS answer of this version (wrong version number, unknown protocol or HTTP): not a TLS port, or a server that speaks only an older version
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev)
+exit 1
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old:8448
+FINDING: ngx-old:8448 (SNI ngx-old) chose a 3DES cipher suite:
+  tls1_2: server chose DES-CBC3-SHA (session protocol TLSv1.2)
+  tls1_1: server chose DES-CBC3-SHA (session protocol TLSv1.1)
+  tls1: server chose DES-CBC3-SHA (session protocol TLSv1)
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev)
+exit 1
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old:8449
+COULD NOT TELL: no 3DES handshake completed with ngx-old:8449 (SNI ngx-old).
+  tls1_2: handshake failure: the server took none of the 3DES suites offered with tls1_2
+  tls1_1: handshake failure: the server took none of the 3DES suites offered with tls1_1
+  tls1: handshake failure: the server took none of the 3DES suites offered with tls1
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old:8450
+FINDING: ngx-old:8450 (SNI ngx-old) chose a 3DES cipher suite:
+  tls1_2: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.2)
+  tls1_1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.1)
+  tls1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1)
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev)
+exit 1
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old:8451
+FINDING: ngx-old:8451 (SNI ngx-old) chose a 3DES cipher suite:
+  tls1_2: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.2)
+  tls1_1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.1)
+  tls1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1)
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev)
+exit 1
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old:8452
+COULD NOT TELL: no 3DES handshake completed with ngx-old:8452 (SNI ngx-old).
+  tls1_2: handshake failure: the server took none of the 3DES suites offered with tls1_2
+  tls1_1: handshake failure: the server took none of the 3DES suites offered with tls1_1
+  tls1: handshake failure: the server took none of the 3DES suites offered with tls1
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old:8453
+COULD NOT TELL: no 3DES handshake completed with ngx-old:8453 (SNI ngx-old).
+  tls1_2: handshake failure: the server took none of the 3DES suites offered with tls1_2
+  tls1_1: handshake failure: the server took none of the 3DES suites offered with tls1_1
+  tls1: handshake failure: the server took none of the 3DES suites offered with tls1
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh [fd42:91::10]:9008 ngx-old
+FINDING: [fd42:91::10]:9008 (SNI ngx-old) chose a 3DES cipher suite:
+  tls1_2: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.2)
+  tls1_1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.1)
+  tls1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1)
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev)
+exit 1
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh fd42:91::10:9008
+COULD NOT TELL: no 3DES handshake completed with fd42:91::10:9008 (SNI -).
+  tls1_2: no TLS connection: connect:errno=2
+  tls1_1: no TLS connection: connect:errno=2
+  tls1: no TLS connection: connect:errno=2
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old:80
+COULD NOT TELL: no 3DES handshake completed with ngx-old:80 (SNI ngx-old).
+  tls1_2: no TLS answer of this version (wrong version number, unknown protocol or HTTP): not a TLS port, or a server that speaks only an older version
+  tls1_1: no TLS answer of this version (wrong version number, unknown protocol or HTTP): not a TLS port, or a server that speaks only an older version
+  tls1: no TLS answer of this version (wrong version number, unknown protocol or HTTP): not a TLS port, or a server that speaks only an older version
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-new:443
+COULD NOT TELL: no 3DES handshake completed with ngx-new:443 (SNI ngx-new).
+  tls1_2: handshake failure: the server took none of the 3DES suites offered with tls1_2
+  tls1_1: the version was refused, so 3DES with tls1_1 was not tried
+  tls1: the version was refused, so 3DES with tls1 was not tried
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-new:8443
+COULD NOT TELL: no 3DES handshake completed with ngx-new:8443 (SNI ngx-new).
+  tls1_2: handshake failure: the server took none of the 3DES suites offered with tls1_2
+  tls1_1: handshake failure: the server took none of the 3DES suites offered with tls1_1
+  tls1: handshake failure: the server took none of the 3DES suites offered with tls1
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-new:8444
+COULD NOT TELL: no 3DES handshake completed with ngx-new:8444 (SNI ngx-new).
+  tls1_2: the version was refused, so 3DES with tls1_2 was not tried
+  tls1_1: the version was refused, so 3DES with tls1_1 was not tried
+  tls1: the version was refused, so 3DES with tls1 was not tried
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh apache-old:443
+FINDING: apache-old:443 (SNI apache-old) chose a 3DES cipher suite:
+  tls1_2: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.2)
+  tls1_1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.1)
+  tls1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1)
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev)
+exit 1
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh apache-old:8443
+FINDING: apache-old:8443 (SNI apache-old) chose a 3DES cipher suite:
+  tls1_2: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.2)
+  tls1_1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.1)
+  tls1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1)
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev)
+exit 1
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh apache-old:8444
+COULD NOT TELL: no 3DES handshake completed with apache-old:8444 (SNI apache-old).
+  tls1_2: handshake failure: the server took none of the 3DES suites offered with tls1_2
+  tls1_1: handshake failure: the server took none of the 3DES suites offered with tls1_1
+  tls1: handshake failure: the server took none of the 3DES suites offered with tls1
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh apache-old:8445
+COULD NOT TELL: no 3DES handshake completed with apache-old:8445 (SNI apache-old).
+  tls1_2: handshake failure: the server took none of the 3DES suites offered with tls1_2
+  tls1_1: handshake failure: the server took none of the 3DES suites offered with tls1_1
+  tls1: handshake failure: the server took none of the 3DES suites offered with tls1
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh apache-old:8445 legacy.example.test
+FINDING: apache-old:8445 (SNI legacy.example.test) chose a 3DES cipher suite:
+  tls1_2: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.2)
+  tls1_1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.1)
+  tls1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1)
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev)
+exit 1
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh apache-old:8446
+FINDING: apache-old:8446 (SNI apache-old) chose a 3DES cipher suite:
+  tls1_2: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.2)
+  tls1_1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.1)
+  tls1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1)
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev)
+exit 1
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh apache-old:8446 fixed.example.test
+COULD NOT TELL: no 3DES handshake completed with apache-old:8446 (SNI fixed.example.test).
+  tls1_2: handshake failure: the server took none of the 3DES suites offered with tls1_2
+  tls1_1: handshake failure: the server took none of the 3DES suites offered with tls1_1
+  tls1: handshake failure: the server took none of the 3DES suites offered with tls1
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh apache-old:8447
+FINDING: apache-old:8447 (SNI apache-old) chose a 3DES cipher suite:
+  tls1_2: server chose DES-CBC3-SHA (session protocol TLSv1.2)
+  tls1_1: server chose DES-CBC3-SHA (session protocol TLSv1.1)
+  tls1: server chose DES-CBC3-SHA (session protocol TLSv1)
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev)
+exit 1
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh apache-old:8448
+FINDING: apache-old:8448 (SNI apache-old) chose a 3DES cipher suite:
+  tls1_2: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.2)
+  tls1_1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.1)
+  tls1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1)
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev)
+exit 1
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh apache-old:8449
+COULD NOT TELL: no 3DES handshake completed with apache-old:8449 (SNI apache-old).
+  tls1_2: handshake failure: the server took none of the 3DES suites offered with tls1_2
+  tls1_1: handshake failure: the server took none of the 3DES suites offered with tls1_1
+  tls1: handshake failure: the server took none of the 3DES suites offered with tls1
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh apache-new:443
+COULD NOT TELL: no 3DES handshake completed with apache-new:443 (SNI apache-new).
+  tls1_2: handshake failure: the server took none of the 3DES suites offered with tls1_2
+  tls1_1: the version was refused, so 3DES with tls1_1 was not tried
+  tls1: the version was refused, so 3DES with tls1 was not tried
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh apache-new:8443
+COULD NOT TELL: no 3DES handshake completed with apache-new:8443 (SNI apache-new).
+  tls1_2: handshake failure: the server took none of the 3DES suites offered with tls1_2
+  tls1_1: the version was refused, so 3DES with tls1_1 was not tried
+  tls1: the version was refused, so 3DES with tls1 was not tried
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh apache-new:8444
+COULD NOT TELL: no 3DES handshake completed with apache-new:8444 (SNI apache-new).
+  tls1_2: handshake failure: the server took none of the 3DES suites offered with tls1_2
+  tls1_1: handshake failure: the server took none of the 3DES suites offered with tls1_1
+  tls1: handshake failure: the server took none of the 3DES suites offered with tls1
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh hang:443
+COULD NOT TELL: no 3DES handshake completed with hang:443 (SNI hang).
+  tls1_2: no complete answer within 10s (exit 124)
+  tls1_1: no complete answer within 10s (exit 124)
+  tls1: no complete answer within 10s (exit 124)
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh hang:2222
+COULD NOT TELL: no 3DES handshake completed with hang:2222 (SNI hang).
+  tls1_2: no TLS answer of this version (wrong version number, unknown protocol or HTTP): not a TLS port, or a server that speaks only an older version
+  tls1_1: no TLS answer of this version (wrong version number, unknown protocol or HTTP): not a TLS port, or a server that speaks only an older version
+  tls1: no TLS answer of this version (wrong version number, unknown protocol or HTTP): not a TLS port, or a server that speaks only an older version
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh hang:9444
+COULD NOT TELL: no 3DES handshake completed with hang:9444 (SNI hang).
+  tls1_2: answer could not be read (truncated or unknown; exit 1, cipher '(NONE)')
+  tls1_1: no TLS answer of this version (wrong version number, unknown protocol or HTTP): not a TLS port, or a server that speaks only an older version
+  tls1: no TLS answer of this version (wrong version number, unknown protocol or HTTP): not a TLS port, or a server that speaks only an older version
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh nohost.invalid:443
+COULD NOT TELL: no 3DES handshake completed with nohost.invalid:443 (SNI nohost.invalid).
+  tls1_2: no TLS connection: connect:errno=11
+  tls1_1: no TLS connection: connect:errno=11
+  tls1: no TLS connection: connect:errno=11
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old:9999
+COULD NOT TELL: no 3DES handshake completed with ngx-old:9999 (SNI ngx-old).
+  tls1_2: no TLS connection: connect:errno=22
+  tls1_1: no TLS connection: connect:errno=22
+  tls1: no TLS connection: connect:errno=22
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev). Not tried: SSL 3.0, the other address family of a name that has both, other SNI names, other ports and IP addresses, 64-bit ciphers other than 3DES (IDEA, RC2, DES).
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh https://ngx-old/
+COULD NOT TELL: give host:port, not a URL (https://ngx-old/)
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old
+COULD NOT TELL: no numeric port in 'ngx-old' (give host:port)
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null -e TIMEOUT_S=abc /t/sweet32.sh ngx-old:443
+COULD NOT TELL: TIMEOUT_S must be a whole number of seconds, 1 or more
+exit 2
+
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null -e TIMEOUT_S=0 /t/sweet32.sh hang:443
+COULD NOT TELL: TIMEOUT_S must be a whole number of seconds, 1 or more
+exit 2
+
+$ /t/sweet32.sh ngx-old:443
+COULD NOT TELL: this client (OpenSSL 3.5.9 29 Sep 2026 (Library: OpenSSL 3.5.9 29 Sep 2026)) did not list any 3DES cipher suite, so nothing was sent. Upstream builds of OpenSSL 1.1.0 and later cannot offer 3DES; a client config error has the same effect. Use a client that can (see README). Client said: Error in cipher list 80975BD9087A0000:error:0A0000B9:SSL routines:SSL_CTX_set_cipher_list:no cipher match:../ssl/ssl_lib.c:3377: 
+exit 2
+
+$ -e OPENSSL=openssl-legacy /t/sweet32.sh ngx-old:443
+COULD NOT TELL: this client (OpenSSL 1.0.2-bad (1.0.2k-dev)) did not list any 3DES cipher suite, so nothing was sent. Upstream builds of OpenSSL 1.1.0 and later cannot offer 3DES; a client config error has the same effect. Use a client that can (see README). Client said: Error configuring OpenSSL 793789288:error:25066067:DSO support routines:DLFCN_LOAD:could not load the shared library:dso_dlfcn.c:187:filename(libproviders.so): libproviders.so: cannot open shared object file: No such file or directory 
+exit 2
+

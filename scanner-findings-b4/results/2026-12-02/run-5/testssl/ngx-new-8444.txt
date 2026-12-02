@@ -1,0 +1,29 @@
+
+ Start 2026-12-02 10:07:54        -->> 10.213.49.3:8444 (ngx-new) <<--
+
+ rDNS (10.213.49.3):     sfb4-ngx-new.sfb4.
+
+ Service detected:       HTTP
+ ngx-new:8444 appeared to support TLS 1.3 ONLY. Thus switched automagically from
+ "/home/testssl/bin/openssl.Linux.x86_64" to "/usr/bin/openssl".
+
+ Testing cipher categories 
+
+ NULL ciphers (no encryption)                      not offered (OK)
+ Anonymous NULL Ciphers (no authentication)        not offered (OK)
+ Export ciphers (w/o ADH+NULL)                     not offered (OK)
+ LOW: 64 Bit + DES, RC[2,4], MD5 (w/o export)      not offered (OK)
+ Triple DES Ciphers / IDEA                         not offered
+ Obsoleted CBC ciphers (AES, ARIA etc.)            not offered
+ Strong encryption (AEAD ciphers) with no FS       not offered
+ Forward Secrecy strong encryption (AEAD ciphers)  offered (OK)
+
+
+ Testing for SWEET32 (Birthday Attacks on 64-bit Block Ciphers)       
+
+ SWEET32 (CVE-2016-2183, CVE-2016-6329)    not vulnerable (OK)
+
+
+ Done 2026-12-02 10:08:02 [   9s] -->> 10.213.49.3:8444 (ngx-new) <<--
+
+

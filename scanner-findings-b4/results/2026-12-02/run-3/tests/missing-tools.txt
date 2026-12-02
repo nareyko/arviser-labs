@@ -1,0 +1,24 @@
+$ without openssl-legacy: sh /t/sweet32.sh ngx-old:443
+COULD NOT TELL: openssl-legacy not found, nothing tested
+exit 2
+
+$ without timeout: sh /t/sweet32.sh ngx-old:443
+COULD NOT TELL: timeout not found, nothing tested
+exit 2
+
+$ without grep: sh /t/sweet32.sh ngx-old:443
+COULD NOT TELL: grep not found, nothing tested
+exit 2
+
+$ without sed: sh /t/sweet32.sh ngx-old:443
+COULD NOT TELL: sed not found, nothing tested
+exit 2
+
+$ without head: sh /t/sweet32.sh ngx-old:443
+COULD NOT TELL: head not found, nothing tested
+exit 2
+
+$ without tr: sh /t/sweet32.sh ngx-old:443
+COULD NOT TELL: tr not found, nothing tested
+exit 2
+

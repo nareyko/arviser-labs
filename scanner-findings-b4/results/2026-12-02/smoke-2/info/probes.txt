@@ -1,0 +1,36 @@
+$ OpenSSL 3.5.9 client, -cipher DES-CBC3-SHA, to ngx-old:443 (the plain check)
+80879645DF720000:error:0A0000B9:SSL routines:SSL_CTX_set_cipher_list:no cipher match:../ssl/ssl_lib.c:3377:
+exit 0
+
+$ OpenSSL 3.5.9 client, default ciphers, to ngx-old:443
+verify error:num=18:self-signed certificate
+CONNECTED(00000003)
+Verification error: self-signed certificate
+New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384
+    Protocol  : TLSv1.2
+    Cipher    : ECDHE-RSA-AES256-GCM-SHA384
+exit 0
+
+$ OpenSSL 3.5.9 client, default ciphers, to ngx-old:8444 (3DES last, server order)
+verify error:num=18:self-signed certificate
+CONNECTED(00000003)
+Verification error: self-signed certificate
+New, TLSv1.2, Cipher is ECDHE-RSA-AES128-GCM-SHA256
+    Protocol  : TLSv1.2
+    Cipher    : ECDHE-RSA-AES128-GCM-SHA256
+exit 0
+
+$ legacy client, AES128-SHA before DES-CBC3-SHA, to ngx-old:8444 (server order)
+verify error:num=18:self signed certificate
+CONNECTED(00000003)
+New, TLSv1/SSLv3, Cipher is AES128-SHA
+    Protocol  : TLSv1
+    Cipher    : AES128-SHA
+exit 0
+
+$ legacy client, DES-CBC3-SHA before AES128-SHA, to apache-old:8443 (sample line, SSLHonorCipherOrder off)
+exit 0
+
+$ legacy client, DES-CBC3-SHA before AES128-SHA, to apache-old:8447 (3DES last, SSLHonorCipherOrder on)
+exit 0
+

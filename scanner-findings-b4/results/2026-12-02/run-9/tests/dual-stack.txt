@@ -1,0 +1,8 @@
+$ -e OPENSSL=openssl-legacy -e OPENSSL_CONF=/dev/null /t/sweet32.sh ngx-old:9008
+FINDING: ngx-old:9008 (SNI ngx-old) chose a 3DES cipher suite:
+  tls1_2: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.2)
+  tls1_1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1.1)
+  tls1: server chose ECDHE-RSA-DES-CBC3-SHA (session protocol TLSv1)
+Client: OpenSSL 1.0.2-bad (1.0.2k-dev)
+exit 1
+
