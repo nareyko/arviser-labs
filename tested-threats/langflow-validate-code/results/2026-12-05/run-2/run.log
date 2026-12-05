@@ -1,0 +1,58 @@
+13:28:28Z preflight: docker root /var/lib/docker, free 29 GB, budget 8 GB
+13:28:30Z pulled: curlimages/curl@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93 (24240729 bytes)
+13:28:30Z image present before this run, will not remove: nginx@sha256:755983e0e0e568e4c86297cc91485d7a6f9fb73e42d8a19cdba3eac9e8b8cfc9
+13:28:30Z image present before this run, will not remove: alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+13:28:53Z control/hung-port r1 exit 2
+13:28:54Z control/catchall-200 r1 exit 2
+13:28:54Z control/all-404 r1 exit 2
+13:28:59Z control/unknown-host r1 exit 2
+13:29:00Z control/waf-403 r1 exit 3
+13:29:00Z control/fake-exposed r1 exit 1
+13:29:00Z control/redirect-301 r1 exit 2
+13:29:00Z control/other-422 r1 exit 2
+13:29:01Z control/method-405 r1 exit 2
+13:29:01Z control/json-403-generic r1 exit 3
+13:29:01Z control/no-url r1 exit 2
+13:29:01Z control/hung-port r2 exit 2
+13:29:02Z control/catchall-200 r2 exit 2
+13:29:02Z control/all-404 r2 exit 2
+13:29:07Z control/unknown-host r2 exit 2
+13:29:07Z control/waf-403 r2 exit 3
+13:29:08Z control/fake-exposed r2 exit 1
+13:29:08Z control/redirect-301 r2 exit 2
+13:29:08Z control/other-422 r2 exit 2
+13:29:08Z control/method-405 r2 exit 2
+13:29:09Z control/json-403-generic r2 exit 3
+13:29:09Z control/no-url r2 exit 2
+13:29:09Z control/hung-port r3 exit 2
+13:29:09Z control/catchall-200 r3 exit 2
+13:29:10Z control/all-404 r3 exit 2
+13:29:15Z control/unknown-host r3 exit 2
+13:29:15Z control/waf-403 r3 exit 3
+13:29:15Z control/fake-exposed r3 exit 1
+13:29:16Z control/redirect-301 r3 exit 2
+13:29:16Z control/other-422 r3 exit 2
+13:29:16Z control/method-405 r3 exit 2
+13:29:16Z control/json-403-generic r3 exit 3
+13:29:16Z control/no-url r3 exit 2
+13:29:18Z disk: 29G free; docker images Images 41.11GB
+13:29:43Z pulled: langflowai/langflow@sha256:b199f02915addac2a835e9cd43a2f3e8d384380bc8a4b2e24bb9bb7e63be326a (2560851037 bytes)
+13:30:29Z direct/1.13.5/image-default r1 exit 2
+13:30:29Z direct/1.13.5/image-default r1: not ready (status=exited exit_code=3)
+13:30:30Z direct/1.13.5/auto-login-true r1 exit 0
+13:30:31Z direct/1.13.5/skip-auth r1 exit 1
+13:30:32Z direct/1.13.5/hardened r1 exit 0
+13:31:18Z direct/1.13.5/image-default r2 exit 2
+13:31:18Z direct/1.13.5/image-default r2: not ready (status=exited exit_code=3)
+13:31:19Z direct/1.13.5/auto-login-true r2 exit 0
+13:31:20Z direct/1.13.5/skip-auth r2 exit 1
+13:31:21Z direct/1.13.5/hardened r2 exit 0
+13:32:07Z direct/1.13.5/image-default r3 exit 2
+13:32:07Z direct/1.13.5/image-default r3: not ready (status=exited exit_code=3)
+13:32:08Z direct/1.13.5/auto-login-true r3 exit 0
+13:32:08Z direct/1.13.5/skip-auth r3 exit 1
+13:32:09Z direct/1.13.5/hardened r3 exit 0
+13:32:11Z removed our image langflowai/langflow@sha256:b199f02915addac2a835e9cd43a2f3e8d384380bc8a4b2e24bb9bb7e63be326a
+13:32:12Z disk: 29G free; docker images Images 41.11GB
+13:32:12Z removed our image curlimages/curl@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93
+13:32:12Z done: results/2026-12-05/run-2

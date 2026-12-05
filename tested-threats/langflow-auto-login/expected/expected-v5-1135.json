@@ -1,0 +1,119 @@
+{
+  "lab": "tested-threats/langflow-auto-login",
+  "record": [
+    "GHSA-fjgc-vj2f-77hm",
+    "CVE-2026-9103"
+  ],
+  "written_utc": "2026-12-05T13:23:59Z",
+  "written_before": "re-run on 1.13.5 (2026-12-05), before any 1.13.5 container started. Seen before writing: runs 3 to 5 (1.13.4) and the 1.13.5 registry config (LANGFLOW_AUTO_LOGIN=false, same as 1.13.4). Check v5 unchanged",
+  "supersedes": "expected-v4.json, kept; this file covers only the 1.13.5 re-run and the controls",
+  "test_version": "check-langflow-auto-login.sh v4 (2026-11-28): one informational output line removed; verdict logic unchanged from v2 and v3",
+  "runs_per_cell": 3,
+  "pass_rule": "a cell matches when every run gives the expected exit code; for EXPOSED cells also the lifetime within +-120 s and is_superuser true",
+  "unsure": [
+    "1.13.5 release notes were not read for auth changes before writing; any difference from 1.13.4 is reported as observed, not adjusted"
+  ],
+  "cells": [
+    {
+      "cell": "control/hung-port",
+      "deployment": "control",
+      "description": "TCP port that accepts and never answers",
+      "expect_verdict": "NOT_TESTED",
+      "expect_exit": 2
+    },
+    {
+      "cell": "control/catchall-200",
+      "deployment": "control",
+      "description": "200 HTML for every path",
+      "expect_verdict": "NOT_TESTED",
+      "expect_exit": 2
+    },
+    {
+      "cell": "control/all-404",
+      "deployment": "control",
+      "description": "404 for every path",
+      "expect_verdict": "NOT_TESTED",
+      "expect_exit": 2
+    },
+    {
+      "cell": "control/unknown-host",
+      "deployment": "control",
+      "description": "host name that does not resolve",
+      "expect_verdict": "NOT_TESTED",
+      "expect_exit": 2
+    },
+    {
+      "cell": "control/waf-403",
+      "deployment": "control",
+      "description": "403 plain text for every path",
+      "expect_verdict": "BLOCKED",
+      "expect_exit": 3
+    },
+    {
+      "cell": "control/fake-exposed",
+      "deployment": "control",
+      "description": "200 JSON with a marker access_token (positive control without Langflow)",
+      "expect_verdict": "EXPOSED",
+      "expect_exit": 1
+    },
+    {
+      "cell": "control/redirect-301",
+      "deployment": "control",
+      "description": "301 to https",
+      "expect_verdict": "NOT_TESTED",
+      "expect_exit": 2
+    },
+    {
+      "cell": "control/json-200-no-token",
+      "deployment": "control",
+      "description": "200 JSON without access_token",
+      "expect_verdict": "NOT_TESTED",
+      "expect_exit": 2
+    },
+    {
+      "cell": "control/no-url",
+      "deployment": "control",
+      "description": "no argument",
+      "expect_verdict": "NOT_TESTED",
+      "expect_exit": 2
+    },
+    {
+      "cell": "direct/1.13.5/image-default",
+      "deployment": "direct",
+      "version": "1.13.5",
+      "config": "image-default",
+      "expect_verdict": "NOT_TESTED",
+      "expect_exit": 2,
+      "why": "official image as shipped. Images from 1.10.2 set ENV LANGFLOW_AUTO_LOGIN=false (registry config; commit c6dbca308d, PR #13822); 1.10.0 does not. Changed in v4 from NOT_EXPOSED: in run 3 Langflow exited at startup with 'Username and password must be set' (3 of 3 runs), so the check has nothing to ask. Carried over from the 1.13.4 cell: 1.13.5 is expected to behave as 1.13.4"
+    },
+    {
+      "cell": "direct/1.13.5/package-default",
+      "deployment": "direct",
+      "version": "1.13.5",
+      "config": "package-default",
+      "expect_verdict": "NOT_TESTED",
+      "expect_exit": 2,
+      "why": "image variable removed (env -u), so the package default applies, as for pip or uv installs: True before 1.13.0, False from 1.13.0 (advisory, PR #14993). Changed in v4 from NOT_EXPOSED: in run 3 Langflow exited at startup with 'Username and password must be set' (3 of 3 runs), so the check has nothing to ask. Carried over from the 1.13.4 cell: 1.13.5 is expected to behave as 1.13.4"
+    },
+    {
+      "cell": "direct/1.13.5/auto-login-true",
+      "deployment": "direct",
+      "version": "1.13.5",
+      "config": "auto-login-true",
+      "expect_verdict": "EXPOSED",
+      "expect_exit": 1,
+      "why": "LANGFLOW_AUTO_LOGIN=true, as the Docker quickstart in the docs shows since PR #13822; the advisory says such deployments still issue the token by design. Carried over from the 1.13.4 cell: 1.13.5 is expected to behave as 1.13.4",
+      "expect_lifetime_s": 3600,
+      "expect_is_superuser": true
+    },
+    {
+      "cell": "direct/1.13.5/hardened",
+      "deployment": "direct",
+      "version": "1.13.5",
+      "config": "hardened",
+      "expect_verdict": "NOT_EXPOSED",
+      "expect_exit": 0,
+      "why": "LANGFLOW_AUTO_LOGIN=false, LANGFLOW_SUPERUSER and a random LANGFLOW_SUPERUSER_PASSWORD per run, LANGFLOW_CORS_ORIGINS=http://ui.lab.invalid. Carried over from the 1.13.4 cell: 1.13.5 is expected to behave as 1.13.4"
+    }
+  ]
+}

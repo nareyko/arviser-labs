@@ -1,0 +1,9 @@
+cell: control/fake-exposed
+run: 2
+utc: 2026-12-05T13:24:47Z
+$ sh check-langflow-auto-login.sh http://ctl-nginx:9004
+info: asked http://ctl-nginx:9004/api/v1/auto_login
+FAIL: EXPOSED. http://ctl-nginx:9004/api/v1/auto_login gave an access token to a request with no credentials (22 characters, not shown, discarded)
+fix: before upgrading or turning auto login off, follow https://docs.langflow.org/api-keys-and-authentication#upgrade-from-auto-login
+fix: do not fix a startup error by setting LANGFLOW_AUTO_LOGIN=true; revoke API keys you did not create and rotate stored provider keys
+exit: 1

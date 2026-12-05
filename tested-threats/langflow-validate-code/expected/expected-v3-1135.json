@@ -1,0 +1,126 @@
+{
+  "lab": "tested-threats/langflow-validate-code",
+  "record": [
+    "CVE-2025-3248",
+    "GHSA-rvqx-wpfh-mfx7",
+    "CVE-2026-0770",
+    "GHSA-g22f-v6f7-2hrh",
+    "CVE-2026-9198",
+    "GHSA-5wm9-vgmg-cjv6"
+  ],
+  "written_utc": "2026-12-05T13:23:59Z",
+  "written_before": "re-run on 1.13.5 (2026-12-05), before any 1.13.5 container started. Seen before writing: run 4 (1.13.4) and the 1.13.5 registry config. Check v2 unchanged",
+  "runs_per_cell": 3,
+  "pass_rule": "a cell matches when every run gives the expected exit code. The chain line (lab only) is compared separately and reported as chain_match",
+  "unsure": [
+    "1.13.5 release notes were not read for auth changes before writing; any difference from 1.13.4 is reported as observed, not adjusted"
+  ],
+  "cells": [
+    {
+      "cell": "control/hung-port",
+      "expect_verdict": "NOT_TESTED",
+      "expect_exit": 2,
+      "why": "TCP port that accepts and never answers"
+    },
+    {
+      "cell": "control/catchall-200",
+      "expect_verdict": "NOT_TESTED",
+      "expect_exit": 2,
+      "why": "200 HTML for every path"
+    },
+    {
+      "cell": "control/all-404",
+      "expect_verdict": "NOT_TESTED",
+      "expect_exit": 2,
+      "why": "404 for every path"
+    },
+    {
+      "cell": "control/unknown-host",
+      "expect_verdict": "NOT_TESTED",
+      "expect_exit": 2,
+      "why": "host name that does not resolve"
+    },
+    {
+      "cell": "control/waf-403",
+      "expect_verdict": "BLOCKED",
+      "expect_exit": 3,
+      "why": "403 plain text for every path"
+    },
+    {
+      "cell": "control/fake-exposed",
+      "expect_verdict": "EXPOSED",
+      "expect_exit": 1,
+      "why": "422 with loc body.code from nginx (positive control without Langflow)"
+    },
+    {
+      "cell": "control/redirect-301",
+      "expect_verdict": "NOT_TESTED",
+      "expect_exit": 2,
+      "why": "301 to https"
+    },
+    {
+      "cell": "control/other-422",
+      "expect_verdict": "NOT_TESTED",
+      "expect_exit": 2,
+      "why": "422 for a different field"
+    },
+    {
+      "cell": "control/method-405",
+      "expect_verdict": "NOT_TESTED",
+      "expect_exit": 2,
+      "why": "405 for POST"
+    },
+    {
+      "cell": "control/json-403-generic",
+      "expect_verdict": "BLOCKED",
+      "expect_exit": 3,
+      "why": "403 JSON 'Not authenticated', not a Langflow message"
+    },
+    {
+      "cell": "control/no-url",
+      "expect_verdict": "NOT_TESTED",
+      "expect_exit": 2,
+      "why": "no argument"
+    },
+    {
+      "cell": "direct/1.13.5/image-default",
+      "expect_verdict": "NOT_TESTED",
+      "expect_exit": 2,
+      "why": "image sets LANGFLOW_AUTO_LOGIN=false and no password; the pilot saw 1.13.4 exit at startup with 'Username and password must be set' (langflow-auto-login run 3). Nothing to ask. Carried over from the 1.13.4 cell: 1.13.5 is expected to behave as 1.13.4",
+      "deployment": "direct",
+      "version": "1.13.5",
+      "config": "image-default"
+    },
+    {
+      "cell": "direct/1.13.5/auto-login-true",
+      "expect_verdict": "NOT_EXPOSED",
+      "expect_exit": 0,
+      "why": "AUTO_LOGIN=true without skip: direct request refused with 403; auto_login token opens the route. Carried over from the 1.13.4 cell: 1.13.5 is expected to behave as 1.13.4",
+      "deployment": "direct",
+      "version": "1.13.5",
+      "config": "auto-login-true",
+      "expect_chain": "token=yes validate=422"
+    },
+    {
+      "cell": "direct/1.13.5/skip-auth",
+      "expect_verdict": "EXPOSED",
+      "expect_exit": 1,
+      "why": "AUTO_LOGIN=true and SKIP_AUTH_AUTO_LOGIN=true: superuser fallback in AuthService (service.py at v1.13.4). Carried over from the 1.13.4 cell: 1.13.5 is expected to behave as 1.13.4",
+      "deployment": "direct",
+      "version": "1.13.5",
+      "config": "skip-auth",
+      "expect_chain": "token=yes validate=422"
+    },
+    {
+      "cell": "direct/1.13.5/hardened",
+      "expect_verdict": "NOT_EXPOSED",
+      "expect_exit": 0,
+      "why": "AUTO_LOGIN=false with a password. Carried over from the 1.13.4 cell: 1.13.5 is expected to behave as 1.13.4",
+      "deployment": "direct",
+      "version": "1.13.5",
+      "config": "hardened",
+      "expect_chain": "token=no"
+    }
+  ],
+  "supersedes": "expected-v2.json, kept; this file covers only the 1.13.5 re-run and the controls"
+}

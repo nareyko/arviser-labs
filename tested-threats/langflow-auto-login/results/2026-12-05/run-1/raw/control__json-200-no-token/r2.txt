@@ -1,0 +1,7 @@
+cell: control/json-200-no-token
+run: 2
+utc: 2026-12-05T13:24:48Z
+$ sh check-langflow-auto-login.sh http://ctl-nginx:9006
+info: asked http://ctl-nginx:9006/api/v1/auto_login
+NOT TESTED: HTTP 200 without an access token. This may not be Langflow (a catch-all page, another app)
+exit: 2

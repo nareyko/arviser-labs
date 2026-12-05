@@ -1,0 +1,2 @@
+13:28:06Z preflight: docker root /var/lib/docker, free 29 GB, budget 8 GB
+13:28:06Z preflight: not enough free disk, stopping

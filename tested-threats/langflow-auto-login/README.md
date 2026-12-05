@@ -53,6 +53,10 @@ Proxy, 1.12.10 with `AUTO_LOGIN=true`: pass-through EXPOSED; a rule for the advi
 
 Same images by digest, check v4, `expected/EXPECTED-v4.md` written and committed first. Run 4 covered the controls, 1.10.0 and 1.12.10 (21 of 21 cells matched, 3 of 3 runs each). It was stopped before 1.13.4 because another lab on the host used the same container names; its 1.13.0 cells are kept but not used (`results/2026-11-28/run-4/NOTE.md`). Container names now carry the lab slug. Run 5 covered the controls, 1.13.0 and 1.13.4 (19 of 19 cells matched). Every verdict equals run 3.
 
+## Run of 2026-12-05: 1.13.5
+
+`results/2026-12-05/run-1`. Langflow 1.13.5 (released 2026-12-01) by digest `sha256:b199f02915addac2a835e9cd43a2f3e8d384380bc8a4b2e24bb9bb7e63be326a`, check v5, `expected/EXPECTED-v5-1135.md` and `expected-v5-1135.json` written first (2026-12-05T13:23:59Z in the JSON, 13:24:07Z in the note; the run started 13:24:13Z), each 1.13.5 cell with the 1.13.4 expectation. The controls and the four direct cells ran, 13 cells, 39 runs: all matched in 3 of 3 runs, 0 harness errors. 1.13.5 behaves as 1.13.4: the image default and the package default do not start, `AUTO_LOGIN=true` is EXPOSED (3,600 s access token, superuser), hardened is NOT EXPOSED. The image config is the same as 1.13.4 (`LANGFLOW_AUTO_LOGIN=false`). The proxy cells were not repeated (they run on 1.12.10 and 1.13.0 only). The run copy of `lab/run-lab.sh` only added the 1.13.5 digest (`run-1/run-lab.diff`). Container logs have lines removed for publication; the first line of each says how many.
+
 ## Surprises, kept
 
 1. **The advisory's path does not exist.** Langflow answers 404 for `/api/v1/login/auto_login` on every version we ran. The route is `/api/v1/auto_login` (login router with no prefix, `login.py` at v1.7.3, v1.9.6, v1.10.0, v1.12.10, v1.13.0, v1.13.4). The CVE record uses the same wrong path. Test v1 asked that path and gave NOT TESTED for all 12 runs of 1.10.0 (run 1). Fail closed held.

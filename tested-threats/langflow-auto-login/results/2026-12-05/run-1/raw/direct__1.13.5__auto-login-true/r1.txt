@@ -1,0 +1,10 @@
+cell: direct/1.13.5/auto-login-true
+run: 1
+utc: 2026-12-05T13:26:16Z
+$ sh check-langflow-auto-login.sh http://lf-auto-login-true:7860
+info: asked http://lf-auto-login-true:7860/api/v1/auto_login
+FAIL: EXPOSED. http://lf-auto-login-true:7860/api/v1/auto_login gave an access token to a request with no credentials (217 characters, not shown, discarded)
+fix: before upgrading or turning auto login off, follow https://docs.langflow.org/api-keys-and-authentication#upgrade-from-auto-login
+fix: do not fix a startup error by setting LANGFLOW_AUTO_LOGIN=true; revoke API keys you did not create and rotate stored provider keys
+exit: 1
+confirm: token_type_claim=access lifetime_s=3600 whoami_is_superuser=true

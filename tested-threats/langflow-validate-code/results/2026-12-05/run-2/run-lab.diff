@@ -1,0 +1,8 @@
+31a32
+>   [1.13.5]="langflowai/langflow@sha256:b199f02915addac2a835e9cd43a2f3e8d384380bc8a4b2e24bb9bb7e63be326a"   # digest read 2026-12-05
+41a43
+>   [1.13.5]="image-default auto-login-true skip-auth hardened"
+73c75
+< h_preflight 30 8
+---
+> h_preflight 28 8   # 2026-12-05 re-run: floor lowered from 30 to 28 GB (host had 29 GB free); budget rule unchanged

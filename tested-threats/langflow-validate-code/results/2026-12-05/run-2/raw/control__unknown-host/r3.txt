@@ -1,0 +1,6 @@
+cell: control/unknown-host
+run: 3
+utc: 2026-12-05T13:29:15Z
+$ sh check-langflow-validate-code.sh http://no-such-host.lab.invalid:7860
+NOT TESTED: no HTTP answer from http://no-such-host.lab.invalid:7860/api/v1/validate/code (curl exit 6)
+exit: 2

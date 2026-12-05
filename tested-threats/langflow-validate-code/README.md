@@ -56,6 +56,16 @@ Run 4 used check version 2 (`expected/EXPECTED-v2.md`, written before run 3). Ea
 
 Container logs under `results/` are copies with some lines removed for publication; the first line of each says how many. Full logs are kept privately.
 
+## Run of 2026-12-05: 1.13.5
+
+`results/2026-12-05/run-2` (run 1 stopped at the disk preflight before any container started). Langflow 1.13.5 (released 2026-12-01) by digest `sha256:b199f02915addac2a835e9cd43a2f3e8d384380bc8a4b2e24bb9bb7e63be326a`, the same four setups as 1.13.4, check v2, `expected/EXPECTED-v3-1135.md` and `expected-v3-1135.json` written first (2026-12-05T13:23:59Z in the JSON, 13:24:07Z in the note; the run started 13:28:28Z), each 1.13.5 cell with the 1.13.4 expectation. 15 cells (4 Langflow, 11 controls), 45 runs: all matched in 3 of 3 runs, 0 harness errors, no code sent.
+
+| Version | Image default | `AUTO_LOGIN=true` | `AUTO_LOGIN=true` + `SKIP_AUTH_AUTO_LOGIN=true` | Hardened |
+| --- | --- | --- | --- | --- |
+| 1.13.5 | does not start (no password) | NOT EXPOSED; token opens it | EXPOSED | NOT EXPOSED (auto_login 403, no token) |
+
+The run copy of `lab/run-lab.sh` added the 1.13.5 digest and setups and lowered the disk floor from 30 to 28 GB (`run-2/run-lab.diff`, `run-2/NOTE.md`). Container logs have lines removed for publication as in the earlier runs.
+
 ## What the lab shows that the records do not say
 
 1. **The 1.3.0 fix put a login check on the route, and the default settings answered it.** With automatic login on (the default of 1.3.0 and 1.5.0, image or package), Langflow 1.3.0 treats a request with no key as the superuser (`api_key_security` at 1.3.0), and so does 1.5.0, where `LANGFLOW_SKIP_AUTH_AUTO_LOGIN` defaults to true. The CVE-2025-3248 records say "prior to 1.3.0". Langflow's docs at 1.6.0 say the same as the lab: "In Langflow versions earlier than 1.5, if `LANGFLOW_AUTO_LOGIN=True` ... API requests don't require a Langflow API key." So this is documented behaviour, not a new weakness.

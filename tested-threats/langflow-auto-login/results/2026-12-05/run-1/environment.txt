@@ -1,0 +1,14 @@
+date_utc: 2026-12-05T13:24:13Z
+docker: 29.10.0
+kernel: 7.0.0-43-generic
+runs_per_cell: 3
+versions: 1.13.5
+expected-v5-1135.json sha256: 58395f764924649dbaa605ad60848032fa1c90ce765a72579086d2ac6f9f768b
+EXPECTED-v5-1135.md sha256: b309b70f87f244fdbd00ed6875ee75d4b480bba2b5d6adf8f36a08fa96850e5c
+check script sha256: bce00625c71182c12f9ee23ad74bf877fbce3c83404c57b3ea5659378a15417d
+confirm script sha256: 53967eb766b030daa807a1d9993fecb64ae24eba7cc6fb0861121678a9852535
+run-lab.sh sha256: 04973f6c751ba79db82af2846520d5c65c773c313c676976674ec9ba1eb37001
+harness lib.sh sha256: 2192bc386d831d5892ea6bda6f4609ec16c3464f4e3eed2b134a4d6cd476d141
+network: arviser-langflow-auto-login-net internal=true
+langflow 1.13.5 langflowai/langflow@sha256:b199f02915addac2a835e9cd43a2f3e8d384380bc8a4b2e24bb9bb7e63be326a id=sha256:08a0eeee0a75f5efc62ad3e8548d028b0c21fccd2f9c59d92d602a9667ec0344 size=2560851037
+langflow 1.13.5 image env: LANGFLOW_HOST=0.0.0.0 LANGFLOW_PORT=7860 LANGFLOW_AUTO_LOGIN=false 
