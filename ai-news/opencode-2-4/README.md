@@ -4,9 +4,18 @@ Status: run on 2026-12-06 (three runs; see `results/2026-12-06/`). Read `docs/re
 
 - Protocol (six checks, commands, how to read each result): `docs/protocol.md`
 - Expectations, written and hashed before any run: `docs/expectations.md` + `expectations.sha256`
-- Harness rules reused from `labs/tested-threats/harness/lib.sh` (sourced, not copied).
+- Harness rules reused from `tested-threats/harness/lib.sh` in this repository (sourced, not copied).
 
 Code MIT (`labs/tested-threats/LICENSE` applies); results CC BY 4.0.
+
+## Differences between the recorded run and this copy
+
+The runs were made from the working copy before this folder was published. Three things changed on the way, so checksums recorded during the runs will not all match the files here:
+
+- The `SHA256SUMS` files and the script hashes in `environment.txt` were written during the runs. The `run.log` files were then edited (a local path replaced by `<lab>`) and the scripts under `lab/scripts/` were edited (paths and wording for this repository), so those hashes no longer match.
+- The raw files `asset.body` (the vendor's web app script, three copies of 1.09 MB) and `ollama.log` were left out on purpose, and the dry-run folders were not copied. `SHA256SUMS` still lists them.
+- `docs/expectations.md` is unchanged. Its hash (`docs/expectations.sha256`) was recorded before the first run and still matches.
+
 
 ## What runs where
 
