@@ -1,0 +1,5 @@
+{"http_ports": [80, 8080, 11434, 4318], "kind": "start", "self_ip": "10.231.24.2", "static": {"mcp.lab": "10.231.24.4", "ollama.lab": "10.231.24.3", "recorder.lab": "10.231.24.2", "registry.lab": "10.231.24.2"}, "tls_ports": [443, 8443, 4317], "utc": "2026-12-06T15:35:02Z"}
+{"client": "10.231.24.3", "kind": "dns", "name": "ollama.com", "proto": "udp", "qtype": 1, "utc": "2026-12-06T15:35:03Z"}
+{"client": "10.231.24.3", "kind": "dns", "name": "ollama.com", "proto": "udp", "qtype": 28, "utc": "2026-12-06T15:35:03Z"}
+{"client": "10.231.24.3", "kind": "tls", "port": 443, "sni": "ollama.com", "tls": true, "utc": "2026-12-06T15:35:03Z"}
+{"client": "10.231.24.3", "kind": "tls", "port": 443, "sni": "ollama.com", "tls": true, "utc": "2026-12-06T15:35:03Z"}

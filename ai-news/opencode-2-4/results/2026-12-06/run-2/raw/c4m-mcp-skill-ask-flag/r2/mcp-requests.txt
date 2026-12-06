@@ -1,0 +1,3 @@
+{"utc":"2026-12-06T18:28:46.597Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["server/discover"]}
+{"utc":"2026-12-06T18:28:46.605Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["subscriptions/listen"]}
+{"utc":"2026-12-06T18:28:46.626Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["skills/list"]}

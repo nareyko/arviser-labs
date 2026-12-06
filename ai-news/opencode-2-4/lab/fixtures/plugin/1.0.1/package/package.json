@@ -1,0 +1,8 @@
+{
+  "name": "arviser-lab-marker-plugin",
+  "version": "1.0.1",
+  "type": "module",
+  "license": "MIT",
+  "description": "Arviser lab fixture: writes one marker file naming its version when loaded. Served only by the lab's local registry.",
+  "exports": { ".": "./index.js" }
+}

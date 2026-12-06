@@ -1,0 +1,8 @@
+// Lab config: vendor defaults plus the minimum to reach the local model.
+// No permissions, no plugins, no MCP servers. Copied to /root/.config/opencode/opencode.jsonc.
+{
+  "providers": {
+    "ollama": { "settings": { "baseURL": "http://ollama.lab:11434/v1" } }
+  },
+  "model": "ollama/qwen3:8b"
+}

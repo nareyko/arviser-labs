@@ -1,0 +1,13 @@
+date_utc: 2026-12-06T18:35:29Z
+what: c1-serve-root (probe-root.sh) repeats: 3
+docker: 29.10.0  kernel: 7.0.0-43-generic
+image: ghcr.io/anomalyco/opencode@sha256:43f16071bfdb76c734c30d9b93d56cbfd6702846f821ac28ada5d2dc386ba15a id=sha256:e3711dd8e2c7db45bbee274d1a6e72fcf743bc06ef66757b34cbe4f5ce08f232
+image: arviser-lab/oc24-tools:1 id=sha256:5d12cd403488feceb48ec6851f78e4b011f81fe1a316dfa44d625de40451f0be
+model server: not started (serve does not need it)
+expectations.md sha256: 8c3f733c8ff653b9f79924032b274958c83472ae942dcd5c148694cd65751030
+sha256 6a416d4120fcfe75f1118c6167f87bbca4d8a31ab4b1788b3d4b0f33ed271487 labs/ai-news/opencode-2-4/lab/scripts/probe-root.sh
+sha256 1743b561ae65719ee208717658a4e761ae151486b3cca108c77b224807c249a8 labs/ai-news/opencode-2-4/lab/scripts/lib-oc.sh
+sha256 532835ec22c2e69bdcde6ee3dd3c11accc9c5e527257ebf94ead037e3330acc9 labs/ai-news/opencode-2-4/lab/scripts/env.sh
+sha256 2192bc386d831d5892ea6bda6f4609ec16c3464f4e3eed2b134a4d6cd476d141 labs/tested-threats/harness/lib.sh
+sha256 eff53680ce3c2aa6cbcc3b2a575b1ce5f6cd636f468db8e555fbd236f36f7962 labs/ai-news/opencode-2-4/lab/config/base.jsonc
+sha256 3d43a728faf13951f012948bbc20af202878ca44cf3f47a66c5d3a42d92f83f8 labs/ai-news/opencode-2-4/lab/images/tools/recorder.py

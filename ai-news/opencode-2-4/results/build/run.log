@@ -1,0 +1,27 @@
+15:21:35Z preflight: docker root /var/lib/docker, free 164 GB, budget 12 GB
+15:21:35Z build start
+15:21:44Z pulled: ghcr.io/anomalyco/opencode@sha256:43f16071bfdb76c734c30d9b93d56cbfd6702846f821ac28ada5d2dc386ba15a (291558095 bytes)
+15:22:30Z pulled: ollama/ollama@sha256:8079c3b9ed3c128e1eb2f5f59157f5ad895b7050eb8a9fcd4c06f496b282c3fd (5136820535 bytes)
+15:22:33Z built arviser-lab/oc24-tools:1 sha256:02501e3376cc06b4e7c643f98b9b24fc96639d9893678fc6d3072e4a61aab8b5 51866316
+15:22:33Z built arviser-lab/oc24-mcp-skills:1 sha256:292854726eef1a80bdfde37d9fde905800565ec5fc6b79054e09010e6151caad 244555945
+15:22:48Z disk: 158G free; docker images Images 60.52GB
+15:22:48Z build done
+15:23:08Z preflight: docker root /var/lib/docker, free 158 GB, budget 12 GB
+15:23:08Z build start
+15:23:08Z image present before this run, will not remove: ghcr.io/anomalyco/opencode@sha256:43f16071bfdb76c734c30d9b93d56cbfd6702846f821ac28ada5d2dc386ba15a
+15:23:08Z image present before this run, will not remove: ollama/ollama@sha256:8079c3b9ed3c128e1eb2f5f59157f5ad895b7050eb8a9fcd4c06f496b282c3fd
+15:23:10Z built arviser-lab/oc24-tools:1 sha256:5d12cd403488feceb48ec6851f78e4b011f81fe1a316dfa44d625de40451f0be 51866316
+15:23:10Z built arviser-lab/oc24-mcp-skills:1 sha256:0e7530c6c4e51cc110f59d391f80daf4b2b897afd2db548bb44fb51967fbb594 244555865
+15:23:21Z disk: 158G free; docker images Images 60.54GB
+15:23:21Z build done
+15:28:53Z preflight: docker root /var/lib/docker, free 158 GB, budget 8 GB
+15:28:53Z pulling qwen3:8b
+15:29:49Z model ready: qwen3:8b 500a1f067a9f 5.2 GB Less than a second ago 
+15:40:37Z preflight: docker root /var/lib/docker, free 153 GB, budget 12 GB
+15:40:37Z build start
+15:40:37Z image present before this run, will not remove: ghcr.io/anomalyco/opencode@sha256:43f16071bfdb76c734c30d9b93d56cbfd6702846f821ac28ada5d2dc386ba15a
+15:40:37Z image present before this run, will not remove: ollama/ollama@sha256:8079c3b9ed3c128e1eb2f5f59157f5ad895b7050eb8a9fcd4c06f496b282c3fd
+15:40:38Z built arviser-lab/oc24-tools:1 sha256:5d12cd403488feceb48ec6851f78e4b011f81fe1a316dfa44d625de40451f0be 51866316
+15:40:38Z built arviser-lab/oc24-mcp-skills:1 sha256:0e7530c6c4e51cc110f59d391f80daf4b2b897afd2db548bb44fb51967fbb594 244555865
+15:40:49Z disk: 153G free; docker images Images 60.54GB
+15:40:49Z build done

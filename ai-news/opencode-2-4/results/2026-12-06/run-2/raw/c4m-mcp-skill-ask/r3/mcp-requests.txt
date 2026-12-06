@@ -1,0 +1,2 @@
+{"utc":"2026-12-06T18:25:41.840Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["server/discover"]}
+{"utc":"2026-12-06T18:25:41.848Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["subscriptions/listen"]}

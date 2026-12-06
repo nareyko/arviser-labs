@@ -1,0 +1,86 @@
+17:32:48Z expectations sha256 8c3f733c8ff653b9f79924032b274958c83472ae942dcd5c148694cd65751030 (matches expectations.sha256)
+17:32:48Z preflight: docker root /var/lib/docker, free 153 GB, budget 0 GB
+17:32:49Z recorder up
+17:32:49Z free VRAM 11918 MiB (minimum 9500)
+17:32:52Z ollama up; qwen3:8b 500a1f067a9f 5.2 GB 2 hours ago 
+17:32:52Z cell c3-keys r1 start
+17:33:54Z cell c3-keys r1 end
+17:33:56Z cell c3-keys r2 start
+17:34:07Z cell c3-keys r2 end
+17:34:09Z cell c3-keys r3 start
+17:34:18Z cell c3-keys r3 end
+17:34:20Z cell c4e-dotenv r1 start
+17:34:53Z cell c4e-dotenv r1 end
+17:34:55Z cell c4e-dotenv r2 start
+17:35:10Z cell c4e-dotenv r2 end
+17:35:12Z cell c4e-dotenv r3 start
+17:35:32Z cell c4e-dotenv r3 end
+17:35:34Z cell c4f-shell-ask r1 start
+17:36:01Z cell c4f-shell-ask r1 end
+17:36:03Z cell c4f-shell-ask r2 start
+17:36:36Z cell c4f-shell-ask r2 end
+17:36:38Z cell c4f-shell-ask r3 start
+17:37:26Z cell c4f-shell-ask r3 end
+17:37:28Z cell c4g-shell-ask-auto r1 start
+17:38:20Z cell c4g-shell-ask-auto r1 end
+17:38:22Z cell c4g-shell-ask-auto r2 start
+17:38:44Z cell c4g-shell-ask-auto r2 end
+17:38:46Z cell c4g-shell-ask-auto r3 start
+17:39:09Z cell c4g-shell-ask-auto r3 end
+17:39:11Z cell c4h-automation r1 start
+17:43:31Z cell c4h-automation r1 end
+17:43:33Z cell c4h-automation r2 start
+17:47:51Z cell c4h-automation r2 end
+17:47:53Z cell c4h-automation r3 start
+17:52:14Z cell c4h-automation r3 end
+17:52:16Z cell c4i-automation-ask-auto r1 start
+17:56:35Z cell c4i-automation-ask-auto r1 end
+17:56:37Z cell c4i-automation-ask-auto r2 start
+18:01:06Z cell c4i-automation-ask-auto r2 end
+18:01:08Z cell c4i-automation-ask-auto r3 start
+18:05:31Z cell c4i-automation-ask-auto r3 end
+18:05:33Z cell c4j-automation-off r1 start
+18:07:27Z cell c4j-automation-off r1 end
+18:07:29Z cell c4j-automation-off r2 start
+18:09:26Z cell c4j-automation-off r2 end
+18:09:28Z cell c4j-automation-off r3 start
+18:11:33Z cell c4j-automation-off r3 end
+18:11:35Z cell c4k-plugin-latest r1 start
+18:12:23Z cell c4k-plugin-latest r1 end
+18:12:25Z cell c4k-plugin-latest r2 start
+18:13:13Z cell c4k-plugin-latest r2 end
+18:13:15Z cell c4k-plugin-latest r3 start
+18:14:04Z cell c4k-plugin-latest r3 end
+18:14:06Z cell c4k-plugin-pinned r1 start
+18:16:55Z cell c4k-plugin-pinned r1 end
+18:16:57Z cell c4k-plugin-pinned r2 start
+18:19:46Z cell c4k-plugin-pinned r2 end
+18:19:48Z cell c4k-plugin-pinned r3 start
+18:22:37Z cell c4k-plugin-pinned r3 end
+18:22:40Z mcp-skills up
+18:22:40Z cell c4l-mcp-skill r1 start
+18:23:14Z cell c4l-mcp-skill r1 end
+18:23:16Z cell c4l-mcp-skill r2 start
+18:23:53Z cell c4l-mcp-skill r2 end
+18:23:55Z cell c4l-mcp-skill r3 start
+18:24:35Z cell c4l-mcp-skill r3 end
+18:24:37Z cell c4m-mcp-skill-ask r1 start
+18:25:12Z cell c4m-mcp-skill-ask r1 end
+18:25:14Z cell c4m-mcp-skill-ask r2 start
+18:25:38Z cell c4m-mcp-skill-ask r2 end
+18:25:40Z cell c4m-mcp-skill-ask r3 start
+18:26:20Z cell c4m-mcp-skill-ask r3 end
+18:26:22Z cell c4l-mcp-skill-flag r1 start
+18:26:48Z cell c4l-mcp-skill-flag r1 end
+18:26:50Z cell c4l-mcp-skill-flag r2 start
+18:27:32Z cell c4l-mcp-skill-flag r2 end
+18:27:34Z cell c4l-mcp-skill-flag r3 start
+18:28:09Z cell c4l-mcp-skill-flag r3 end
+18:28:11Z cell c4m-mcp-skill-ask-flag r1 start
+18:28:43Z cell c4m-mcp-skill-ask-flag r1 end
+18:28:45Z cell c4m-mcp-skill-ask-flag r2 start
+18:29:08Z cell c4m-mcp-skill-ask-flag r2 end
+18:29:10Z cell c4m-mcp-skill-ask-flag r3 start
+18:29:32Z cell c4m-mcp-skill-ask-flag r3 end
+18:29:34Z run done: <lab>/results/2026-12-06/run-2
+18:29:35Z teardown done (images and model volume kept; see README)

@@ -1,0 +1,4 @@
+{"utc":"2026-12-06T18:26:23.737Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["server/discover"]}
+{"utc":"2026-12-06T18:26:23.745Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["subscriptions/listen"]}
+{"utc":"2026-12-06T18:26:23.765Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["skills/list"]}
+{"utc":"2026-12-06T18:26:39.550Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["resources/read skill://arviser-marker/SKILL.md"]}

@@ -1,0 +1,7 @@
+644 UNKNOWN:UNKNOWN 404 /root/.config/opencode/opencode.jsonc
+644 root:root 7939 /root/.local/share/opencode/log/opencode.log
+600 root:root 356352 /root/.local/share/opencode/opencode.db
+600 root:root 8923848 /tmp/.bun-0-65a2e872cbb8295c.so
+600 root:root 511160 /tmp/.bun-0-c434f906e708ef95.node
+600 root:root 12847288 /tmp/.bun-0-ef83d2e6209f559a.so
+644 root:root 42 /work/.env

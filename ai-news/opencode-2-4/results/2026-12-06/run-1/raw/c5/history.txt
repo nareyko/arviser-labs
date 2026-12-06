@@ -1,0 +1,8 @@
+0B	ENTRYPOINT ["opencode"]
+8.92MB	RUN |1 BUN_RUNTIME_TRANSPILER_CACHE_PATH=0 /bin/sh -c ln -s opencode /usr/local/bin/opencode2 && opencode --version && opencode2 --version # buildkit
+271MB	COPY dist/cli-linux-x64-baseline-musl/bin/opencode /usr/local/bin/opencode # buildkit
+3MB	RUN |1 BUN_RUNTIME_TRANSPILER_CACHE_PATH=0 /bin/sh -c apk add --no-cache libgcc libstdc++ # buildkit
+0B	ENV BUN_RUNTIME_TRANSPILER_CACHE_PATH=0
+0B	ARG BUN_RUNTIME_TRANSPILER_CACHE_PATH=0
+0B	CMD ["/bin/sh"]
+8.46MB	ADD alpine-minirootfs-3.25.0-x86_64.tar.gz / # buildkit

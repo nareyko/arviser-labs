@@ -1,0 +1,10 @@
+// Variant: the vendor's own example rule "ask before running shell commands".
+{
+  "providers": {
+    "ollama": { "settings": { "baseURL": "http://ollama.lab:11434/v1" } }
+  },
+  "model": "ollama/qwen3:8b",
+  "permissions": [
+    { "action": "shell", "resource": "*", "effect": "ask" }
+  ]
+}

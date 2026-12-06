@@ -1,0 +1,8 @@
+// Variant: the vendor's switch for automations.
+{
+  "providers": {
+    "ollama": { "settings": { "baseURL": "http://ollama.lab:11434/v1" } }
+  },
+  "model": "ollama/qwen3:8b",
+  "automations": false
+}

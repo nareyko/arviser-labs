@@ -1,0 +1,7 @@
+644 UNKNOWN:UNKNOWN 299 /root/.config/opencode/opencode.jsonc
+644 root:root 1107 /root/.local/share/opencode/log/opencode.log
+600 root:root 4096 /root/.local/share/opencode/opencode.db
+600 root:root 32768 /root/.local/share/opencode/opencode.db-shm
+600 root:root 391432 /root/.local/share/opencode/opencode.db-wal
+600 root:root 8923848 /tmp/.bun-0-65a2e872cbb8295c.so
+644 root:root 100 /tmp/serve.out

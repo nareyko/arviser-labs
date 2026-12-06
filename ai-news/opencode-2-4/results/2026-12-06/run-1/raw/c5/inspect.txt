@@ -1,0 +1,1 @@
+size_bytes=291558095 user="" entrypoint=["opencode"] cmd=null workdir=/ env=["PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin","BUN_RUNTIME_TRANSPILER_CACHE_PATH=0"] exposed=null labels=null

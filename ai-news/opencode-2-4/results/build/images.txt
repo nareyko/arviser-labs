@@ -1,0 +1,8 @@
+date_utc: 2026-12-06T15:40:48Z
+docker: 29.10.0
+image: ghcr.io/anomalyco/opencode@sha256:43f16071bfdb76c734c30d9b93d56cbfd6702846f821ac28ada5d2dc386ba15a id=sha256:e3711dd8e2c7db45bbee274d1a6e72fcf743bc06ef66757b34cbe4f5ce08f232 size_bytes=291558095
+image: ollama/ollama@sha256:8079c3b9ed3c128e1eb2f5f59157f5ad895b7050eb8a9fcd4c06f496b282c3fd id=sha256:c4cec4c4da9ac78ba2462eafd09da98a50299420de5df3bce7c3e49c0f9a880a size_bytes=5136820535
+image: arviser-lab/oc24-tools:1 id=sha256:5d12cd403488feceb48ec6851f78e4b011f81fe1a316dfa44d625de40451f0be size_bytes=51866316
+image: arviser-lab/oc24-mcp-skills:1 id=sha256:0e7530c6c4e51cc110f59d391f80daf4b2b897afd2db548bb44fb51967fbb594 size_bytes=244555865
+aa34093434155d392a95e9c3f2e090cbcd2d5a74e6e846a49d330ca96ec1cd50  fixtures/plugin/1.0.0/pkg.tgz
+d94605f3db563c01b8dd61f2e251ccf3e87ae5df839bc39fb0a3992f7d73a4cb  fixtures/plugin/1.0.1/pkg.tgz

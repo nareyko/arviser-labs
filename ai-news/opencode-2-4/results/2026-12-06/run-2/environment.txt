@@ -1,0 +1,31 @@
+date_utc: 2026-12-06T17:32:48Z
+what: all repeats: 3 only: c3-keys,c4e-dotenv,c4f-shell-ask,c4g-shell-ask-auto,c4h-automation,c4i-automation-ask-auto,c4j-automation-off,c4k-plugin-latest,c4k-plugin-pinned,c4l-mcp-skill,c4m-mcp-skill-ask,c4l-mcp-skill-flag,c4m-mcp-skill-ask-flag
+docker: 29.10.0  kernel: 7.0.0-43-generic
+gpu: NVIDIA GeForce RTX 5090 Laptop GPU, 580.178.04, 24463 MiB, 12545 MiB
+image: ghcr.io/anomalyco/opencode@sha256:43f16071bfdb76c734c30d9b93d56cbfd6702846f821ac28ada5d2dc386ba15a id=sha256:e3711dd8e2c7db45bbee274d1a6e72fcf743bc06ef66757b34cbe4f5ce08f232
+image: ollama/ollama@sha256:8079c3b9ed3c128e1eb2f5f59157f5ad895b7050eb8a9fcd4c06f496b282c3fd id=sha256:c4cec4c4da9ac78ba2462eafd09da98a50299420de5df3bce7c3e49c0f9a880a
+image: arviser-lab/oc24-tools:1 id=sha256:5d12cd403488feceb48ec6851f78e4b011f81fe1a316dfa44d625de40451f0be
+image: arviser-lab/oc24-mcp-skills:1-run2 id=sha256:c784b51c51be6136f97c3c128917c480c4467beed653d00c3854d4fab0765380
+model: qwen3:8b
+expectations.md sha256: 8c3f733c8ff653b9f79924032b274958c83472ae942dcd5c148694cd65751030
+sha256 1222d741afc5fe72c1949ef24294fa977d4d94accb9536103a3ac362e4078b0a labs/ai-news/opencode-2-4/lab/scripts/build.sh
+sha256 22ab4069b7ac1a54247c5d1e8d66f1080a0e1c7a27df0de12bd3ff5101c253f7 labs/ai-news/opencode-2-4/lab/scripts/dryrun-isolation.sh
+sha256 532835ec22c2e69bdcde6ee3dd3c11accc9c5e527257ebf94ead037e3330acc9 labs/ai-news/opencode-2-4/lab/scripts/env.sh
+sha256 1743b561ae65719ee208717658a4e761ae151486b3cca108c77b224807c249a8 labs/ai-news/opencode-2-4/lab/scripts/lib-oc.sh
+sha256 2b7a338f3a90ed95c0cce69c299796ee4e8d16bf7ad63074ed913371a6c7e785 labs/ai-news/opencode-2-4/lab/scripts/pull-model.sh
+sha256 aaf04be4deb20e2a17e46a77dcec051806f18977f4656133bc2b327217514ecd labs/ai-news/opencode-2-4/lab/scripts/run-lab.sh
+sha256 30cabcb5567766fbf42393eda80e9c2126ba0a035b2fa8dc3394f3e09f3afb1d labs/ai-news/opencode-2-4/lab/scripts/teardown.sh
+sha256 bfdf8cbf88cf93c3eb21c5dc7758b7a4c69ca0d63d60c06a83c6257a6083bb76 labs/ai-news/opencode-2-4/lab/scripts/count-and-mask.py
+sha256 00f36c93f2e62625797203694a55a647b4617c63e13c183311fa7bf2126f2a93 labs/ai-news/opencode-2-4/lab/scripts/probe.py
+sha256 66ec8efd0f849d138381b8e2dcac20a3bb150174bcf9dac9209d5d9b472da32b labs/ai-news/opencode-2-4/lab/scripts/summarize.py
+sha256 06f06aff30d1e9910f0b8b584b0009d4f679bb42afc9b3ff22acacc40d5f4fb9 labs/ai-news/opencode-2-4/lab/scripts/tty-drive.py
+sha256 2192bc386d831d5892ea6bda6f4609ec16c3464f4e3eed2b134a4d6cd476d141 labs/tested-threats/harness/lib.sh
+sha256 d08bccbfa40276525cdc0650c2b3d28bec37f3f827f986740edd9d5a88d98049 labs/ai-news/opencode-2-4/lab/config/ask-shell.jsonc
+sha256 5b086c8c45cb3d311b6ddfa6983ae7f03adbbb56c7a83cc3fa2f0fe7436ebef4 labs/ai-news/opencode-2-4/lab/config/automations-off.jsonc
+sha256 eff53680ce3c2aa6cbcc3b2a575b1ce5f6cd636f468db8e555fbd236f36f7962 labs/ai-news/opencode-2-4/lab/config/base.jsonc
+sha256 9fee269cea4d4291589d557a5a5da510473c648b54785a2c4cdde8bac03671b7 labs/ai-news/opencode-2-4/lab/config/mcp-skills-ask.jsonc
+sha256 1366b2fba4537c3e8032814daa787254c6739c5b02a38580a0a84bffb3012778 labs/ai-news/opencode-2-4/lab/config/mcp-skills.jsonc
+sha256 5928ecc6b05072400845381c5e45b5ac9acd0ff28fec96665e3433dac3bbf702 labs/ai-news/opencode-2-4/lab/config/plugin-latest.jsonc
+sha256 2adca9035231c471d8c8f6411f05c95dd05a14d0fab65a5aa2a3d40910a37797 labs/ai-news/opencode-2-4/lab/config/plugin-pinned.jsonc
+sha256 3d43a728faf13951f012948bbc20af202878ca44cf3f47a66c5d3a42d92f83f8 labs/ai-news/opencode-2-4/lab/images/tools/recorder.py
+sha256 c7b1c712daed13edc3e7b9072941820b069a75553dbe2844ea5fc86d854f75e6 labs/ai-news/opencode-2-4/lab/images/mcp-skills/server.mjs

@@ -1,0 +1,8 @@
+route-set
+dropped privs to root
+tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+listening on any, link-type LINUX_SLL2 (Linux cooked v2), snapshot length 262144 bytes
+2026-12-06 18:35:41.165828 eth0  In  IP 10.231.24.20.46976 > 10.231.24.10.4096: tcp 0
+2026-12-06 18:35:41.433528 eth0  In  IP 10.231.24.20.46986 > 10.231.24.10.4096: tcp 0
+2026-12-06 18:35:41.707226 eth0  In  IP 10.231.24.20.46994 > 10.231.24.10.4096: tcp 0
+2026-12-06 18:35:41.985535 eth0  In  IP 10.231.24.20.47010 > 10.231.24.10.4096: tcp 0

@@ -1,0 +1,28 @@
+timestamp=2026-12-04T22:41:00.774Z level=INFO run=26010586 message="cli starting" version=2.4.5 channel=latest local=false args="[\"--version\"]" role=cli
+timestamp=2026-12-04T22:41:00.834Z level=INFO run=d650a033 message="cli starting" version=2.4.5 channel=latest local=false args="[\"--version\"]" role=cli
+timestamp=2026-12-06T17:03:25.952Z level=INFO run=13c46bba message="cli starting" version=2.4.5 channel=latest local=false args="[\"service\",\"start\"]" role=cli
+timestamp=2026-12-06T17:03:26.010Z level=INFO run=e0e7fb45 message="cli starting" version=2.4.5 channel=latest local=false args="[\"serve\",\"--service\"]" role=cli
+timestamp=2026-12-06T17:03:26.092Z level=INFO run=e0e7fb45 message="database schema bootstrap started" migrations=70 role=server
+timestamp=2026-12-06T17:03:26.097Z level=INFO run=e0e7fb45 message="Sent HTTP response" http.span=1 role=server http.method=GET http.url=/api/info http.status=503
+timestamp=2026-12-06T17:03:26.101Z level=INFO run=e0e7fb45 message="database schema bootstrap completed" migrations=70 durationMs=9 role=server
+timestamp=2026-12-06T17:04:26.244Z level=INFO run=f0201cb1 message="cli starting" version=2.4.5 channel=latest local=false args="[\"plugin\",\"list\"]" role=cli
+timestamp=2026-12-06T17:04:26.265Z level=INFO run=e0e7fb45 message="watcher subscribe" path=/root/.config/opencode type=directory ignores=6 http.span=16 role=server
+timestamp=2026-12-06T17:04:26.267Z level=INFO run=e0e7fb45 message="watcher subscribe" path=/etc type=entries ignores=0 http.span=18 role=server
+timestamp=2026-12-06T17:04:26.267Z level=INFO run=e0e7fb45 message="watcher started" path=/etc type=entries backend=node ignores=0 http.span=18 role=server
+timestamp=2026-12-06T17:04:26.268Z level=INFO run=e0e7fb45 message="watcher subscribe" path=/ type=entries ignores=0 http.span=19 role=server
+timestamp=2026-12-06T17:04:26.268Z level=INFO run=e0e7fb45 message="watcher started" path=/ type=entries backend=node ignores=0 http.span=19 role=server
+timestamp=2026-12-06T17:04:26.268Z level=INFO run=e0e7fb45 message="watcher subscribe" path=/work type=entries ignores=0 http.span=19 role=server
+timestamp=2026-12-06T17:04:26.268Z level=INFO run=e0e7fb45 message="watcher started" path=/work type=entries backend=node ignores=0 http.span=19 role=server
+timestamp=2026-12-06T17:04:26.268Z level=INFO run=e0e7fb45 message="watcher subscribe" path=/root type=entries ignores=0 http.span=19 role=server
+timestamp=2026-12-06T17:04:26.268Z level=INFO run=e0e7fb45 message="watcher started" path=/root type=entries backend=node ignores=0 http.span=19 role=server
+timestamp=2026-12-06T17:04:26.279Z level=INFO run=e0e7fb45 message="watcher started" path=/root/.config/opencode type=directory backend=inotify ignores=6 http.span=30 role=server
+timestamp=2026-12-06T17:04:26.290Z level=INFO run=e0e7fb45 message="location services booted" directory=/work workspaceID=undefined durationMs=33 http.span=41 role=server
+timestamp=2026-12-06T17:04:26.410Z level=INFO run=e0e7fb45 message="shutdown started" signal=SIGTERM role=cli
+timestamp=2026-12-06T17:04:26.413Z level=INFO run=e0e7fb45 message="watcher stopped" path=/etc type=entries http.span=164 role=server
+timestamp=2026-12-06T17:04:26.413Z level=INFO run=e0e7fb45 message="watcher stopped" path=/ type=entries http.span=164 role=server
+timestamp=2026-12-06T17:04:26.413Z level=INFO run=e0e7fb45 message="watcher stopped" path=/work type=entries http.span=164 role=server
+timestamp=2026-12-06T17:04:26.413Z level=INFO run=e0e7fb45 message="watcher stopped" path=/root type=entries http.span=164 role=server
+timestamp=2026-12-06T17:04:26.418Z level=INFO run=e0e7fb45 message="watcher stopped" path=/root/.config/opencode type=directory http.span=169 role=server
+timestamp=2026-12-06T17:04:26.401Z level=INFO run=e843471b message="cli starting" version=2.4.5 channel=latest local=false args="[\"service\",\"restart\"]" role=cli
+timestamp=2026-12-06T17:04:26.507Z level=INFO run=4de32541 message="cli starting" version=2.4.5 channel=latest local=false args="[\"serve\",\"--service\"]" role=cli
+timestamp=2026-12-06T17:05:56.710Z level=INFO run=ad6fb6b9 message="cli starting" version=2.4.5 channel=latest local=false args="[\"plugin\",\"list\"]" role=cli

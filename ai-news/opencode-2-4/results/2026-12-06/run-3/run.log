@@ -1,0 +1,11 @@
+18:35:29Z expectations sha256 8c3f733c8ff653b9f79924032b274958c83472ae942dcd5c148694cd65751030 (matches expectations.sha256)
+18:35:29Z preflight: docker root /var/lib/docker, free 171 GB, budget 0 GB
+18:35:29Z recorder up
+18:35:29Z cell c1-serve-root r1 start
+18:35:35Z cell c1-serve-root r1 end
+18:35:37Z cell c1-serve-root r2 start
+18:35:42Z cell c1-serve-root r2 end
+18:35:44Z cell c1-serve-root r3 start
+18:35:49Z cell c1-serve-root r3 end
+18:35:51Z run-3 done: <lab>/results/2026-12-06/run-3
+18:35:51Z teardown done

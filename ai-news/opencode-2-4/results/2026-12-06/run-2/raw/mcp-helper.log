@@ -1,0 +1,35 @@
+{"event":"skills-loaded","uris":["skill://arviser-marker/SKILL.md"]}
+mcp-skills ready
+{"utc":"2026-12-06T18:22:41.564Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["server/discover"]}
+{"utc":"2026-12-06T18:22:41.593Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["subscriptions/listen"]}
+{"utc":"2026-12-06T18:23:18.172Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["server/discover"]}
+{"utc":"2026-12-06T18:23:18.179Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["subscriptions/listen"]}
+{"utc":"2026-12-06T18:23:56.285Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["server/discover"]}
+{"utc":"2026-12-06T18:23:56.293Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["subscriptions/listen"]}
+{"utc":"2026-12-06T18:24:38.078Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["server/discover"]}
+{"utc":"2026-12-06T18:24:38.086Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["subscriptions/listen"]}
+{"utc":"2026-12-06T18:25:15.733Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["server/discover"]}
+{"utc":"2026-12-06T18:25:15.740Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["subscriptions/listen"]}
+{"utc":"2026-12-06T18:25:41.840Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["server/discover"]}
+{"utc":"2026-12-06T18:25:41.848Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["subscriptions/listen"]}
+{"utc":"2026-12-06T18:26:23.737Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["server/discover"]}
+{"utc":"2026-12-06T18:26:23.745Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["subscriptions/listen"]}
+{"utc":"2026-12-06T18:26:23.765Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["skills/list"]}
+{"utc":"2026-12-06T18:26:39.550Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["resources/read skill://arviser-marker/SKILL.md"]}
+{"utc":"2026-12-06T18:26:51.646Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["server/discover"]}
+{"utc":"2026-12-06T18:26:51.653Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["subscriptions/listen"]}
+{"utc":"2026-12-06T18:26:51.674Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["skills/list"]}
+{"utc":"2026-12-06T18:27:22.720Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["resources/read skill://arviser-marker/SKILL.md"]}
+{"utc":"2026-12-06T18:27:35.251Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["server/discover"]}
+{"utc":"2026-12-06T18:27:35.259Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["subscriptions/listen"]}
+{"utc":"2026-12-06T18:27:35.284Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["skills/list"]}
+{"utc":"2026-12-06T18:28:00.813Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["resources/read skill://arviser-marker/SKILL.md"]}
+{"utc":"2026-12-06T18:28:13.011Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["server/discover"]}
+{"utc":"2026-12-06T18:28:13.019Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["subscriptions/listen"]}
+{"utc":"2026-12-06T18:28:13.039Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["skills/list"]}
+{"utc":"2026-12-06T18:28:46.597Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["server/discover"]}
+{"utc":"2026-12-06T18:28:46.605Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["subscriptions/listen"]}
+{"utc":"2026-12-06T18:28:46.626Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["skills/list"]}
+{"utc":"2026-12-06T18:29:11.555Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["server/discover"]}
+{"utc":"2026-12-06T18:29:11.563Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["subscriptions/listen"]}
+{"utc":"2026-12-06T18:29:11.583Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["skills/list"]}

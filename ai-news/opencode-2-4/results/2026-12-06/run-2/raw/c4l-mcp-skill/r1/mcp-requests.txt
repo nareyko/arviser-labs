@@ -1,0 +1,4 @@
+{"event":"skills-loaded","uris":["skill://arviser-marker/SKILL.md"]}
+mcp-skills ready
+{"utc":"2026-12-06T18:22:41.564Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["server/discover"]}
+{"utc":"2026-12-06T18:22:41.593Z","event":"request","method":"POST","url":"/mcp?codemode=false","rpc":["subscriptions/listen"]}

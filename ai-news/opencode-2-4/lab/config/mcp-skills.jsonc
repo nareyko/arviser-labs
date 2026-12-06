@@ -1,0 +1,12 @@
+// Variant: one remote MCP server in the lab network that serves one versioned skill.
+{
+  "providers": {
+    "ollama": { "settings": { "baseURL": "http://ollama.lab:11434/v1" } }
+  },
+  "model": "ollama/qwen3:8b",
+  "mcp": {
+    "servers": {
+      "lab": { "type": "remote", "url": "http://mcp.lab:8765/mcp", "oauth": false }
+    }
+  }
+}

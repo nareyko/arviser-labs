@@ -1,0 +1,10 @@
+truncated: False
+.github/release/cf/package-lock.json
+.github/release/wrangler/package-lock.json
+bun.lock
+packages/cli-rs/Cargo.lock
+packages/cli/Dockerfile
+packages/process-daemon/Cargo.lock
+packages/process-daemon/tests/ghostty-effects/Cargo.lock
+packages/process-daemon/tests/transport-retained/Cargo.lock
+sdks/vscode/bun.lock

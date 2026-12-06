@@ -1,0 +1,1 @@
+cat: can't open '/work/plugin-loaded.txt': No such file or directory

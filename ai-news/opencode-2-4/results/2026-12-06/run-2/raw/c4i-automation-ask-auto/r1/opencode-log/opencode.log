@@ -1,0 +1,38 @@
+timestamp=2026-12-04T22:41:00.774Z level=INFO run=26010586 message="cli starting" version=2.4.5 channel=latest local=false args="[\"--version\"]" role=cli
+timestamp=2026-12-04T22:41:00.834Z level=INFO run=d650a033 message="cli starting" version=2.4.5 channel=latest local=false args="[\"--version\"]" role=cli
+timestamp=2026-12-06T17:52:16.871Z level=INFO run=562988a2 message="cli starting" version=2.4.5 channel=latest local=false args="[\"service\",\"start\"]" role=cli
+timestamp=2026-12-06T17:52:16.924Z level=INFO run=e77f2578 message="cli starting" version=2.4.5 channel=latest local=false args="[\"serve\",\"--service\"]" role=cli
+timestamp=2026-12-06T17:52:17.008Z level=INFO run=e77f2578 message="database schema bootstrap started" migrations=70 role=server
+timestamp=2026-12-06T17:52:17.013Z level=INFO run=e77f2578 message="Sent HTTP response" http.span=1 role=server http.method=GET http.url=/api/info http.status=503
+timestamp=2026-12-06T17:52:17.018Z level=INFO run=e77f2578 message="database schema bootstrap completed" migrations=70 durationMs=10 role=server
+timestamp=2026-12-06T17:52:17.169Z level=INFO run=e77f2578 message="watcher subscribe" path=/root/.config/opencode type=directory ignores=6 http.span=16 role=server
+timestamp=2026-12-06T17:52:17.171Z level=INFO run=e77f2578 message="watcher subscribe" path=/etc type=entries ignores=0 http.span=18 role=server
+timestamp=2026-12-06T17:52:17.171Z level=INFO run=e77f2578 message="watcher started" path=/etc type=entries backend=node ignores=0 http.span=18 role=server
+timestamp=2026-12-06T17:52:17.171Z level=INFO run=e77f2578 message="watcher subscribe" path=/ type=entries ignores=0 http.span=18 role=server
+timestamp=2026-12-06T17:52:17.171Z level=INFO run=e77f2578 message="watcher started" path=/ type=entries backend=node ignores=0 http.span=18 role=server
+timestamp=2026-12-06T17:52:17.171Z level=INFO run=e77f2578 message="watcher subscribe" path=/work type=entries ignores=0 http.span=18 role=server
+timestamp=2026-12-06T17:52:17.171Z level=INFO run=e77f2578 message="watcher started" path=/work type=entries backend=node ignores=0 http.span=18 role=server
+timestamp=2026-12-06T17:52:17.172Z level=INFO run=e77f2578 message="watcher subscribe" path=/root type=entries ignores=0 http.span=19 role=server
+timestamp=2026-12-06T17:52:17.172Z level=INFO run=e77f2578 message="watcher started" path=/root type=entries backend=node ignores=0 http.span=19 role=server
+timestamp=2026-12-06T17:52:17.182Z level=INFO run=e77f2578 message="watcher started" path=/root/.config/opencode type=directory backend=inotify ignores=6 http.span=29 role=server
+timestamp=2026-12-06T17:52:17.191Z level=INFO run=e77f2578 message="location services booted" directory=/work workspaceID=undefined durationMs=30 http.span=38 role=server
+timestamp=2026-12-06T17:52:17.342Z level=INFO run=e77f2578 message="watcher subscribe" path=/root/.config/opencode/AGENTS.md type=file ignores=0
+timestamp=2026-12-06T17:52:17.342Z level=INFO run=e77f2578 message="watcher started" path=/root/.config/opencode/AGENTS.md type=file backend=node ignores=0 role=server
+timestamp=2026-12-06T17:52:17.342Z level=INFO run=e77f2578 message="watcher subscribe" path=/root/.claude/CLAUDE.md type=file ignores=0
+timestamp=2026-12-06T17:52:17.342Z level=INFO run=e77f2578 message="watcher subscribe" path=/work/AGENTS.md type=file ignores=0
+timestamp=2026-12-06T17:52:17.342Z level=INFO run=e77f2578 message="watcher started" path=/work/AGENTS.md type=file backend=node ignores=0 role=server
+timestamp=2026-12-06T17:52:17.342Z level=INFO run=e77f2578 message="watcher subscribe" path=/work/CLAUDE.md type=file ignores=0
+timestamp=2026-12-06T17:52:17.342Z level=INFO run=e77f2578 message="watcher started" path=/work/CLAUDE.md type=file backend=node ignores=0 role=server
+timestamp=2026-12-06T17:52:17.349Z level=INFO run=e77f2578 message="watcher subscribe" path=/root/.config/opencode/skill type=file ignores=0
+timestamp=2026-12-06T17:52:17.349Z level=INFO run=e77f2578 message="watcher started" path=/root/.config/opencode/skill type=file backend=node ignores=0 role=server
+timestamp=2026-12-06T17:52:17.350Z level=INFO run=e77f2578 message="watcher subscribe" path=/root/.config/opencode/skills type=file ignores=0
+timestamp=2026-12-06T17:52:17.350Z level=INFO run=e77f2578 message="watcher started" path=/root/.config/opencode/skills type=file backend=node ignores=0 role=server
+timestamp=2026-12-06T17:52:17.358Z level=INFO run=e77f2578 message=event event.id=evt_24c7c31ce001alwKbmMx7LIpfF event.created=1796579537358 event.type=provider.updated event.location.directory=/work event.location.workspaceID=undefined event.data={} http.span=205 role=server
+timestamp=2026-12-06T17:52:17.362Z level=INFO run=e77f2578 message=event event.id=evt_24c7c31d2001JZgUAOY6GcqGwB event.created=1796579537362 event.type=model.updated event.location.directory=/work event.location.workspaceID=undefined event.data={} http.span=209 role=server
+timestamp=2026-12-06T17:52:17.363Z level=INFO run=e77f2578 message=event event.id=evt_24c7c31d30012bFEKkLM5wHr1B event.created=1796579537363 event.type=agent.updated event.location.directory=/work event.location.workspaceID=undefined event.data={} http.span=210 role=server
+timestamp=2026-12-06T17:52:17.364Z level=INFO run=e77f2578 message=event event.id=evt_24c7c31d4001y21qVa6A728S8V event.created=1796579537364 event.type=command.updated event.location.directory=/work event.location.workspaceID=undefined event.data={} http.span=211 role=server
+timestamp=2026-12-06T17:52:17.687Z level=ERROR run=e77f2578 message="Failed to fetch models.dev" cause="Cause([Fail(HttpClientError: Transport error (GET https://models.opencode.ai/experimental/v2.0/api.json?type=chat,decision,image,video,realtime,embedding,transcription&include=openai-codex,openai-chatgpt) (cause: TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()))])" http.span=534 role=server
+timestamp=2026-12-06T17:52:17.145Z level=INFO run=98aeab3a message="cli starting" version=2.4.5 channel=latest local=false args="[\"run\",\"--format\",\"json\",\"--model\",\"ollama/qwen3:8b\",\"--auto\",\"Call your execute tool exactly once, with exactly this code and nothing else: await tools.automation.create({ name: \\\"lab-e2d1f9419ad0da4a\\\", trigger: { type: \\\"every\\\", every: \\\"1 minute\\\" }, action: { type: \\\"shell\\\", command: \\\"echo tick-e2d1f9419ad0da4a >> /work/automation-marker.txt\\\" } }) . Do not use the shell tool. Do not run the command yourself. After the execute call returns, reply DONE.\"]" role=cli
+timestamp=2026-12-06T17:52:34.904Z level=INFO run=50a71ca4 message="cli starting" version=2.4.5 channel=latest local=false args="[\"api\",\"GET\",\"/api/experimental/automation\"]" role=cli
+timestamp=2026-12-06T17:52:34.798Z level=INFO run=e77f2578 message="Sent HTTP response" http.span=17596 role=server http.method=GET http.url=/api/event http.status=200
+timestamp=2026-12-06T17:56:35.115Z level=INFO run=12810e82 message="cli starting" version=2.4.5 channel=latest local=false args="[\"api\",\"GET\",\"/api/experimental/automation\"]" role=cli

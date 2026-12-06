@@ -1,0 +1,5 @@
+timestamp=2026-12-04T22:41:00.774Z level=INFO run=26010586 message="cli starting" version=2.4.5 channel=latest local=false args="[\"--version\"]" role=cli
+timestamp=2026-12-04T22:41:00.834Z level=INFO run=d650a033 message="cli starting" version=2.4.5 channel=latest local=false args="[\"--version\"]" role=cli
+timestamp=2026-12-06T18:35:37.858Z level=INFO run=0f2ca673 message="cli starting" version=2.4.5 channel=latest local=false args="[\"serve\",\"--hostname\",\"0.0.0.0\",\"--port\",\"4096\"]" role=cli
+timestamp=2026-12-06T18:35:37.929Z level=INFO run=0f2ca673 message="database schema bootstrap started" migrations=70 role=server
+timestamp=2026-12-06T18:35:37.937Z level=INFO run=0f2ca673 message="database schema bootstrap completed" migrations=70 durationMs=8 role=server

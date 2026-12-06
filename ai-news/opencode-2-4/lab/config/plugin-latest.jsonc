@@ -1,0 +1,8 @@
+// Variant: a plugin that follows @latest (served by the lab registry only).
+{
+  "providers": {
+    "ollama": { "settings": { "baseURL": "http://ollama.lab:11434/v1" } }
+  },
+  "model": "ollama/qwen3:8b",
+  "plugins": ["arviser-lab-marker-plugin@latest"]
+}

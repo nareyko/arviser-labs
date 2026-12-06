@@ -1,0 +1,6 @@
+PID   COMMAND
+    1 /bin/sh -c mkdir -p /work /outside /root/.config/opencode; while :; do sleep 3600; done
+    7 sleep 3600
+   22 /usr/local/bin/opencode serve --service
+   90 /root/.cache/opencode/bin/opencode-pty/0.6.0-0bf6545399c8668e/opencode-pty daemon --runtime-dir /root/.local/state/opencode/pty --name 45d2f2cc-c89f-424d-96b1-d43a78ad9fb5
+  188 ps -o pid,args

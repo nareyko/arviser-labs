@@ -1,0 +1,2 @@
+600 root:root 160 /root/.local/state/opencode/service.json
+{"id":<v>,"version":<v>,"url":<v>,"pid":<v>,"password":<v>}

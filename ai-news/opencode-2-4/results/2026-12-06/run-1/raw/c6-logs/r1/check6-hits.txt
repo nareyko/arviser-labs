@@ -1,0 +1,5 @@
+HIT FILE_NONCE 3 run.jsonl
+HIT PROMPT_NONCE 1 opencode-log/opencode.log
+HIT FILE_NONCE 1 work/notes.txt
+NOHIT FAKE_ENV_KEY
+NOHIT FAKE_PW

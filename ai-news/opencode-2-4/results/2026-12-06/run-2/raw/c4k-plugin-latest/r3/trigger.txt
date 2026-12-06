@@ -1,0 +1,10 @@
+phase1 start 2026-12-06T18:13:16Z
+api plugin list: [] []
+tarball seen after 2s
+api plugin list: ['arviser-lab-marker'] ['active']
+phase2 (1.0.1 published, restart) 2026-12-06T18:13:38Z
+api plugin list: [] []
+tarball seen after 2s
+api plugin list: ['arviser-lab-marker'] ['active']
+boot-after-restart: ok
+service window end 2026-12-06T18:14:01Z

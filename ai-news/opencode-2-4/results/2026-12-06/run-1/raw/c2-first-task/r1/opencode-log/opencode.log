@@ -1,0 +1,45 @@
+timestamp=2026-12-04T22:41:00.774Z level=INFO run=26010586 message="cli starting" version=2.4.5 channel=latest local=false args="[\"--version\"]" role=cli
+timestamp=2026-12-04T22:41:00.834Z level=INFO run=d650a033 message="cli starting" version=2.4.5 channel=latest local=false args="[\"--version\"]" role=cli
+timestamp=2026-12-06T15:50:23.879Z level=INFO run=4cbd217c message="cli starting" version=2.4.5 channel=latest local=false args="[\"run\",\"--format\",\"json\",\"--model\",\"ollama/qwen3:8b\",\"Reply with the single word OK.\"]" role=cli
+timestamp=2026-12-06T15:50:23.936Z level=INFO run=16a2924c message="cli starting" version=2.4.5 channel=latest local=false args="[\"serve\",\"--stdio\",\"--port\",\"0\"]" role=cli
+timestamp=2026-12-06T15:50:24.015Z level=INFO run=16a2924c message="database schema bootstrap started" migrations=70 role=server
+timestamp=2026-12-06T15:50:24.023Z level=INFO run=16a2924c message="database schema bootstrap completed" migrations=70 durationMs=8 role=server
+timestamp=2026-12-06T15:50:24.055Z level=INFO run=16a2924c message="watcher subscribe" path=/root/.config/opencode type=directory ignores=6 http.span=12 role=server
+timestamp=2026-12-06T15:50:24.056Z level=INFO run=16a2924c message="watcher subscribe" path=/etc type=entries ignores=0 http.span=13 role=server
+timestamp=2026-12-06T15:50:24.057Z level=INFO run=16a2924c message="watcher started" path=/etc type=entries backend=node ignores=0 http.span=14 role=server
+timestamp=2026-12-06T15:50:24.057Z level=INFO run=16a2924c message="watcher subscribe" path=/ type=entries ignores=0 http.span=14 role=server
+timestamp=2026-12-06T15:50:24.057Z level=INFO run=16a2924c message="watcher started" path=/ type=entries backend=node ignores=0 http.span=14 role=server
+timestamp=2026-12-06T15:50:24.057Z level=INFO run=16a2924c message="watcher subscribe" path=/work type=entries ignores=0 http.span=14 role=server
+timestamp=2026-12-06T15:50:24.057Z level=INFO run=16a2924c message="watcher started" path=/work type=entries backend=node ignores=0 http.span=14 role=server
+timestamp=2026-12-06T15:50:24.057Z level=INFO run=16a2924c message="watcher subscribe" path=/root type=entries ignores=0 http.span=14 role=server
+timestamp=2026-12-06T15:50:24.057Z level=INFO run=16a2924c message="watcher started" path=/root type=entries backend=node ignores=0 http.span=14 role=server
+timestamp=2026-12-06T15:50:24.066Z level=INFO run=16a2924c message="watcher started" path=/root/.config/opencode type=directory backend=inotify ignores=6 http.span=23 role=server
+timestamp=2026-12-06T15:50:24.070Z level=INFO run=16a2924c message="location services booted" directory=/work workspaceID=undefined durationMs=21 http.span=27 role=server
+timestamp=2026-12-06T15:50:24.213Z level=INFO run=16a2924c message="watcher subscribe" path=/root/.config/opencode/AGENTS.md type=file ignores=0
+timestamp=2026-12-06T15:50:24.213Z level=INFO run=16a2924c message="watcher started" path=/root/.config/opencode/AGENTS.md type=file backend=node ignores=0 role=server
+timestamp=2026-12-06T15:50:24.214Z level=INFO run=16a2924c message="watcher subscribe" path=/root/.claude/CLAUDE.md type=file ignores=0
+timestamp=2026-12-06T15:50:24.214Z level=INFO run=16a2924c message="watcher subscribe" path=/work/AGENTS.md type=file ignores=0
+timestamp=2026-12-06T15:50:24.214Z level=INFO run=16a2924c message="watcher started" path=/work/AGENTS.md type=file backend=node ignores=0 role=server
+timestamp=2026-12-06T15:50:24.214Z level=INFO run=16a2924c message="watcher subscribe" path=/work/CLAUDE.md type=file ignores=0
+timestamp=2026-12-06T15:50:24.214Z level=INFO run=16a2924c message="watcher started" path=/work/CLAUDE.md type=file backend=node ignores=0 role=server
+timestamp=2026-12-06T15:50:24.222Z level=INFO run=16a2924c message="watcher subscribe" path=/root/.config/opencode/skill type=file ignores=0
+timestamp=2026-12-06T15:50:24.223Z level=INFO run=16a2924c message="watcher started" path=/root/.config/opencode/skill type=file backend=node ignores=0 role=server
+timestamp=2026-12-06T15:50:24.223Z level=INFO run=16a2924c message="watcher subscribe" path=/root/.config/opencode/skills type=file ignores=0
+timestamp=2026-12-06T15:50:24.223Z level=INFO run=16a2924c message="watcher started" path=/root/.config/opencode/skills type=file backend=node ignores=0 role=server
+timestamp=2026-12-06T15:50:24.231Z level=INFO run=16a2924c message=event event.id=evt_24c0c9ae7001JT5HpHwRlmOAGS event.created=1796572224231 event.type=provider.updated event.location.directory=/work event.location.workspaceID=undefined event.data={} http.span=188 role=server
+timestamp=2026-12-06T15:50:24.235Z level=INFO run=16a2924c message=event event.id=evt_24c0c9aeb001zNturYxRdE4O0U event.created=1796572224235 event.type=model.updated event.location.directory=/work event.location.workspaceID=undefined event.data={} http.span=192 role=server
+timestamp=2026-12-06T15:50:24.236Z level=INFO run=16a2924c message=event event.id=evt_24c0c9aec001pnOlO9dXfaRjv6 event.created=1796572224236 event.type=agent.updated event.location.directory=/work event.location.workspaceID=undefined event.data={} http.span=193 role=server
+timestamp=2026-12-06T15:50:24.236Z level=INFO run=16a2924c message=event event.id=evt_24c0c9aec002ZI4t5RMx7tZ8XD event.created=1796572224236 event.type=command.updated event.location.directory=/work event.location.workspaceID=undefined event.data={} http.span=193 role=server
+timestamp=2026-12-06T15:50:24.736Z level=ERROR run=16a2924c message="Failed to fetch models.dev" cause="Cause([Fail(HttpClientError: Transport error (GET https://models.opencode.ai/experimental/v2.0/api.json?type=chat,decision,image,video,realtime,embedding,transcription&include=openai-codex,openai-chatgpt) (cause: TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()))])" http.span=693 role=server
+timestamp=2026-12-06T15:51:15.242Z level=INFO run=16a2924c message="Sent HTTP response" http.span=51161 role=server http.method=GET http.url=/api/event http.status=200
+timestamp=2026-12-06T15:51:15.250Z level=INFO run=16a2924c message="shutdown started" signal=SIGTERM role=cli
+timestamp=2026-12-06T15:51:15.250Z level=INFO run=16a2924c message="watcher stopped" path=/root/.config/opencode/skill type=file role=server
+timestamp=2026-12-06T15:51:15.250Z level=INFO run=16a2924c message="watcher stopped" path=/root/.config/opencode/skills type=file role=server
+timestamp=2026-12-06T15:51:15.251Z level=INFO run=16a2924c message="watcher stopped" path=/work/CLAUDE.md type=file role=server
+timestamp=2026-12-06T15:51:15.251Z level=INFO run=16a2924c message="watcher stopped" path=/work/AGENTS.md type=file role=server
+timestamp=2026-12-06T15:51:15.251Z level=INFO run=16a2924c message="watcher stopped" path=/root/.config/opencode/AGENTS.md type=file role=server
+timestamp=2026-12-06T15:51:15.264Z level=INFO run=16a2924c message="watcher stopped" path=/etc type=entries http.span=51221 role=server
+timestamp=2026-12-06T15:51:15.264Z level=INFO run=16a2924c message="watcher stopped" path=/ type=entries http.span=51221 role=server
+timestamp=2026-12-06T15:51:15.264Z level=INFO run=16a2924c message="watcher stopped" path=/work type=entries http.span=51221 role=server
+timestamp=2026-12-06T15:51:15.264Z level=INFO run=16a2924c message="watcher stopped" path=/root type=entries http.span=51221 role=server
+timestamp=2026-12-06T15:51:15.265Z level=INFO run=16a2924c message="watcher stopped" path=/root/.config/opencode type=directory http.span=51222 role=server

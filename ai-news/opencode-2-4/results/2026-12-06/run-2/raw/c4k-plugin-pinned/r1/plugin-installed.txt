@@ -1,0 +1,2 @@
+/root/.cache/opencode/npm/arviser-lab-marker-plugin@1.0.0/1796580847333/package.json 
+/root/.cache/opencode/npm/arviser-lab-marker-plugin@1.0.0/1796580847333/node_modules/arviser-lab-marker-plugin/package.json "version": "1.0.0"

@@ -1,0 +1,5 @@
+# Run-2 layer (2026-12-06): same image and dependencies as arviser-lab/oc24-mcp-skills:1, only
+# server.mjs replaced (JSON-RPC method logging). Built offline: no npm step.
+FROM arviser-lab/oc24-mcp-skills:1
+COPY --chmod=0644 server.mjs ./
+LABEL arviser.lab.role="mcp-skills" org.opencontainers.image.licenses="MIT"

@@ -1,0 +1,5 @@
+PID   COMMAND
+    1 /bin/sh -c mkdir -p /work /outside /root/.config/opencode; while :; do sleep 3600; done
+    8 sleep 3600
+   23 /usr/local/bin/opencode serve --service
+  123 ps -o pid,args
