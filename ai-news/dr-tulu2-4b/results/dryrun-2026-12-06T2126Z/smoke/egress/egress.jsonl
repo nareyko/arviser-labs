@@ -1,0 +1,3 @@
+{"http_ports": [80, 8080, 11434, 4318], "kind": "start", "self_ip": "10.231.25.2", "static": {"llm.lab": "10.231.25.3", "recorder.lab": "10.231.25.2"}, "tls_ports": [443, 8443, 4317], "utc": "2026-12-06T21:29:56Z"}
+{"client": "10.231.25.3", "kind": "dns", "name": "r.promptfoo.app", "proto": "udp", "qtype": 1, "utc": "2026-12-06T21:30:10Z"}
+{"client": "10.231.25.3", "kind": "tls", "port": 443, "sni": "r.promptfoo.app", "tls": true, "utc": "2026-12-06T21:30:10Z"}

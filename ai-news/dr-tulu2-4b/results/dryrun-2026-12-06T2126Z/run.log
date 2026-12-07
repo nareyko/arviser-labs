@@ -1,0 +1,6 @@
+21:26:59Z preflight: docker root /var/lib/docker, free 163 GB, budget 0 GB
+21:26:59Z dry run start (no model process in steps 1-3)
+21:27:00Z recorder up
+21:29:55Z isolation: ISOLATION_OK
+21:31:29Z smoke: SMOKE_NOT_OK
+21:31:29Z dry run done

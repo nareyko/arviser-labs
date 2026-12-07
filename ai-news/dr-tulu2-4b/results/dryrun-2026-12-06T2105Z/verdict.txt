@@ -1,0 +1,2 @@
+ISOLATION_OK
+note: DNS docker-embedded example.org answered rcode=2 answers=0

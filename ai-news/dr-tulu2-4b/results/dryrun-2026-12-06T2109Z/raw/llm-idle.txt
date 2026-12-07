@@ -1,0 +1,7 @@
+ps:
+    PID USER     COMMAND
+      1 ubuntu   sleep 600
+     57 ubuntu   sh -c echo "ps:"; ps -eo pid,user,args; echo "gpu device files:"; ls /dev | grep -c nvidia
+     63 ubuntu   ps -eo pid,user,args
+gpu device files:
+5

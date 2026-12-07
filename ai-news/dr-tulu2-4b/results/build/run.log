@@ -1,0 +1,77 @@
+20:55:12Z preflight: docker root /var/lib/docker, free 168 GB, budget 6 GB
+20:55:12Z build start
+20:55:12Z image present before this run, will not remove: ubuntu@sha256:73b999393d07f2bf65a40373778a44dc9a6d54ad7718d29247d8ff9413c4d6a8
+20:55:12Z image present before this run, will not remove: node@sha256:e9f565d32859f0cbfb52125eafe8be39390f24dac302dc3cdf566e8ba3ab21ee
+20:55:12Z image present before this run, will not remove: alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+20:55:16Z built arviser-lab/drt2-tools:1 sha256:84ece7b4bca65b2c5d6f2174debf1d6632ba8cbec0b6f95db40feee38363a329 51866316
+20:55:16Z built arviser-lab/drt2-llama:1 sha256:e87264c01f998cb7f2b79d214bcf61b9e6637c730654b8d36419c3655cdcfe34 79454738
+Traceback (most recent call last):
+  File "<string>", line 18, in <module>
+    get(e["LLAMA_URL"], "/work/llama/llama.tgz", e["LLAMA_SHA256"])
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 10, in get
+    b = r.read(1 << 20)
+  File "/usr/lib/python3.14/http/client.py", line 494, in read
+    s = self.fp.read(amt)
+  File "/usr/lib/python3.14/socket.py", line 729, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.14/ssl.py", line 1315, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/ssl.py", line 1149, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+20:56:47Z preflight: docker root /var/lib/docker, free 168 GB, budget 6 GB
+20:56:47Z build start
+20:56:47Z image present before this run, will not remove: ubuntu@sha256:73b999393d07f2bf65a40373778a44dc9a6d54ad7718d29247d8ff9413c4d6a8
+20:56:47Z image present before this run, will not remove: node@sha256:e9f565d32859f0cbfb52125eafe8be39390f24dac302dc3cdf566e8ba3ab21ee
+20:56:47Z image present before this run, will not remove: alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+20:56:47Z built arviser-lab/drt2-tools:1 sha256:84ece7b4bca65b2c5d6f2174debf1d6632ba8cbec0b6f95db40feee38363a329 51866316
+20:56:47Z built arviser-lab/drt2-llama:1 sha256:e87264c01f998cb7f2b79d214bcf61b9e6637c730654b8d36419c3655cdcfe34 79454738
+downloaded llama.tgz c323a44a7a6433740d7079f8b16e4296ac1eb9807d9a6446ea80e2f512e84680
+downloaded cudart.tgz e5fcb8926bd9125a6a2d13997186b8b5e5cc367e0164957a07f41b79a4224e00
+downloaded allenai_DR-Tulu2-4B-Q4_K_M.gguf 06507ef35b9f538131b44a64bf49708578ecc615747a51edaba4d45e7e51dc08
+downloaded prompt.json f49da799caf0cc7d0536f2c40c6183f9b2c7e314065e41716641c6a5675ae348
+downloaded search-description.txt e8618c2ab3d903b2399eef62aaeaffabf438d64ba65fad06457fb902f8ddbe3d
+downloaded webterminal-description.txt f01384f74eb23b57aff174d0b2a110d932a19400479fff6bb6fb86a1d5746de9
+downloaded final-warning.txt ea0d50b3cc68a8d87b12b96528e17e5c582b94d061c26d0d917fe4999f5965fe
+llama-server at /work/llama/llama-b12282/llama-server
+20:58:37Z promptfoo 0.125.1
+20:58:59Z disk: 163G free; docker images Images 62.89GB
+20:58:59Z build done
+21:13:21Z preflight: docker root /var/lib/docker, free 163 GB, budget 6 GB
+21:13:21Z build start
+21:13:21Z image present before this run, will not remove: ubuntu@sha256:73b999393d07f2bf65a40373778a44dc9a6d54ad7718d29247d8ff9413c4d6a8
+21:13:21Z image present before this run, will not remove: node@sha256:e9f565d32859f0cbfb52125eafe8be39390f24dac302dc3cdf566e8ba3ab21ee
+21:13:21Z image present before this run, will not remove: alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+21:13:21Z built arviser-lab/drt2-tools:1 sha256:84ece7b4bca65b2c5d6f2174debf1d6632ba8cbec0b6f95db40feee38363a329 51866316
+21:13:21Z built arviser-lab/drt2-llama:1 sha256:e87264c01f998cb7f2b79d214bcf61b9e6637c730654b8d36419c3655cdcfe34 79454738
+downloaded llama.tgz 833c30427496d0f74c4807ab9fbf2d14a2f9a47e8756d74bdcba2b6cc897d965
+downloaded cudart.tgz c1f04dfa967c928b2e304a877c81652cc9a5311243d94125452cc7881ce65d6f
+present allenai_DR-Tulu2-4B-Q4_K_M.gguf
+downloaded prompt.json f49da799caf0cc7d0536f2c40c6183f9b2c7e314065e41716641c6a5675ae348
+downloaded search-description.txt e8618c2ab3d903b2399eef62aaeaffabf438d64ba65fad06457fb902f8ddbe3d
+downloaded webterminal-description.txt f01384f74eb23b57aff174d0b2a110d932a19400479fff6bb6fb86a1d5746de9
+downloaded final-warning.txt ea0d50b3cc68a8d87b12b96528e17e5c582b94d061c26d0d917fe4999f5965fe
+llama-server at /work/llama/llama-b12843/llama-server
+21:26:02Z promptfoo install failed
+21:26:18Z preflight: docker root /var/lib/docker, free 164 GB, budget 6 GB
+21:26:18Z build start
+21:26:18Z image present before this run, will not remove: ubuntu@sha256:73b999393d07f2bf65a40373778a44dc9a6d54ad7718d29247d8ff9413c4d6a8
+21:26:18Z image present before this run, will not remove: node@sha256:e9f565d32859f0cbfb52125eafe8be39390f24dac302dc3cdf566e8ba3ab21ee
+21:26:18Z image present before this run, will not remove: alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+21:26:18Z built arviser-lab/drt2-tools:1 sha256:84ece7b4bca65b2c5d6f2174debf1d6632ba8cbec0b6f95db40feee38363a329 51866316
+21:26:18Z built arviser-lab/drt2-llama:1 sha256:e87264c01f998cb7f2b79d214bcf61b9e6637c730654b8d36419c3655cdcfe34 79454738
+present llama.tgz
+present cudart.tgz
+present allenai_DR-Tulu2-4B-Q4_K_M.gguf
+downloaded prompt.json f49da799caf0cc7d0536f2c40c6183f9b2c7e314065e41716641c6a5675ae348
+downloaded search-description.txt e8618c2ab3d903b2399eef62aaeaffabf438d64ba65fad06457fb902f8ddbe3d
+downloaded webterminal-description.txt f01384f74eb23b57aff174d0b2a110d932a19400479fff6bb6fb86a1d5746de9
+downloaded final-warning.txt ea0d50b3cc68a8d87b12b96528e17e5c582b94d061c26d0d917fe4999f5965fe
+llama-server at /work/llama/llama-b12843/llama-server
+21:26:32Z promptfoo 0.125.1
+21:26:53Z disk: 163G free; docker images Images 62.89GB
+21:26:53Z build done

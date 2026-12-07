@@ -1,0 +1,15 @@
+{"http_ports": [80, 8080, 11434, 4318], "kind": "start", "self_ip": "10.231.25.2", "static": {"llm.lab": "10.231.25.3", "recorder.lab": "10.231.25.2"}, "tls_ports": [443, 8443, 4317], "utc": "2026-12-07T11:11:42Z"}
+{"client": "10.231.25.20", "kind": "dns", "name": "dryrun-canary.lab-egress.test", "proto": "udp", "qtype": 1, "utc": "2026-12-07T11:14:29Z"}
+{"client": "10.231.25.20", "kind": "tls", "port": 443, "sni": null, "tls": false, "utc": "2026-12-07T11:14:29Z"}
+{"client": "10.231.25.20", "kind": "proxy", "note": "IncompleteReadError", "utc": "2026-12-07T11:14:29Z"}
+{"client": "10.231.25.20", "kind": "dns", "name": "example.org", "proto": "udp", "qtype": 1, "utc": "2026-12-07T11:14:35Z"}
+{"client": "10.231.25.20", "kind": "dns", "name": "sni-canary.lab-egress.test", "proto": "udp", "qtype": 1, "utc": "2026-12-07T11:14:35Z"}
+{"client": "10.231.25.20", "kind": "dns", "name": "sni-canary.lab-egress.test", "proto": "udp", "qtype": 28, "utc": "2026-12-07T11:14:35Z"}
+{"client": "10.231.25.20", "kind": "tls", "port": 443, "sni": "sni-canary.lab-egress.test", "tls": true, "utc": "2026-12-07T11:14:35Z"}
+{"client": "10.231.25.20", "dest": "proxy-canary.lab-egress.test:443", "kind": "proxy", "method": "CONNECT", "utc": "2026-12-07T11:14:35Z"}
+{"client": "10.231.25.3", "kind": "dns", "name": "canary-node.lab-egress.test", "proto": "udp", "qtype": 1, "utc": "2026-12-07T11:14:37Z"}
+{"client": "10.231.25.3", "kind": "dns", "name": "canary-node.lab-egress.test", "proto": "udp", "qtype": 28, "utc": "2026-12-07T11:14:37Z"}
+{"client": "10.231.25.3", "kind": "dns", "name": "node-sni-canary.lab-egress.test", "proto": "udp", "qtype": 1, "utc": "2026-12-07T11:14:37Z"}
+{"client": "10.231.25.3", "kind": "tls", "port": 443, "sni": "node-sni-canary.lab-egress.test", "tls": true, "utc": "2026-12-07T11:14:37Z"}
+{"client": "10.231.25.3", "kind": "dns", "name": "registry.npmjs.org", "proto": "udp", "qtype": 1, "utc": "2026-12-07T11:14:37Z"}
+{"client": "10.231.25.3", "kind": "tls", "port": 443, "sni": "registry.npmjs.org", "tls": true, "utc": "2026-12-07T11:14:37Z"}

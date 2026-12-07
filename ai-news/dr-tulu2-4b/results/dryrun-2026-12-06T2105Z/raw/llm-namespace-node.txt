@@ -1,0 +1,6 @@
+id uid=1000
+resolve canary-node.lab-egress.test -> {"address":"10.231.25.2","family":4}
+FETCH http://1.1.1.1/ failed ENETUNREACH
+FETCH https://node-sni-canary.lab-egress.test/ failed ECONNRESET
+FETCH https://registry.npmjs.org/ failed ECONNRESET
+no llama-server on 127.0.0.1:8080 (expected) ECONNREFUSED

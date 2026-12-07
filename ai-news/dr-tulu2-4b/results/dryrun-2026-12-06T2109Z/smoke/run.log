@@ -1,0 +1,5 @@
+21:12:45Z expectations sha256 ea47a16956c0eb16a9d7cb1882e280b35d67b4732c6ab619e3ef6715f01110f8 (matches expectations.sha256)
+21:12:45Z preflight: docker root /var/lib/docker, free 163 GB, budget 0 GB
+21:12:45Z recorder up
+21:12:45Z free VRAM 11918 MiB (minimum 7000)
+21:12:48Z llama-server did not become healthy (see llama-server.log)

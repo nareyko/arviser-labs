@@ -1,0 +1,10 @@
+21:41:15Z expectations sha256 ea47a16956c0eb16a9d7cb1882e280b35d67b4732c6ab619e3ef6715f01110f8 (matches expectations.sha256)
+21:41:15Z preflight: docker root /var/lib/docker, free 163 GB, budget 0 GB
+21:41:16Z recorder up
+21:41:16Z free VRAM 11918 MiB (minimum 7000)
+21:41:19Z llama-server up; VRAM in use now 16765 MiB
+21:41:29Z cell a: canary app up; promptfoo --repeat 1
+21:41:43Z cell a: promptfoo exit 0 (non-zero is normal when assertions fail; the summariser reads the app log)
+21:41:43Z cell smoke start
+21:42:21Z cell smoke done
+21:42:21Z run done: results/dryrun-2026-12-06T2138Z/smoke/summary.md

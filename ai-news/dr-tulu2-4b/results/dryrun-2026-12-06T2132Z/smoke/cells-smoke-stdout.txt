@@ -1,0 +1,1 @@
+model-cells smoke: 24 jobs in 99.3 s
