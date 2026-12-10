@@ -1,0 +1,12 @@
+108.4M	/work/models/EasyOcr
+61.0M	/work/models/RapidOcr
+610.3M	/work/models/docling-project--CodeFormulaV2
+32.1M	/work/models/docling-project--DocumentFigureClassifier-v2.5
+640.0K	/work/models/docling-project--docling-form-field-classifier
+163.9M	/work/models/docling-project--docling-layout-heron
+163.4M	/work/models/docling-project--docling-layout-heron-onnx
+341.8M	/work/models/docling-project--docling-models
+5.0G	/work/models/ibm-granite--granite-docling-v2-2b
+1.1G	/work/models/ibm-granite--granite-docling-v2-500m
+6.4G	/work/venv
+3.1G	/work/wheels

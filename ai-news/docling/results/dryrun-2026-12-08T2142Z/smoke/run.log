@@ -1,0 +1,12 @@
+21:45:48Z expectations sha256 6bfa5c4d19492272f9ceb4dda53a977b57bce7c8a58cffc43835527dd40ebced (matches expectations.sha256)
+21:45:48Z preflight: docker root /var/lib/docker, free 124 GB, budget 0 GB
+21:45:49Z recorder up
+21:45:49Z free VRAM 11918 MiB (minimum 8000)
+21:46:17Z oracle: pdftoppm ORACLE_OK; pypdfium2 ORACLE_OK
+21:46:36Z S-DEF rep 1: exit 1, 0 Markdown files
+21:46:41Z S-NOOCR rep 1: exit 1, 0 Markdown files
+21:46:45Z S-FULLOCR rep 1: exit 1, 0 Markdown files
+21:46:49Z S-PDFIUM rep 1: exit 1, 0 Markdown files
+21:46:54Z V-2B rep 1: exit 1, 0 Markdown files
+21:46:58Z V-500M rep 1: exit 1, 0 Markdown files
+21:46:58Z run done: <lab>/results/dryrun-2026-12-08T2142Z/smoke/summary.md

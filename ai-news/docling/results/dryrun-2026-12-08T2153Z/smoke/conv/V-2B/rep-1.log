@@ -1,0 +1,51 @@
+2026-12-08 21:57:48,062	INFO	docling.cli.main: Using VLM preset: granite_docling_v2_2b
+2026-12-08 21:57:48,062	INFO	docling.cli.main: paths: [PosixPath('/out/fixtures/smoke/C1.pdf'), PosixPath('/out/fixtures/smoke/C2.pdf')]
+2026-12-08 21:57:48,114	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 21:57:48,118	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 21:57:48,118	INFO	docling.document_converter: Initializing pipeline for VlmPipeline with options hash 34a45f6300838aafb65ac4a662ee42c0
+2026-12-08 21:57:48,122	INFO	docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+2026-12-08 21:57:48,122	INFO	docling.models.factories: Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-12-08 21:57:48,122	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Initializing VlmConvertModel with engine=auto_inline, model=ibm-granite/granite-docling-v2-2b, revision=main
+2026-12-08 21:57:48,123	INFO	docling.models.inference_engines.vlm.auto_inline_engine: Initializing auto-inline VLM inference engine...
+2026-12-08 21:57:48,147	INFO	docling.utils.accelerator_utils: Accelerator device: 'cuda:0'
+2026-12-08 21:57:48,147	INFO	docling.models.inference_engines.vlm.auto_inline_engine: Auto-selecting engine for system=Linux, device=cuda:0
+2026-12-08 21:57:48,147	INFO	docling.models.inference_engines.vlm.auto_inline_engine: Selected Transformers engine (default)
+2026-12-08 21:57:48,147	INFO	docling.models.inference_engines.vlm.auto_inline_engine: Generated config for transformers: repo_id=ibm-granite/granite-docling-v2-2b, extra_config={'transformers_model_type': <TransformersModelType.AUTOMODEL_IMAGETEXTTOTEXT: 'automodel-imagetexttotext'>, 'transformers_prompt_style': <TransformersPromptStyle.CHAT: 'chat'>, 'torch_dtype': 'bfloat16', 'extra_generation_config': {'skip_special_tokens': False}}
+2026-12-08 21:57:48,148	INFO	docling.models.inference_engines.vlm.transformers_engine: Initializing Transformers VLM inference engine...
+2026-12-08 21:57:48,148	INFO	docling.utils.accelerator_utils: Accelerator device: 'cuda:0'
+2026-12-08 21:57:48,149	INFO	docling.models.inference_engines.vlm.transformers_engine: Using device: cuda:0
+2026-12-08 21:57:48,149	INFO	docling.models.inference_engines.vlm.transformers_engine: Loading model ibm-granite/granite-docling-v2-2b (revision: main, model_type: automodel-imagetexttotext)
+2026-12-08 21:57:49,046	INFO	docling.models.inference_engines.vlm.transformers_engine: Loading model ibm-granite/granite-docling-v2-2b into memory (device: cuda:0)...
+Loading weights:   0%|          | 0/682 [00:00<?, ?it/s]Loading weights:   8%|▊         | 52/682 [00:00<00:01, 505.43it/s]Loading weights:  22%|██▏       | 151/682 [00:00<00:00, 786.61it/s]Loading weights:  57%|█████▋    | 392/682 [00:00<00:00, 1522.75it/s]Loading weights: 100%|██████████| 682/682 [00:00<00:00, 1931.71it/s]
+2026-12-08 21:57:49,930	INFO	docling.models.inference_engines.vlm.transformers_engine: Loaded model ibm-granite/granite-docling-v2-2b (revision: main) in 0.88 sec.
+2026-12-08 21:57:49,930	INFO	docling.models.inference_engines.vlm.auto_inline_engine: Auto-inline engine initialized with transformers
+2026-12-08 21:57:49,930	INFO	docling.models.stages.vlm_convert.vlm_convert_model: VlmConvertModel initialized successfully
+2026-12-08 21:57:49,930	INFO	docling.pipeline.vlm_pipeline: Using new VlmConvertModel with runtime system
+2026-12-08 21:57:49,930	INFO	docling.pipeline.base_pipeline: Processing document C1.pdf
+2026-12-08 21:57:50,307	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 21:57:52,670	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 190 tokens for 1 image(s) in 2.35 sec. (80.77 tok/s)
+2026-12-08 21:57:52,670	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 2.35s (2.35s per image)
+2026-12-08 21:57:52,670	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 190 tokens in 2.71 sec. (70.05 tok/s)
+2026-12-08 21:57:52,682	INFO	docling.document_converter: Finished converting document C1.pdf in 4.57 sec.
+2026-12-08 21:57:52,682	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/C1.json
+2026-12-08 21:57:52,682	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/C1.txt
+2026-12-08 21:57:52,685	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/C1.md
+2026-12-08 21:57:52,686	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/C1.chunks.jsonl
+2026-12-08 21:57:52,688	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 21:57:52,689	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 21:57:52,689	INFO	docling.pipeline.base_pipeline: Processing document C2.pdf
+2026-12-08 21:57:53,022	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 21:57:55,271	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 221 tokens for 1 image(s) in 2.25 sec. (98.26 tok/s)
+2026-12-08 21:57:55,271	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 2.25s (2.25s per image)
+2026-12-08 21:57:55,272	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 221 tokens in 2.56 sec. (86.41 tok/s)
+2026-12-08 21:57:55,281	INFO	docling.document_converter: Finished converting document C2.pdf in 2.60 sec.
+2026-12-08 21:57:55,281	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/C2.json
+2026-12-08 21:57:55,282	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/C2.txt
+2026-12-08 21:57:55,282	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/C2.md
+2026-12-08 21:57:55,283	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/C2.chunks.jsonl
+2026-12-08 21:57:55,286	INFO	docling.cli.main: Processed 2 docs, of which 0 failed and 0 were partially converted
+2026-12-08 21:57:55,289	INFO	docling.cli.main: All documents were converted in 7.23 seconds.
+Exception ignored in: <function VlmConvertModel.__del__ at 0x74a0a1b32340>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/docling/models/stages/vlm_convert/vlm_convert_model.py", line 572, in __del__
+AttributeError: 'NoneType' object has no attribute 'warning'

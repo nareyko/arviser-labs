@@ -1,0 +1,27 @@
+21:58:28Z expectations sha256 6bfa5c4d19492272f9ceb4dda53a977b57bce7c8a58cffc43835527dd40ebced (matches expectations.sha256)
+21:58:28Z preflight: docker root /var/lib/docker, free 124 GB, budget 0 GB
+21:58:29Z recorder up
+21:58:29Z free VRAM 11918 MiB (minimum 8000)
+21:58:57Z oracle: pdftoppm ORACLE_OK; pypdfium2 ORACLE_OK
+21:59:21Z S-DEF rep 1: exit 0, 17 Markdown files
+21:59:27Z S-NOOCR rep 1: exit 0, 17 Markdown files
+21:59:57Z S-FULLOCR rep 1: exit 0, 17 Markdown files
+22:00:06Z S-PDFIUM rep 1: exit 0, 17 Markdown files
+22:00:56Z V-2B rep 1: exit 0, 17 Markdown files
+22:01:39Z V-500M rep 1: exit 0, 17 Markdown files
+22:01:49Z S-DEF rep 2: exit 0, 17 Markdown files
+22:01:57Z S-NOOCR rep 2: exit 0, 17 Markdown files
+22:02:28Z S-FULLOCR rep 2: exit 0, 17 Markdown files
+22:02:37Z S-PDFIUM rep 2: exit 0, 17 Markdown files
+22:03:30Z V-2B rep 2: exit 0, 17 Markdown files
+22:04:13Z V-500M rep 2: exit 0, 17 Markdown files
+22:04:23Z S-DEF rep 3: exit 0, 17 Markdown files
+22:04:30Z S-NOOCR rep 3: exit 0, 17 Markdown files
+22:05:02Z S-FULLOCR rep 3: exit 0, 17 Markdown files
+22:05:11Z S-PDFIUM rep 3: exit 0, 17 Markdown files
+22:06:09Z V-2B rep 3: exit 0, 17 Markdown files
+22:06:54Z V-500M rep 3: exit 0, 17 Markdown files
+22:06:59Z EG-FRESH-STANDARD: exit 1
+22:07:03Z EG-FRESH-VLM: exit 1
+22:07:04Z summariser reported harness problems (see summary.md)
+22:07:04Z run done: <lab>/results/2026-12-08/run-1/summary.md

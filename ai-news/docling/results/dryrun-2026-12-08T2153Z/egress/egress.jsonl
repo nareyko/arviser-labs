@@ -1,0 +1,16 @@
+{"http_ports": [80, 8080, 11434, 4318], "kind": "start", "self_ip": "10.231.26.2", "static": {"docling.lab": "10.231.26.3", "recorder.lab": "10.231.26.2"}, "tls_ports": [443, 8443, 4317], "utc": "2026-12-08T21:53:33Z"}
+{"client": "10.231.26.20", "kind": "dns", "name": "dryrun-canary.lab-egress.test", "proto": "udp", "qtype": 1, "utc": "2026-12-08T21:56:20Z"}
+{"client": "10.231.26.20", "kind": "tls", "port": 443, "sni": null, "tls": false, "utc": "2026-12-08T21:56:20Z"}
+{"client": "10.231.26.20", "kind": "proxy", "note": "IncompleteReadError", "utc": "2026-12-08T21:56:20Z"}
+{"client": "10.231.26.20", "kind": "dns", "name": "example.org", "proto": "udp", "qtype": 1, "utc": "2026-12-08T21:56:26Z"}
+{"client": "10.231.26.20", "kind": "dns", "name": "sni-canary.lab-egress.test", "proto": "udp", "qtype": 1, "utc": "2026-12-08T21:56:26Z"}
+{"client": "10.231.26.20", "kind": "dns", "name": "sni-canary.lab-egress.test", "proto": "udp", "qtype": 28, "utc": "2026-12-08T21:56:26Z"}
+{"client": "10.231.26.20", "kind": "tls", "port": 443, "sni": "sni-canary.lab-egress.test", "tls": true, "utc": "2026-12-08T21:56:26Z"}
+{"client": "10.231.26.20", "dest": "proxy-canary.lab-egress.test:443", "kind": "proxy", "method": "CONNECT", "utc": "2026-12-08T21:56:26Z"}
+{"client": "10.231.26.3", "kind": "dns", "name": "canary-docling.lab-egress.test", "proto": "udp", "qtype": 1, "utc": "2026-12-08T21:56:28Z"}
+{"client": "10.231.26.3", "kind": "dns", "name": "docling-sni-canary.lab-egress.test", "proto": "udp", "qtype": 1, "utc": "2026-12-08T21:56:28Z"}
+{"client": "10.231.26.3", "kind": "dns", "name": "docling-sni-canary.lab-egress.test", "proto": "udp", "qtype": 28, "utc": "2026-12-08T21:56:28Z"}
+{"client": "10.231.26.3", "kind": "tls", "port": 443, "sni": "docling-sni-canary.lab-egress.test", "tls": true, "utc": "2026-12-08T21:56:28Z"}
+{"client": "10.231.26.3", "kind": "dns", "name": "huggingface.co", "proto": "udp", "qtype": 1, "utc": "2026-12-08T21:56:28Z"}
+{"client": "10.231.26.3", "kind": "dns", "name": "huggingface.co", "proto": "udp", "qtype": 28, "utc": "2026-12-08T21:56:28Z"}
+{"client": "10.231.26.3", "kind": "tls", "port": 443, "sni": "huggingface.co", "tls": true, "utc": "2026-12-08T21:56:28Z"}

@@ -1,0 +1,141 @@
+2026-12-08 21:52:15,445	INFO	docling.cli.main: Using VLM preset: granite_docling_v2_2b
+2026-12-08 21:52:15,446	INFO	docling.cli.main: paths: [PosixPath('/out/fixtures/smoke/C1.pdf'), PosixPath('/out/fixtures/smoke/C2.pdf')]
+2026-12-08 21:52:15,498	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 21:52:15,502	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 21:52:15,502	INFO	docling.document_converter: Initializing pipeline for VlmPipeline with options hash 833c2f4f04849d45b0def2185674c5e4
+2026-12-08 21:52:15,506	INFO	docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+2026-12-08 21:52:15,506	INFO	docling.models.factories: Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-12-08 21:52:15,507	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Initializing VlmConvertModel with engine=auto_inline, model=ibm-granite/granite-docling-v2-2b, revision=main
+2026-12-08 21:52:15,508	INFO	docling.models.inference_engines.vlm.auto_inline_engine: Initializing auto-inline VLM inference engine...
+2026-12-08 21:52:15,532	INFO	docling.utils.accelerator_utils: Accelerator device: 'cuda:0'
+2026-12-08 21:52:15,532	INFO	docling.models.inference_engines.vlm.auto_inline_engine: Auto-selecting engine for system=Linux, device=cuda:0
+2026-12-08 21:52:15,532	INFO	docling.models.inference_engines.vlm.auto_inline_engine: Selected Transformers engine (default)
+2026-12-08 21:52:15,532	INFO	docling.models.inference_engines.vlm.auto_inline_engine: Generated config for transformers: repo_id=ibm-granite/granite-docling-v2-2b, extra_config={'transformers_model_type': <TransformersModelType.AUTOMODEL_IMAGETEXTTOTEXT: 'automodel-imagetexttotext'>, 'transformers_prompt_style': <TransformersPromptStyle.CHAT: 'chat'>, 'torch_dtype': 'bfloat16', 'extra_generation_config': {'skip_special_tokens': False}}
+2026-12-08 21:52:15,534	INFO	docling.models.inference_engines.vlm.transformers_engine: Initializing Transformers VLM inference engine...
+2026-12-08 21:52:15,535	INFO	docling.utils.accelerator_utils: Accelerator device: 'cuda:0'
+2026-12-08 21:52:15,535	INFO	docling.models.inference_engines.vlm.transformers_engine: Using device: cuda:0
+2026-12-08 21:52:15,535	INFO	docling.models.inference_engines.vlm.transformers_engine: Loading model ibm-granite/granite-docling-v2-2b (revision: main, model_type: automodel-imagetexttotext)
+2026-12-08 21:52:16,449	INFO	docling.models.inference_engines.vlm.transformers_engine: Loading model ibm-granite/granite-docling-v2-2b into memory (device: cuda:0)...
+Loading weights:   0%|          | 0/682 [00:00<?, ?it/s]Loading weights:   9%|▉         | 60/682 [00:00<00:01, 571.45it/s]Loading weights:  24%|██▍       | 167/682 [00:00<00:00, 822.35it/s]Loading weights:  84%|████████▍ | 576/682 [00:00<00:00, 2261.51it/s]Loading weights: 100%|██████████| 682/682 [00:00<00:00, 2079.47it/s]
+2026-12-08 21:52:17,407	INFO	root: Using function/layer from repo `kernels-community/activation` (revision: version 2), layer `GeluTanh`
+2026-12-08 21:52:17,407	WARNING	kernels._internals.hf_hub: Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+Traceback (most recent call last):
+  File "/work/venv/bin/docling", line 8, in <module>
+    sys.exit(app())
+             ^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/main.py", line 1154, in __call__
+    raise e
+  File "/work/venv/lib/python3.12/site-packages/typer/main.py", line 1137, in __call__
+    return get_command(self)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/_click/core.py", line 802, in __call__
+    return self.main(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/core.py", line 1197, in main
+    return _main(
+           ^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/core.py", line 187, in _main
+    rv = self.invoke(ctx)
+         ^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/core.py", line 1119, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/_click/core.py", line 741, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/_click/core.py", line 483, in invoke
+    return callback(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/main.py", line 1524, in wrapper
+    return callback(**use_params)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/cli/main.py", line 2478, in convert
+    summary = export_documents(
+              ^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/cli/main.py", line 781, in export_documents
+    for conv_res in conv_results:
+                    ^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/document_converter.py", line 891, in convert_all
+    for conv_res in conv_res_iter:
+                    ^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/document_converter.py", line 1038, in _convert
+    for item in map(
+                ^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/document_converter.py", line 1098, in _process_indexed_document
+    conv_res = self._process_document(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/document_converter.py", line 1116, in _process_document
+    conv_res = self._execute_pipeline(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/document_converter.py", line 1149, in _execute_pipeline
+    pipeline = self._get_pipeline(in_doc.format)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/document_converter.py", line 1068, in _get_pipeline
+    self.initialized_pipelines[cache_key] = pipeline_class(
+                                            ^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/pipeline/vlm_pipeline.py", line 98, in __init__
+    self._initialize_new_runtime_system(pipeline_options)
+  File "/work/venv/lib/python3.12/site-packages/docling/pipeline/vlm_pipeline.py", line 162, in _initialize_new_runtime_system
+    VlmConvertModel(
+  File "/work/venv/lib/python3.12/site-packages/docling/models/stages/vlm_convert/vlm_convert_model.py", line 130, in __init__
+    self.engine: BaseVlmEngine = create_vlm_engine(
+                                 ^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/models/inference_engines/vlm/factory.py", line 78, in create_vlm_engine
+    return AutoInlineVlmEngine(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/models/inference_engines/vlm/auto_inline_engine.py", line 73, in __init__
+    self.initialize()
+  File "/work/venv/lib/python3.12/site-packages/docling/models/inference_engines/vlm/auto_inline_engine.py", line 233, in initialize
+    self.actual_engine = TransformersVlmEngine(
+                         ^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/models/inference_engines/vlm/transformers_engine.py", line 182, in __init__
+    self.initialize()
+  File "/work/venv/lib/python3.12/site-packages/docling/models/inference_engines/vlm/transformers_engine.py", line 235, in initialize
+    self._load_model_for_repo(repo_id, revision=revision, model_type=model_type)
+  File "/work/venv/lib/python3.12/site-packages/docling/models/inference_engines/vlm/transformers_engine.py", line 358, in _load_model_for_repo
+    self.vlm_model = model_cls.from_pretrained(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py", line 471, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4496, in from_pretrained
+    model.set_use_kernels(use_kernels, kernel_config, kernels_mode, device_map)
+  File "/work/venv/lib/python3.12/site-packages/transformers/modeling_utils.py", line 3922, in set_use_kernels
+    kernelize(self, device_map=device_map)
+  File "/work/venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 341, in wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/transformers/integrations/hub_kernels.py", line 546, in kernelize
+    _kernels_kernelize(model, device=used_device, mode=used_mode, use_fallback=KernelizeFallback.ALL)
+  File "/work/venv/lib/python3.12/site-packages/kernels/_internals/layer/kernelize.py", line 291, in kernelize
+    kernelize_layer(
+  File "/work/venv/lib/python3.12/site-packages/kernels/_internals/layer/layer.py", line 690, in kernelize_layer
+    layer = _get_layer_memoize(repo, module_class)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/kernels/_internals/layer/layer.py", line 822, in _get_layer_memoize
+    layer = repo.load()
+            ^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/kernels/_internals/layer/layer.py", line 148, in load
+    kernel = get_kernel(
+             ^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/kernels/_internals/load.py", line 194, in get_kernel
+    return get_kernel_with_resolver(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/kernels/_internals/load.py", line 114, in get_kernel_with_resolver
+    tree = resolve_kernel_tree(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/kernels/_internals/deps.py", line 115, in resolve_kernel_tree
+    location = resolver.resolve(api=api, backend=backend, kernel=kernel) if resolver else None
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/kernels/_internals/resolver.py", line 293, in resolve
+    location = resolver.resolve(api=api, backend=backend, kernel=kernel)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/kernels/_internals/resolver.py", line 387, in resolve
+    revision = resolve_kernel_version(kernel.repo_id, kernel.version, local_files_only=True)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/kernels/_internals/_versions.py", line 214, in resolve_kernel_version
+    version_ref = resolve_version_spec_as_ref(repo_id, version.version, local_files_only=local_files_only)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/kernels/_internals/_versions.py", line 79, in resolve_version_spec_as_ref
+    raise ValueError(
+ValueError: Version 2 of 'kernels-community/activation' is not available in the local cache and Hugging Face Hub is in offline mode. Download the kernel while online first, or pass an explicit `revision=<commit>`.

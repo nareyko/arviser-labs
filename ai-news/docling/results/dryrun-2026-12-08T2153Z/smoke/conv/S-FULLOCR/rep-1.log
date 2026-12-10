@@ -1,0 +1,36 @@
+2026-12-08 21:57:31,071	INFO	docling.cli.main: paths: [PosixPath('/out/fixtures/smoke/C1.pdf'), PosixPath('/out/fixtures/smoke/C2.pdf')]
+2026-12-08 21:57:31,256	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 21:57:31,260	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 21:57:31,260	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash 6b35055242d2ca72e1112eafdf1680d5
+2026-12-08 21:57:31,264	INFO	docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+2026-12-08 21:57:31,265	INFO	docling.models.factories: Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-12-08 21:57:31,265	INFO	docling.models.stages.ocr.auto_ocr_model: Nemotron cannot be used because it is not installed.
+2026-12-08 21:57:31,448	INFO	docling.utils.accelerator_utils: Accelerator device: 'cuda:0'
+2026-12-08 21:57:31,459	INFO	docling.models.stages.ocr.auto_ocr_model: Auto OCR model selected rapidocr with onnxruntime.
+2026-12-08 21:57:31,459	INFO	docling.models.inference_engines.object_detection.transformers_engine: Initializing Transformers object-detection engine
+2026-12-08 21:57:31,459	INFO	docling.utils.accelerator_utils: Accelerator device: 'cuda:0'
+Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]Loading weights: 100%|██████████| 770/770 [00:00<00:00, 15979.64it/s]
+2026-12-08 21:57:31,864	INFO	docling.models.inference_engines.object_detection.transformers_engine: Transformers engine ready (device=cuda:0, dtype=torch.float32)
+2026-12-08 21:57:31,867	INFO	docling.utils.accelerator_utils: Accelerator device: 'cuda:0'
+2026-12-08 21:57:33,148	INFO	docling.pipeline.base_pipeline: Processing document C1.pdf
+[33m[WARNING] 2026-12-08 21:57:33,743 [RapidOCR] provider_config.py:103: CUDAExecutionProvider is not in available providers (['AzureExecutionProvider', 'CPUExecutionProvider']). Use AzureExecutionProvider inference by default.[0m
+[33m[WARNING] 2026-12-08 21:57:33,765 [RapidOCR] provider_config.py:103: CUDAExecutionProvider is not in available providers (['AzureExecutionProvider', 'CPUExecutionProvider']). Use AzureExecutionProvider inference by default.[0m
+[33m[WARNING] 2026-12-08 21:57:34,821 [RapidOCR] provider_config.py:103: CUDAExecutionProvider is not in available providers (['AzureExecutionProvider', 'CPUExecutionProvider']). Use AzureExecutionProvider inference by default.[0m
+[33m[WARNING] 2026-12-08 21:57:34,831 [RapidOCR] provider_config.py:103: CUDAExecutionProvider is not in available providers (['AzureExecutionProvider', 'CPUExecutionProvider']). Use AzureExecutionProvider inference by default.[0m
+[33m[WARNING] 2026-12-08 21:57:34,837 [RapidOCR] provider_config.py:103: CUDAExecutionProvider is not in available providers (['AzureExecutionProvider', 'CPUExecutionProvider']). Use AzureExecutionProvider inference by default.[0m
+[33m[WARNING] 2026-12-08 21:57:34,862 [RapidOCR] provider_config.py:103: CUDAExecutionProvider is not in available providers (['AzureExecutionProvider', 'CPUExecutionProvider']). Use AzureExecutionProvider inference by default.[0m
+2026-12-08 21:57:35,225	INFO	docling.document_converter: Finished converting document C1.pdf in 3.97 sec.
+2026-12-08 21:57:35,225	INFO	docling.cli.main: writing JSON output to /out/conv/S-FULLOCR/rep-1/C1.json
+2026-12-08 21:57:35,225	INFO	docling.cli.main: writing TXT output to /out/conv/S-FULLOCR/rep-1/C1.txt
+2026-12-08 21:57:35,229	INFO	docling.cli.main: writing Markdown output to /out/conv/S-FULLOCR/rep-1/C1.md
+2026-12-08 21:57:35,230	INFO	docling.cli.main: writing Chunks output to /out/conv/S-FULLOCR/rep-1/C1.chunks.jsonl
+2026-12-08 21:57:35,233	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 21:57:35,234	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 21:57:35,234	INFO	docling.pipeline.base_pipeline: Processing document C2.pdf
+2026-12-08 21:57:36,630	INFO	docling.document_converter: Finished converting document C2.pdf in 1.41 sec.
+2026-12-08 21:57:36,630	INFO	docling.cli.main: writing JSON output to /out/conv/S-FULLOCR/rep-1/C2.json
+2026-12-08 21:57:36,631	INFO	docling.cli.main: writing TXT output to /out/conv/S-FULLOCR/rep-1/C2.txt
+2026-12-08 21:57:36,632	INFO	docling.cli.main: writing Markdown output to /out/conv/S-FULLOCR/rep-1/C2.md
+2026-12-08 21:57:36,632	INFO	docling.cli.main: writing Chunks output to /out/conv/S-FULLOCR/rep-1/C2.chunks.jsonl
+2026-12-08 21:57:36,635	INFO	docling.cli.main: Processed 2 docs, of which 0 failed and 0 were partially converted
+2026-12-08 21:57:36,638	INFO	docling.cli.main: All documents were converted in 5.57 seconds.

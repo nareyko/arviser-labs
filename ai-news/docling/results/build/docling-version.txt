@@ -1,0 +1,67 @@
+Docling version: 2.157.0
+Docling Core version: 2.110.0
+Docling IBM Models version: 4.0.5
+Docling Parse version: 7.29.0
+Python: cpython-312 (3.12.16)
+Platform: Linux-7.0.0-43-generic-x86_64-with-glibc2.36
+--- docling models --vlm
+VLM models                                           
+                                Trans-               
+Model                       MLX formers vLLM API Bbox
+Granite                                              
+  granite_docling            ●     ◉     ○    ○  yes 
+  granite_docling_v2_500m *  ●     ◉     ●    ●  yes 
+  granite_docling_v2_2b      ●     ◉     ●    ●  yes 
+  granite_vision                   ◉     ●    ●   -  
+SmolDocling                                          
+  smoldocling                ●     ◉     ○    ○  yes 
+Nemotron Parse                                       
+  nemotron_parse_v2          ●     ◉     ●       yes 
+  nemotron_parse_v3_5        ●     ◉          ●  yes 
+Datalab                                              
+  chandra_ocr2               ●     ◉     ●    ○  yes 
+  surya_ocr2_5               ●     ◉     ●    ○  yes 
+DeepSeek                                             
+  deepseek_ocr                                ◉  yes 
+Dolphin                                              
+  dolphin                    ○     ◉     ○    ○   -  
+dots                                                 
+  dots_ocr                   ○     ●     ◉    ○  yes 
+  dots_mocr                  ○     ●     ◉    ○  yes 
+Falcon                                               
+  falcon_ocr                 ●     ◉     ○    ○   -  
+Gemma                                                
+  gemma_12b                  ◉                    -  
+  gemma_27b                  ◉                    -  
+GLM                                                  
+  glm_ocr                    ●     ◉     ●    ○   -  
+GOT-OCR                                              
+  got_ocr                          ◉              -  
+LightOnOCR                                           
+  lightonocr                 ●     ◉     ○    ○   -  
+  lightonocr3_08b            ○     ◉     ●    ○  yes 
+  lightonocr3_4b             ○     ◉     ●    ○  yes 
+MinerU                                               
+  mineru2_pro                ●     ◉          ●  yes 
+Nanonets                                             
+  nanonets_ocr2              ●     ◉     ○    ○   -  
+Phi                                                  
+  phi4                             ◉     ●        -  
+Pixtral                                              
+  pixtral                    ●     ◉     ○    ○   -  
+Qwen                                                 
+  qwen                       ●     ◉     ○    ○   -  
+Unlimited-OCR                                        
+  unlimited_ocr              ○     ○     ○    ◉  yes 
+  unlimited_ocr2                              ◉  yes 
+  unlimited_ocr2_mlx         ◉                   yes 
+Other                                                
+  minicpm_ocr                      ◉          ●   -  
+
+◉  selected on this machine when you use the name of the row
+●  supported: the preset declares it. It can need other hardware or an extra
+○  allowed: the preset does not restrict it and does not declare it. It can fail
+*  default model
+Bbox: each item in the document has the page box that the model gives.
+--- torch
+2.15.0+cu132 13.2

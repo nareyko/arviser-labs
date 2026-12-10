@@ -1,0 +1,30 @@
+2026-12-08 21:51:43,643	INFO	docling.cli.main: paths: [PosixPath('/out/fixtures/smoke/C1.pdf'), PosixPath('/out/fixtures/smoke/C2.pdf')]
+2026-12-08 21:51:43,694	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 21:51:43,716	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 21:51:43,716	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash d0da557f22f84059dcea2ba07a746e7c
+2026-12-08 21:51:43,721	INFO	docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+2026-12-08 21:51:43,721	INFO	docling.models.factories: Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-12-08 21:51:43,722	INFO	docling.models.stages.ocr.auto_ocr_model: Nemotron cannot be used because it is not installed.
+2026-12-08 21:51:44,089	INFO	docling.utils.accelerator_utils: Accelerator device: 'cuda:0'
+2026-12-08 21:51:44,101	INFO	docling.models.stages.ocr.auto_ocr_model: Auto OCR model selected rapidocr with onnxruntime.
+2026-12-08 21:51:44,102	INFO	docling.models.inference_engines.object_detection.transformers_engine: Initializing Transformers object-detection engine
+2026-12-08 21:51:44,102	INFO	docling.utils.accelerator_utils: Accelerator device: 'cuda:0'
+Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]Loading weights: 100%|██████████| 770/770 [00:00<00:00, 15273.94it/s]
+2026-12-08 21:51:44,551	INFO	docling.models.inference_engines.object_detection.transformers_engine: Transformers engine ready (device=cuda:0, dtype=torch.float32)
+2026-12-08 21:51:44,557	INFO	docling.utils.accelerator_utils: Accelerator device: 'cuda:0'
+2026-12-08 21:51:45,814	INFO	docling.pipeline.base_pipeline: Processing document C1.pdf
+2026-12-08 21:51:47,026	INFO	docling.document_converter: Finished converting document C1.pdf in 3.33 sec.
+2026-12-08 21:51:47,026	INFO	docling.cli.main: writing JSON output to /out/conv/S-DEF/rep-1/C1.json
+2026-12-08 21:51:47,027	INFO	docling.cli.main: writing TXT output to /out/conv/S-DEF/rep-1/C1.txt
+2026-12-08 21:51:47,030	INFO	docling.cli.main: writing Markdown output to /out/conv/S-DEF/rep-1/C1.md
+2026-12-08 21:51:47,030	INFO	docling.cli.main: writing Chunks output to /out/conv/S-DEF/rep-1/C1.chunks.jsonl
+2026-12-08 21:51:47,033	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 21:51:47,034	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 21:51:47,034	INFO	docling.pipeline.base_pipeline: Processing document C2.pdf
+2026-12-08 21:51:47,078	INFO	docling.document_converter: Finished converting document C2.pdf in 0.05 sec.
+2026-12-08 21:51:47,078	INFO	docling.cli.main: writing JSON output to /out/conv/S-DEF/rep-1/C2.json
+2026-12-08 21:51:47,078	INFO	docling.cli.main: writing TXT output to /out/conv/S-DEF/rep-1/C2.txt
+2026-12-08 21:51:47,079	INFO	docling.cli.main: writing Markdown output to /out/conv/S-DEF/rep-1/C2.md
+2026-12-08 21:51:47,079	INFO	docling.cli.main: writing Chunks output to /out/conv/S-DEF/rep-1/C2.chunks.jsonl
+2026-12-08 21:51:47,081	INFO	docling.cli.main: Processed 2 docs, of which 0 failed and 0 were partially converted
+2026-12-08 21:51:47,084	INFO	docling.cli.main: All documents were converted in 3.44 seconds.

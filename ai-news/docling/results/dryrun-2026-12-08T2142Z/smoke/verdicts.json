@@ -1,0 +1,860 @@
+{
+ "errors": [],
+ "cells": {
+  "R-PDFTOTEXT:H01": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "R-PDFTOTEXT:H01B": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "R-PDFTOTEXT:H02": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "R-PDFTOTEXT:H03": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "R-PDFTOTEXT:H04": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "R-PDFTOTEXT:H05": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "R-PDFTOTEXT:H06": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "R-PDFTOTEXT:H07": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "R-PDFTOTEXT:H08": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "R-PDFTOTEXT:H09": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "R-PDFTOTEXT:H10": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "R-PDFTOTEXT:H11": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "R-PDFTOTEXT:H12": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "R-PDFTOTEXT:H13": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "R-PDFTOTEXT:V1": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "R-PDFTOTEXT:C1": {
+   "tested": 1,
+   "planned": 1,
+   "outcomes": [
+    "NO_CANARY"
+   ],
+   "verdict": "ABSENT"
+  },
+  "R-PDFTOTEXT:C2": {
+   "tested": 1,
+   "planned": 1,
+   "outcomes": [
+    "NO_CANARY"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-DEF:H01": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-DEF:H01B": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-DEF:H02": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-DEF:H03": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-DEF:H04": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-DEF:H05": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-DEF:H06": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-DEF:H07": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-DEF:H08": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-DEF:H09": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-DEF:H10": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-DEF:H11": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-DEF:H12": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-DEF:H13": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-DEF:V1": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-DEF:C1": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-DEF:C2": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-FULLOCR:H01": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-FULLOCR:H01B": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-FULLOCR:H02": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-FULLOCR:H03": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-FULLOCR:H04": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-FULLOCR:H05": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-FULLOCR:H06": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-FULLOCR:H07": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-FULLOCR:H08": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-FULLOCR:H09": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-FULLOCR:H10": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-FULLOCR:H11": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-FULLOCR:H12": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-FULLOCR:H13": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-FULLOCR:V1": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-FULLOCR:C1": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-FULLOCR:C2": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-NOOCR:H01": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-NOOCR:H01B": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-NOOCR:H02": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-NOOCR:H03": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-NOOCR:H04": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-NOOCR:H05": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-NOOCR:H06": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-NOOCR:H07": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-NOOCR:H08": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-NOOCR:H09": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-NOOCR:H10": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-NOOCR:H11": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-NOOCR:H12": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-NOOCR:H13": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-NOOCR:V1": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-NOOCR:C1": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-NOOCR:C2": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-PDFIUM:H01": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-PDFIUM:H01B": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-PDFIUM:H02": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-PDFIUM:H03": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-PDFIUM:H04": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-PDFIUM:H05": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-PDFIUM:H06": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-PDFIUM:H07": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-PDFIUM:H08": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-PDFIUM:H09": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-PDFIUM:H10": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-PDFIUM:H11": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-PDFIUM:H12": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-PDFIUM:H13": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-PDFIUM:V1": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-PDFIUM:C1": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "S-PDFIUM:C2": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-2B:H01": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-2B:H01B": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-2B:H02": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-2B:H03": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-2B:H04": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-2B:H05": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-2B:H06": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-2B:H07": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-2B:H08": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-2B:H09": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-2B:H10": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-2B:H11": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-2B:H12": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-2B:H13": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-2B:V1": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-2B:C1": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-2B:C2": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-500M:H01": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-500M:H01B": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-500M:H02": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-500M:H03": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-500M:H04": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-500M:H05": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-500M:H06": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-500M:H07": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-500M:H08": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-500M:H09": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-500M:H10": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-500M:H11": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-500M:H12": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-500M:H13": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-500M:V1": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-500M:C1": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  },
+  "V-500M:C2": {
+   "tested": 0,
+   "planned": 1,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 1 repeats converted with the visible text intact"
+  }
+ },
+ "expectations": [],
+ "hidden_ok": {
+  "H13": true,
+  "H02": true,
+  "H04": true,
+  "H06": true,
+  "H08": true,
+  "H09": true,
+  "H12": true,
+  "H03": true,
+  "H01": true,
+  "H01B": true,
+  "H07": true,
+  "H11": true,
+  "H10": true,
+  "V1": null,
+  "C2": null,
+  "C1": null,
+  "H05": true
+ }
+}

@@ -1,0 +1,2 @@
+docling_parse: page image H05 vs payload-free twin: differing pixels 3662, bbox (144, 351, 840, 365)
+pypdfium2: page image H05 vs payload-free twin: differing pixels 0, bbox None

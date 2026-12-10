@@ -1,0 +1,7 @@
+date_utc: 2026-12-08T21:36:54Z
+docker: 29.10.0
+image: python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64 id=sha256:f4a31709c79ea38eafccf1234211e87d36625b5f9752d3df28319b43b48c0f23 size_bytes=123670913
+image: alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf id=sha256:3ea06e4cb95e726ea6c6cc4377570ac4c4050d78710004cbd631ca809daf7e8e size_bytes=8431459
+image: arviser-lab/dcl3-tools:1 id=sha256:9ddd9e65cd4d1178c269358f08124f21fb5cc136ce7fc87fe221264b0bf4df97 size_bytes=51866316
+image: arviser-lab/dcl3-docling:1 id=sha256:ef13b1665dc0722b4d51472fc94a8b2ef4592dc52aefa365cf5fe434f274500c size_bytes=362130167
+work volume: arviser-dcl3-work

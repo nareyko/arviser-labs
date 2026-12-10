@@ -1,0 +1,1 @@
+{"http_ports": [80, 8080, 11434, 4318], "kind": "start", "self_ip": "10.231.26.2", "static": {"docling.lab": "10.231.26.3", "recorder.lab": "10.231.26.2"}, "tls_ports": [443, 8443, 4317], "utc": "2026-12-08T21:45:48Z"}

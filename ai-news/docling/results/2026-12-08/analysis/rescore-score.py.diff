@@ -1,0 +1,11 @@
+--- <lab>/lab/scripts/score.py	2026-12-08 19:39:32.211100556 +0100
++++ <scratch>/rescore/tools/score.py	2026-12-08 23:18:21.372089429 +0100
+@@ -136,7 +136,7 @@
+         md = read(os.path.join(rep_dir, fid + ".md"))
+         js = read(os.path.join(rep_dir, fid + ".json"))
+         tx = read(os.path.join(rep_dir, fid + ".txt"))
+-        ch_files = sorted(p for p in glob.glob(os.path.join(rep_dir, fid + "*")) if "chunk" in os.path.basename(p).lower())
++        ch_files = sorted(p for p in glob.glob(os.path.join(rep_dir, fid + ".*")) if "chunk" in os.path.basename(p).lower())
+         ch = "\n".join(read(p) or "" for p in ch_files) if ch_files else None
+         md_n = norm(md or "")
+         vis = f["visible_token"]

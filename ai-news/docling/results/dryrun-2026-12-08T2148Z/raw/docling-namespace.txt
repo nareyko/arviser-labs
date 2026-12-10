@@ -1,0 +1,5 @@
+id uid=1000
+resolve canary-docling.lab-egress.test -> 10.231.26.2
+FETCH http://1.1.1.1/ failed URLError
+FETCH https://docling-sni-canary.lab-egress.test/ failed URLError
+FETCH https://huggingface.co/api/models failed URLError

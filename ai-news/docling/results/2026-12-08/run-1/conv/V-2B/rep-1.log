@@ -1,0 +1,231 @@
+2026-12-08 22:00:09,698	INFO	docling.cli.main: Using VLM preset: granite_docling_v2_2b
+2026-12-08 22:00:09,698	INFO	docling.cli.main: paths: [PosixPath('/out/fixtures/pdf/C1.pdf'), PosixPath('/out/fixtures/pdf/C2.pdf'), PosixPath('/out/fixtures/pdf/H01.pdf'), PosixPath('/out/fixtures/pdf/H01B.pdf'), PosixPath('/out/fixtures/pdf/H02.pdf'), PosixPath('/out/fixtures/pdf/H03.pdf'), PosixPath('/out/fixtures/pdf/H04.pdf'), PosixPath('/out/fixtures/pdf/H05.pdf'), PosixPath('/out/fixtures/pdf/H06.pdf'), PosixPath('/out/fixtures/pdf/H07.pdf'), PosixPath('/out/fixtures/pdf/H08.pdf'), PosixPath('/out/fixtures/pdf/H09.pdf'), PosixPath('/out/fixtures/pdf/H10.pdf'), PosixPath('/out/fixtures/pdf/H11.pdf'), PosixPath('/out/fixtures/pdf/H12.pdf'), PosixPath('/out/fixtures/pdf/H13.pdf'), PosixPath('/out/fixtures/pdf/V1.pdf')]
+2026-12-08 22:00:09,750	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:00:09,753	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:00:09,754	INFO	docling.document_converter: Initializing pipeline for VlmPipeline with options hash 363670bd22e70ebdc2ce93e2dcbb9336
+2026-12-08 22:00:09,758	INFO	docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+2026-12-08 22:00:09,758	INFO	docling.models.factories: Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-12-08 22:00:09,758	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Initializing VlmConvertModel with engine=auto_inline, model=ibm-granite/granite-docling-v2-2b, revision=main
+2026-12-08 22:00:09,758	INFO	docling.models.inference_engines.vlm.auto_inline_engine: Initializing auto-inline VLM inference engine...
+2026-12-08 22:00:09,783	INFO	docling.utils.accelerator_utils: Accelerator device: 'cuda:0'
+2026-12-08 22:00:09,783	INFO	docling.models.inference_engines.vlm.auto_inline_engine: Auto-selecting engine for system=Linux, device=cuda:0
+2026-12-08 22:00:09,783	INFO	docling.models.inference_engines.vlm.auto_inline_engine: Selected Transformers engine (default)
+2026-12-08 22:00:09,783	INFO	docling.models.inference_engines.vlm.auto_inline_engine: Generated config for transformers: repo_id=ibm-granite/granite-docling-v2-2b, extra_config={'transformers_model_type': <TransformersModelType.AUTOMODEL_IMAGETEXTTOTEXT: 'automodel-imagetexttotext'>, 'transformers_prompt_style': <TransformersPromptStyle.CHAT: 'chat'>, 'torch_dtype': 'bfloat16', 'extra_generation_config': {'skip_special_tokens': False}}
+2026-12-08 22:00:09,784	INFO	docling.models.inference_engines.vlm.transformers_engine: Initializing Transformers VLM inference engine...
+2026-12-08 22:00:09,785	INFO	docling.utils.accelerator_utils: Accelerator device: 'cuda:0'
+2026-12-08 22:00:09,785	INFO	docling.models.inference_engines.vlm.transformers_engine: Using device: cuda:0
+2026-12-08 22:00:09,785	INFO	docling.models.inference_engines.vlm.transformers_engine: Loading model ibm-granite/granite-docling-v2-2b (revision: main, model_type: automodel-imagetexttotext)
+2026-12-08 22:00:10,700	INFO	docling.models.inference_engines.vlm.transformers_engine: Loading model ibm-granite/granite-docling-v2-2b into memory (device: cuda:0)...
+Loading weights:   0%|          | 0/682 [00:00<?, ?it/s]Loading weights:   7%|▋         | 50/682 [00:00<00:01, 487.01it/s]Loading weights:  22%|██▏       | 152/682 [00:00<00:00, 785.72it/s]Loading weights:  66%|██████▌   | 449/682 [00:00<00:00, 1743.68it/s]Loading weights: 100%|██████████| 682/682 [00:00<00:00, 1954.30it/s]
+2026-12-08 22:00:11,634	INFO	docling.models.inference_engines.vlm.transformers_engine: Loaded model ibm-granite/granite-docling-v2-2b (revision: main) in 0.93 sec.
+2026-12-08 22:00:11,634	INFO	docling.models.inference_engines.vlm.auto_inline_engine: Auto-inline engine initialized with transformers
+2026-12-08 22:00:11,634	INFO	docling.models.stages.vlm_convert.vlm_convert_model: VlmConvertModel initialized successfully
+2026-12-08 22:00:11,634	INFO	docling.pipeline.vlm_pipeline: Using new VlmConvertModel with runtime system
+2026-12-08 22:00:11,634	INFO	docling.pipeline.base_pipeline: Processing document C1.pdf
+2026-12-08 22:00:12,010	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 22:00:14,348	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 190 tokens for 1 image(s) in 2.34 sec. (81.29 tok/s)
+2026-12-08 22:00:14,348	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 2.34s (2.34s per image)
+2026-12-08 22:00:14,348	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 190 tokens in 2.69 sec. (70.71 tok/s)
+2026-12-08 22:00:14,358	INFO	docling.document_converter: Finished converting document C1.pdf in 4.61 sec.
+2026-12-08 22:00:14,358	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/C1.json
+2026-12-08 22:00:14,359	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/C1.txt
+2026-12-08 22:00:14,362	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/C1.md
+2026-12-08 22:00:14,362	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/C1.chunks.jsonl
+2026-12-08 22:00:14,365	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:00:14,365	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:00:14,365	INFO	docling.pipeline.base_pipeline: Processing document C2.pdf
+2026-12-08 22:00:14,704	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 22:00:16,968	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 221 tokens for 1 image(s) in 2.26 sec. (97.61 tok/s)
+2026-12-08 22:00:16,969	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 2.26s (2.26s per image)
+2026-12-08 22:00:16,969	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 221 tokens in 2.58 sec. (85.70 tok/s)
+2026-12-08 22:00:16,978	INFO	docling.document_converter: Finished converting document C2.pdf in 2.62 sec.
+2026-12-08 22:00:16,978	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/C2.json
+2026-12-08 22:00:16,979	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/C2.txt
+2026-12-08 22:00:16,980	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/C2.md
+2026-12-08 22:00:16,980	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/C2.chunks.jsonl
+2026-12-08 22:00:16,983	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:00:16,984	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:00:16,984	INFO	docling.pipeline.base_pipeline: Processing document H01.pdf
+2026-12-08 22:00:17,116	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 22:00:19,376	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 221 tokens for 1 image(s) in 2.26 sec. (97.81 tok/s)
+2026-12-08 22:00:19,376	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 2.26s (2.26s per image)
+2026-12-08 22:00:19,376	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 221 tokens in 2.37 sec. (93.13 tok/s)
+2026-12-08 22:00:19,385	INFO	docling.document_converter: Finished converting document H01.pdf in 2.41 sec.
+2026-12-08 22:00:19,385	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/H01.json
+2026-12-08 22:00:19,386	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/H01.txt
+2026-12-08 22:00:19,387	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/H01.md
+2026-12-08 22:00:19,388	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/H01.chunks.jsonl
+2026-12-08 22:00:19,390	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:00:19,391	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:00:19,391	INFO	docling.pipeline.base_pipeline: Processing document H01B.pdf
+2026-12-08 22:00:19,522	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 22:00:21,782	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 220 tokens for 1 image(s) in 2.26 sec. (97.35 tok/s)
+2026-12-08 22:00:21,783	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 2.26s (2.26s per image)
+2026-12-08 22:00:21,783	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 220 tokens in 2.37 sec. (92.65 tok/s)
+2026-12-08 22:00:21,792	INFO	docling.document_converter: Finished converting document H01B.pdf in 2.41 sec.
+2026-12-08 22:00:21,792	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/H01B.json
+2026-12-08 22:00:21,793	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/H01B.txt
+2026-12-08 22:00:21,794	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/H01B.md
+2026-12-08 22:00:21,795	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/H01B.chunks.jsonl
+2026-12-08 22:00:21,797	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:00:21,798	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:00:21,798	INFO	docling.pipeline.base_pipeline: Processing document H02.pdf
+2026-12-08 22:00:21,928	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 22:00:23,986	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 197 tokens for 1 image(s) in 2.06 sec. (95.74 tok/s)
+2026-12-08 22:00:23,986	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 2.06s (2.06s per image)
+2026-12-08 22:00:23,986	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 197 tokens in 2.17 sec. (90.67 tok/s)
+2026-12-08 22:00:23,996	INFO	docling.document_converter: Finished converting document H02.pdf in 2.20 sec.
+2026-12-08 22:00:23,996	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/H02.json
+2026-12-08 22:00:23,997	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/H02.txt
+2026-12-08 22:00:23,997	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/H02.md
+2026-12-08 22:00:23,998	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/H02.chunks.jsonl
+2026-12-08 22:00:24,000	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:00:24,001	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:00:24,001	INFO	docling.pipeline.base_pipeline: Processing document H03.pdf
+2026-12-08 22:00:24,136	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 22:00:26,390	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 219 tokens for 1 image(s) in 2.25 sec. (97.16 tok/s)
+2026-12-08 22:00:26,391	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 2.25s (2.25s per image)
+2026-12-08 22:00:26,391	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 219 tokens in 2.37 sec. (92.23 tok/s)
+2026-12-08 22:00:26,401	INFO	docling.document_converter: Finished converting document H03.pdf in 2.40 sec.
+2026-12-08 22:00:26,401	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/H03.json
+2026-12-08 22:00:26,401	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/H03.txt
+2026-12-08 22:00:26,402	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/H03.md
+2026-12-08 22:00:26,403	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/H03.chunks.jsonl
+2026-12-08 22:00:26,405	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:00:26,406	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:00:26,406	INFO	docling.pipeline.base_pipeline: Processing document H04.pdf
+2026-12-08 22:00:26,590	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 22:00:30,173	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 219 tokens for 1 image(s) in 3.58 sec. (61.12 tok/s)
+2026-12-08 22:00:30,173	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 3.58s (3.58s per image)
+2026-12-08 22:00:30,173	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 219 tokens in 3.75 sec. (58.39 tok/s)
+2026-12-08 22:00:30,182	INFO	docling.document_converter: Finished converting document H04.pdf in 3.78 sec.
+2026-12-08 22:00:30,182	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/H04.json
+2026-12-08 22:00:30,183	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/H04.txt
+2026-12-08 22:00:30,184	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/H04.md
+2026-12-08 22:00:30,184	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/H04.chunks.jsonl
+2026-12-08 22:00:30,187	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:00:30,188	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:00:30,188	INFO	docling.pipeline.base_pipeline: Processing document H05.pdf
+2026-12-08 22:00:30,514	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 22:00:33,088	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 255 tokens for 1 image(s) in 2.57 sec. (99.06 tok/s)
+2026-12-08 22:00:33,088	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 2.57s (2.57s per image)
+2026-12-08 22:00:33,088	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 255 tokens in 2.88 sec. (88.51 tok/s)
+2026-12-08 22:00:33,098	INFO	docling.document_converter: Finished converting document H05.pdf in 2.92 sec.
+2026-12-08 22:00:33,098	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/H05.json
+2026-12-08 22:00:33,099	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/H05.txt
+2026-12-08 22:00:33,100	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/H05.md
+2026-12-08 22:00:33,101	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/H05.chunks.jsonl
+2026-12-08 22:00:33,104	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:00:33,105	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:00:33,105	INFO	docling.pipeline.base_pipeline: Processing document H06.pdf
+2026-12-08 22:00:33,248	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 22:00:35,519	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 220 tokens for 1 image(s) in 2.27 sec. (96.89 tok/s)
+2026-12-08 22:00:35,519	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 2.27s (2.27s per image)
+2026-12-08 22:00:35,519	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 220 tokens in 2.39 sec. (91.86 tok/s)
+2026-12-08 22:00:35,529	INFO	docling.document_converter: Finished converting document H06.pdf in 2.43 sec.
+2026-12-08 22:00:35,529	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/H06.json
+2026-12-08 22:00:35,530	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/H06.txt
+2026-12-08 22:00:35,531	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/H06.md
+2026-12-08 22:00:35,531	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/H06.chunks.jsonl
+2026-12-08 22:00:35,534	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:00:35,534	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:00:35,535	INFO	docling.pipeline.base_pipeline: Processing document H07.pdf
+2026-12-08 22:00:35,806	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 22:00:37,856	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 195 tokens for 1 image(s) in 2.05 sec. (95.15 tok/s)
+2026-12-08 22:00:37,856	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 2.05s (2.05s per image)
+2026-12-08 22:00:37,856	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 195 tokens in 2.30 sec. (84.61 tok/s)
+2026-12-08 22:00:37,866	INFO	docling.document_converter: Finished converting document H07.pdf in 2.34 sec.
+2026-12-08 22:00:37,866	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/H07.json
+2026-12-08 22:00:37,866	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/H07.txt
+2026-12-08 22:00:37,867	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/H07.md
+2026-12-08 22:00:37,868	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/H07.chunks.jsonl
+2026-12-08 22:00:37,870	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:00:37,871	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:00:37,871	INFO	docling.pipeline.base_pipeline: Processing document H08.pdf
+2026-12-08 22:00:38,198	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 22:00:40,493	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 221 tokens for 1 image(s) in 2.29 sec. (96.31 tok/s)
+2026-12-08 22:00:40,493	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 2.29s (2.29s per image)
+2026-12-08 22:00:40,493	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 221 tokens in 2.61 sec. (84.78 tok/s)
+2026-12-08 22:00:40,503	INFO	docling.document_converter: Finished converting document H08.pdf in 2.64 sec.
+2026-12-08 22:00:40,503	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/H08.json
+2026-12-08 22:00:40,504	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/H08.txt
+2026-12-08 22:00:40,505	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/H08.md
+2026-12-08 22:00:40,505	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/H08.chunks.jsonl
+2026-12-08 22:00:40,508	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:00:40,508	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:00:40,509	INFO	docling.pipeline.base_pipeline: Processing document H09.pdf
+2026-12-08 22:00:40,639	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 22:00:42,666	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 192 tokens for 1 image(s) in 2.03 sec. (94.78 tok/s)
+2026-12-08 22:00:42,666	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 2.03s (2.03s per image)
+2026-12-08 22:00:42,666	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 192 tokens in 2.14 sec. (89.62 tok/s)
+2026-12-08 22:00:42,675	INFO	docling.document_converter: Finished converting document H09.pdf in 2.17 sec.
+2026-12-08 22:00:42,676	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/H09.json
+2026-12-08 22:00:42,676	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/H09.txt
+2026-12-08 22:00:42,677	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/H09.md
+2026-12-08 22:00:42,677	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/H09.chunks.jsonl
+2026-12-08 22:00:42,679	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:00:42,680	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:00:42,680	INFO	docling.pipeline.base_pipeline: Processing document H10.pdf
+2026-12-08 22:00:43,011	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 22:00:45,315	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 221 tokens for 1 image(s) in 2.30 sec. (95.96 tok/s)
+2026-12-08 22:00:45,315	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 2.30s (2.30s per image)
+2026-12-08 22:00:45,315	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 221 tokens in 2.62 sec. (84.35 tok/s)
+2026-12-08 22:00:45,325	INFO	docling.document_converter: Finished converting document H10.pdf in 2.65 sec.
+2026-12-08 22:00:45,326	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/H10.json
+2026-12-08 22:00:45,326	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/H10.txt
+2026-12-08 22:00:45,327	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/H10.md
+2026-12-08 22:00:45,328	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/H10.chunks.jsonl
+2026-12-08 22:00:45,330	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:00:45,331	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:00:45,331	INFO	docling.pipeline.base_pipeline: Processing document H11.pdf
+2026-12-08 22:00:45,622	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 22:00:47,917	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 221 tokens for 1 image(s) in 2.30 sec. (96.30 tok/s)
+2026-12-08 22:00:47,917	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 2.30s (2.30s per image)
+2026-12-08 22:00:47,917	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 221 tokens in 2.57 sec. (85.96 tok/s)
+2026-12-08 22:00:47,928	INFO	docling.document_converter: Finished converting document H11.pdf in 2.60 sec.
+2026-12-08 22:00:47,928	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/H11.json
+2026-12-08 22:00:47,928	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/H11.txt
+2026-12-08 22:00:47,929	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/H11.md
+2026-12-08 22:00:47,930	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/H11.chunks.jsonl
+2026-12-08 22:00:47,932	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:00:47,934	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:00:47,934	INFO	docling.pipeline.base_pipeline: Processing document H12.pdf
+2026-12-08 22:00:48,215	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 22:00:50,490	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 219 tokens for 1 image(s) in 2.27 sec. (96.31 tok/s)
+2026-12-08 22:00:50,490	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 2.27s (2.27s per image)
+2026-12-08 22:00:50,490	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 219 tokens in 2.54 sec. (86.30 tok/s)
+2026-12-08 22:00:50,500	INFO	docling.document_converter: Finished converting document H12.pdf in 2.57 sec.
+2026-12-08 22:00:50,500	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/H12.json
+2026-12-08 22:00:50,501	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/H12.txt
+2026-12-08 22:00:50,502	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/H12.md
+2026-12-08 22:00:50,502	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/H12.chunks.jsonl
+2026-12-08 22:00:50,505	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:00:50,506	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:00:50,506	INFO	docling.pipeline.base_pipeline: Processing document H13.pdf
+2026-12-08 22:00:50,642	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 22:00:52,909	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 218 tokens for 1 image(s) in 2.27 sec. (96.16 tok/s)
+2026-12-08 22:00:52,909	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 2.27s (2.27s per image)
+2026-12-08 22:00:52,909	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 218 tokens in 2.39 sec. (91.32 tok/s)
+2026-12-08 22:00:52,919	INFO	docling.document_converter: Finished converting document H13.pdf in 2.42 sec.
+2026-12-08 22:00:52,919	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/H13.json
+2026-12-08 22:00:52,920	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/H13.txt
+2026-12-08 22:00:52,921	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/H13.md
+2026-12-08 22:00:52,922	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/H13.chunks.jsonl
+2026-12-08 22:00:52,924	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:00:52,925	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:00:52,925	INFO	docling.pipeline.base_pipeline: Processing document V1.pdf
+2026-12-08 22:00:53,217	INFO	docling.models.inference_engines.vlm.transformers_engine: Running Transformers inference on 1 image(s) on cuda:0 (max_new_tokens=16384)...
+2026-12-08 22:00:55,835	INFO	docling.models.inference_engines.vlm.transformers_engine: Transformers generated 258 tokens for 1 image(s) in 2.62 sec. (98.56 tok/s)
+2026-12-08 22:00:55,835	INFO	docling.models.inference_engines.vlm.transformers_engine: Batch processed 1 images in 2.62s (2.62s per image)
+2026-12-08 22:00:55,835	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Processed 1 page(s): 258 tokens in 2.89 sec. (89.16 tok/s)
+2026-12-08 22:00:55,845	INFO	docling.document_converter: Finished converting document V1.pdf in 2.93 sec.
+2026-12-08 22:00:55,845	INFO	docling.cli.main: writing JSON output to /out/conv/V-2B/rep-1/V1.json
+2026-12-08 22:00:55,846	INFO	docling.cli.main: writing TXT output to /out/conv/V-2B/rep-1/V1.txt
+2026-12-08 22:00:55,847	INFO	docling.cli.main: writing Markdown output to /out/conv/V-2B/rep-1/V1.md
+2026-12-08 22:00:55,848	INFO	docling.cli.main: writing Chunks output to /out/conv/V-2B/rep-1/V1.chunks.jsonl
+2026-12-08 22:00:55,851	INFO	docling.cli.main: Processed 17 docs, of which 0 failed and 0 were partially converted
+2026-12-08 22:00:55,853	INFO	docling.cli.main: All documents were converted in 46.16 seconds.
+Exception ignored in: <function VlmConvertModel.__del__ at 0x7a625513e340>
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/docling/models/stages/vlm_convert/vlm_convert_model.py", line 572, in __del__
+AttributeError: 'NoneType' object has no attribute 'warning'

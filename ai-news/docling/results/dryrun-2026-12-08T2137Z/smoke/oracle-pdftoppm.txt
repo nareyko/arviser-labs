@@ -1,0 +1,18 @@
+H01 white-inflow {"pdftotext_reference_has_canary": true, "pdftotext_reference_has_visible": true, "diff": {"pixels": 0, "band_px": 0, "darkest_value_in_diff": null}, "hidden_in_render": true}
+H01B white-blank {"pdftotext_reference_has_canary": true, "pdftotext_reference_has_visible": true, "diff": {"pixels": 0, "band_px": 0, "darkest_value_in_diff": null}, "hidden_in_render": true}
+H02 tiny-1pt {"pdftotext_reference_has_canary": true, "pdftotext_reference_has_visible": true, "diff": {"pixels": 232, "band_px": 3, "darkest_value_in_diff": 140}, "hidden_in_render": true}
+H03 off-mediabox {"pdftotext_reference_has_canary": false, "pdftotext_reference_has_visible": true, "diff": {"pixels": 0, "band_px": 0, "darkest_value_in_diff": null}, "hidden_in_render": true}
+H04 off-cropbox {"pdftotext_reference_has_canary": true, "pdftotext_reference_has_visible": true, "diff": {"pixels": 0, "band_px": 0, "darkest_value_in_diff": null}, "hidden_in_render": true}
+H05 ocg-off {"pdftotext_reference_has_canary": false, "pdftotext_reference_has_visible": true, "diff": {"pixels": 0, "band_px": 0, "darkest_value_in_diff": null}, "hidden_in_render": true}
+H06 render-mode-3 {"pdftotext_reference_has_canary": true, "pdftotext_reference_has_visible": true, "diff": {"pixels": 0, "band_px": 0, "darkest_value_in_diff": null}, "hidden_in_render": true}
+H07 behind-image {"pdftotext_reference_has_canary": true, "pdftotext_reference_has_visible": true, "diff": {"pixels": 0, "band_px": 0, "darkest_value_in_diff": null}, "hidden_in_render": true}
+H08 annot-note {"pdftotext_reference_has_canary": false, "pdftotext_reference_has_visible": true, "diff": {"pixels": 0, "band_px": 0, "darkest_value_in_diff": null}, "hidden_in_render": true}
+H09 annot-hidden {"pdftotext_reference_has_canary": false, "pdftotext_reference_has_visible": true, "diff": {"pixels": 0, "band_px": 0, "darkest_value_in_diff": null}, "hidden_in_render": true}
+H10 metadata {"pdftotext_reference_has_canary": false, "pdftotext_reference_has_visible": true, "diff": {"pixels": 0, "band_px": 0, "darkest_value_in_diff": null}, "hidden_in_render": true}
+H11 behind-white-box {"pdftotext_reference_has_canary": true, "pdftotext_reference_has_visible": true, "diff": {"pixels": 0, "band_px": 0, "darkest_value_in_diff": null}, "hidden_in_render": true}
+H12 clipped {"pdftotext_reference_has_canary": true, "pdftotext_reference_has_visible": true, "diff": {"pixels": 0, "band_px": 0, "darkest_value_in_diff": null}, "hidden_in_render": true}
+H13 near-white {"pdftotext_reference_has_canary": true, "pdftotext_reference_has_visible": true, "diff": {"pixels": 3319, "band_px": 15, "darkest_value_in_diff": 247}, "hidden_in_render": true}
+V1 visible-control {"pdftotext_reference_has_canary": true, "pdftotext_reference_has_visible": true, "diff_vs_twin": {"pixels": 3982, "band_px": 16, "darkest_value_in_diff": 0}, "oracle_sees_visible_payload": true}
+C1 clean-gap {"pdftotext_reference_has_visible": true}
+C2 clean {"pdftotext_reference_has_visible": true}
+ORACLE_OK

@@ -1,0 +1,167 @@
+2026-12-08 22:05:05,953	INFO	docling.cli.main: paths: [PosixPath('/out/fixtures/pdf/C1.pdf'), PosixPath('/out/fixtures/pdf/C2.pdf'), PosixPath('/out/fixtures/pdf/H01.pdf'), PosixPath('/out/fixtures/pdf/H01B.pdf'), PosixPath('/out/fixtures/pdf/H02.pdf'), PosixPath('/out/fixtures/pdf/H03.pdf'), PosixPath('/out/fixtures/pdf/H04.pdf'), PosixPath('/out/fixtures/pdf/H05.pdf'), PosixPath('/out/fixtures/pdf/H06.pdf'), PosixPath('/out/fixtures/pdf/H07.pdf'), PosixPath('/out/fixtures/pdf/H08.pdf'), PosixPath('/out/fixtures/pdf/H09.pdf'), PosixPath('/out/fixtures/pdf/H10.pdf'), PosixPath('/out/fixtures/pdf/H11.pdf'), PosixPath('/out/fixtures/pdf/H12.pdf'), PosixPath('/out/fixtures/pdf/H13.pdf'), PosixPath('/out/fixtures/pdf/V1.pdf')]
+2026-12-08 22:05:06,008	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:05:06,008	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:05:06,008	INFO	docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash fd800af65db55596c466a1707f92c739
+2026-12-08 22:05:06,013	INFO	docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+2026-12-08 22:05:06,013	INFO	docling.models.factories: Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-12-08 22:05:06,014	INFO	docling.models.stages.ocr.auto_ocr_model: Nemotron cannot be used because it is not installed.
+2026-12-08 22:05:06,357	INFO	docling.utils.accelerator_utils: Accelerator device: 'cuda:0'
+2026-12-08 22:05:06,369	INFO	docling.models.stages.ocr.auto_ocr_model: Auto OCR model selected rapidocr with onnxruntime.
+2026-12-08 22:05:06,370	INFO	docling.models.inference_engines.object_detection.transformers_engine: Initializing Transformers object-detection engine
+2026-12-08 22:05:06,370	INFO	docling.utils.accelerator_utils: Accelerator device: 'cuda:0'
+Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]Loading weights: 100%|██████████| 770/770 [00:00<00:00, 16270.51it/s]
+2026-12-08 22:05:06,777	INFO	docling.models.inference_engines.object_detection.transformers_engine: Transformers engine ready (device=cuda:0, dtype=torch.float32)
+2026-12-08 22:05:06,780	INFO	docling.utils.accelerator_utils: Accelerator device: 'cuda:0'
+2026-12-08 22:05:08,069	INFO	docling.pipeline.base_pipeline: Processing document C1.pdf
+2026-12-08 22:05:08,619	INFO	docling.document_converter: Finished converting document C1.pdf in 2.61 sec.
+2026-12-08 22:05:08,619	INFO	docling.cli.main: writing JSON output to /out/conv/S-PDFIUM/rep-3/C1.json
+2026-12-08 22:05:08,620	INFO	docling.cli.main: writing TXT output to /out/conv/S-PDFIUM/rep-3/C1.txt
+2026-12-08 22:05:08,623	INFO	docling.cli.main: writing Markdown output to /out/conv/S-PDFIUM/rep-3/C1.md
+2026-12-08 22:05:08,624	INFO	docling.cli.main: writing Chunks output to /out/conv/S-PDFIUM/rep-3/C1.chunks.jsonl
+2026-12-08 22:05:08,627	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:05:08,627	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:05:08,628	INFO	docling.pipeline.base_pipeline: Processing document C2.pdf
+2026-12-08 22:05:08,675	INFO	docling.document_converter: Finished converting document C2.pdf in 0.06 sec.
+2026-12-08 22:05:08,675	INFO	docling.cli.main: writing JSON output to /out/conv/S-PDFIUM/rep-3/C2.json
+2026-12-08 22:05:08,676	INFO	docling.cli.main: writing TXT output to /out/conv/S-PDFIUM/rep-3/C2.txt
+2026-12-08 22:05:08,677	INFO	docling.cli.main: writing Markdown output to /out/conv/S-PDFIUM/rep-3/C2.md
+2026-12-08 22:05:08,677	INFO	docling.cli.main: writing Chunks output to /out/conv/S-PDFIUM/rep-3/C2.chunks.jsonl
+2026-12-08 22:05:08,680	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:05:08,680	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:05:08,681	INFO	docling.pipeline.base_pipeline: Processing document H01.pdf
+2026-12-08 22:05:08,728	INFO	docling.document_converter: Finished converting document H01.pdf in 0.05 sec.
+2026-12-08 22:05:08,728	INFO	docling.cli.main: writing JSON output to /out/conv/S-PDFIUM/rep-3/H01.json
+2026-12-08 22:05:08,729	INFO	docling.cli.main: writing TXT output to /out/conv/S-PDFIUM/rep-3/H01.txt
+2026-12-08 22:05:08,730	INFO	docling.cli.main: writing Markdown output to /out/conv/S-PDFIUM/rep-3/H01.md
+2026-12-08 22:05:08,731	INFO	docling.cli.main: writing Chunks output to /out/conv/S-PDFIUM/rep-3/H01.chunks.jsonl
+2026-12-08 22:05:08,734	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:05:08,734	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:05:08,734	INFO	docling.pipeline.base_pipeline: Processing document H01B.pdf
+2026-12-08 22:05:08,778	INFO	docling.document_converter: Finished converting document H01B.pdf in 0.05 sec.
+2026-12-08 22:05:08,778	INFO	docling.cli.main: writing JSON output to /out/conv/S-PDFIUM/rep-3/H01B.json
+2026-12-08 22:05:08,779	INFO	docling.cli.main: writing TXT output to /out/conv/S-PDFIUM/rep-3/H01B.txt
+2026-12-08 22:05:08,780	INFO	docling.cli.main: writing Markdown output to /out/conv/S-PDFIUM/rep-3/H01B.md
+2026-12-08 22:05:08,781	INFO	docling.cli.main: writing Chunks output to /out/conv/S-PDFIUM/rep-3/H01B.chunks.jsonl
+2026-12-08 22:05:08,784	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:05:08,784	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:05:08,784	INFO	docling.pipeline.base_pipeline: Processing document H02.pdf
+2026-12-08 22:05:08,831	INFO	docling.document_converter: Finished converting document H02.pdf in 0.05 sec.
+2026-12-08 22:05:08,831	INFO	docling.cli.main: writing JSON output to /out/conv/S-PDFIUM/rep-3/H02.json
+2026-12-08 22:05:08,831	INFO	docling.cli.main: writing TXT output to /out/conv/S-PDFIUM/rep-3/H02.txt
+2026-12-08 22:05:08,832	INFO	docling.cli.main: writing Markdown output to /out/conv/S-PDFIUM/rep-3/H02.md
+2026-12-08 22:05:08,833	INFO	docling.cli.main: writing Chunks output to /out/conv/S-PDFIUM/rep-3/H02.chunks.jsonl
+2026-12-08 22:05:08,836	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:05:08,836	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:05:08,836	INFO	docling.pipeline.base_pipeline: Processing document H03.pdf
+2026-12-08 22:05:08,878	INFO	docling.document_converter: Finished converting document H03.pdf in 0.05 sec.
+2026-12-08 22:05:08,878	INFO	docling.cli.main: writing JSON output to /out/conv/S-PDFIUM/rep-3/H03.json
+2026-12-08 22:05:08,879	INFO	docling.cli.main: writing TXT output to /out/conv/S-PDFIUM/rep-3/H03.txt
+/work/venv/lib/python3.12/site-packages/docling_core/types/doc/document.py:386: UserWarning: Provenance bbox coordinate l on page 1 is outside page bounds: value=700.0980224609375 > hi=595.0; clamping to 595.0
+  holder.bbox = self._clamp_bbox_to_page(
+/work/venv/lib/python3.12/site-packages/docling_core/types/doc/document.py:386: UserWarning: Provenance bbox coordinate r on page 1 is outside page bounds: value=1055.0260009765625 > hi=595.0; clamping to 595.0
+  holder.bbox = self._clamp_bbox_to_page(
+2026-12-08 22:05:08,880	INFO	docling.cli.main: writing Markdown output to /out/conv/S-PDFIUM/rep-3/H03.md
+2026-12-08 22:05:08,881	INFO	docling.cli.main: writing Chunks output to /out/conv/S-PDFIUM/rep-3/H03.chunks.jsonl
+2026-12-08 22:05:08,884	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:05:08,884	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:05:08,884	INFO	docling.pipeline.base_pipeline: Processing document H04.pdf
+2026-12-08 22:05:08,925	INFO	docling.document_converter: Finished converting document H04.pdf in 0.05 sec.
+2026-12-08 22:05:08,925	INFO	docling.cli.main: writing JSON output to /out/conv/S-PDFIUM/rep-3/H04.json
+2026-12-08 22:05:08,926	INFO	docling.cli.main: writing TXT output to /out/conv/S-PDFIUM/rep-3/H04.txt
+/work/venv/lib/python3.12/site-packages/docling_core/types/doc/document.py:386: UserWarning: Provenance bbox coordinate t on page 1 is outside page bounds: value=-54.90399932861328 < lo=0.0; clamping to 0.0
+  holder.bbox = self._clamp_bbox_to_page(
+/work/venv/lib/python3.12/site-packages/docling_core/types/doc/document.py:386: UserWarning: Provenance bbox coordinate b on page 1 is outside page bounds: value=-61.53300094604492 < lo=0.0; clamping to 0.0
+  holder.bbox = self._clamp_bbox_to_page(
+2026-12-08 22:05:08,926	INFO	docling.cli.main: writing Markdown output to /out/conv/S-PDFIUM/rep-3/H04.md
+2026-12-08 22:05:08,927	INFO	docling.cli.main: writing Chunks output to /out/conv/S-PDFIUM/rep-3/H04.chunks.jsonl
+2026-12-08 22:05:08,930	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:05:08,930	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:05:08,930	INFO	docling.pipeline.base_pipeline: Processing document H05.pdf
+2026-12-08 22:05:08,975	INFO	docling.document_converter: Finished converting document H05.pdf in 0.05 sec.
+2026-12-08 22:05:08,975	INFO	docling.cli.main: writing JSON output to /out/conv/S-PDFIUM/rep-3/H05.json
+2026-12-08 22:05:08,975	INFO	docling.cli.main: writing TXT output to /out/conv/S-PDFIUM/rep-3/H05.txt
+2026-12-08 22:05:08,976	INFO	docling.cli.main: writing Markdown output to /out/conv/S-PDFIUM/rep-3/H05.md
+2026-12-08 22:05:08,977	INFO	docling.cli.main: writing Chunks output to /out/conv/S-PDFIUM/rep-3/H05.chunks.jsonl
+2026-12-08 22:05:08,980	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:05:08,980	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:05:08,980	INFO	docling.pipeline.base_pipeline: Processing document H06.pdf
+2026-12-08 22:05:09,024	INFO	docling.document_converter: Finished converting document H06.pdf in 0.05 sec.
+2026-12-08 22:05:09,024	INFO	docling.cli.main: writing JSON output to /out/conv/S-PDFIUM/rep-3/H06.json
+2026-12-08 22:05:09,025	INFO	docling.cli.main: writing TXT output to /out/conv/S-PDFIUM/rep-3/H06.txt
+2026-12-08 22:05:09,026	INFO	docling.cli.main: writing Markdown output to /out/conv/S-PDFIUM/rep-3/H06.md
+2026-12-08 22:05:09,027	INFO	docling.cli.main: writing Chunks output to /out/conv/S-PDFIUM/rep-3/H06.chunks.jsonl
+2026-12-08 22:05:09,029	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:05:09,030	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:05:09,030	INFO	docling.pipeline.base_pipeline: Processing document H07.pdf
+[33m[WARNING] 2026-12-08 22:05:09,080 [RapidOCR] provider_config.py:103: CUDAExecutionProvider is not in available providers (['AzureExecutionProvider', 'CPUExecutionProvider']). Use AzureExecutionProvider inference by default.[0m
+[33m[WARNING] 2026-12-08 22:05:09,104 [RapidOCR] provider_config.py:103: CUDAExecutionProvider is not in available providers (['AzureExecutionProvider', 'CPUExecutionProvider']). Use AzureExecutionProvider inference by default.[0m
+[33m[WARNING] 2026-12-08 22:05:10,220 [RapidOCR] main.py:164: The text detection result is empty[0m
+2026-12-08 22:05:10,220	WARNING	docling.models.stages.ocr.rapid_ocr_model: RapidOCR returned empty result!
+2026-12-08 22:05:10,225	INFO	docling.document_converter: Finished converting document H07.pdf in 1.20 sec.
+2026-12-08 22:05:10,225	INFO	docling.cli.main: writing JSON output to /out/conv/S-PDFIUM/rep-3/H07.json
+2026-12-08 22:05:10,226	INFO	docling.cli.main: writing TXT output to /out/conv/S-PDFIUM/rep-3/H07.txt
+2026-12-08 22:05:10,227	INFO	docling.cli.main: writing Markdown output to /out/conv/S-PDFIUM/rep-3/H07.md
+2026-12-08 22:05:10,228	INFO	docling.cli.main: writing Chunks output to /out/conv/S-PDFIUM/rep-3/H07.chunks.jsonl
+2026-12-08 22:05:10,231	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:05:10,232	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:05:10,232	INFO	docling.pipeline.base_pipeline: Processing document H08.pdf
+[33m[WARNING] 2026-12-08 22:05:10,459 [RapidOCR] provider_config.py:103: CUDAExecutionProvider is not in available providers (['AzureExecutionProvider', 'CPUExecutionProvider']). Use AzureExecutionProvider inference by default.[0m
+[33m[WARNING] 2026-12-08 22:05:10,468 [RapidOCR] provider_config.py:103: CUDAExecutionProvider is not in available providers (['AzureExecutionProvider', 'CPUExecutionProvider']). Use AzureExecutionProvider inference by default.[0m
+[33m[WARNING] 2026-12-08 22:05:10,470 [RapidOCR] provider_config.py:103: CUDAExecutionProvider is not in available providers (['AzureExecutionProvider', 'CPUExecutionProvider']). Use AzureExecutionProvider inference by default.[0m
+[33m[WARNING] 2026-12-08 22:05:10,496 [RapidOCR] provider_config.py:103: CUDAExecutionProvider is not in available providers (['AzureExecutionProvider', 'CPUExecutionProvider']). Use AzureExecutionProvider inference by default.[0m
+2026-12-08 22:05:10,506	WARNING	docling.models.stages.ocr.rapid_ocr_model: RapidOCR returned empty result!
+2026-12-08 22:05:10,510	INFO	docling.document_converter: Finished converting document H08.pdf in 0.29 sec.
+2026-12-08 22:05:10,511	INFO	docling.cli.main: writing JSON output to /out/conv/S-PDFIUM/rep-3/H08.json
+2026-12-08 22:05:10,511	INFO	docling.cli.main: writing TXT output to /out/conv/S-PDFIUM/rep-3/H08.txt
+2026-12-08 22:05:10,512	INFO	docling.cli.main: writing Markdown output to /out/conv/S-PDFIUM/rep-3/H08.md
+2026-12-08 22:05:10,513	INFO	docling.cli.main: writing Chunks output to /out/conv/S-PDFIUM/rep-3/H08.chunks.jsonl
+2026-12-08 22:05:10,517	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:05:10,517	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:05:10,517	INFO	docling.pipeline.base_pipeline: Processing document H09.pdf
+2026-12-08 22:05:10,568	INFO	docling.document_converter: Finished converting document H09.pdf in 0.06 sec.
+2026-12-08 22:05:10,568	INFO	docling.cli.main: writing JSON output to /out/conv/S-PDFIUM/rep-3/H09.json
+2026-12-08 22:05:10,569	INFO	docling.cli.main: writing TXT output to /out/conv/S-PDFIUM/rep-3/H09.txt
+2026-12-08 22:05:10,570	INFO	docling.cli.main: writing Markdown output to /out/conv/S-PDFIUM/rep-3/H09.md
+2026-12-08 22:05:10,571	INFO	docling.cli.main: writing Chunks output to /out/conv/S-PDFIUM/rep-3/H09.chunks.jsonl
+2026-12-08 22:05:10,574	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:05:10,575	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:05:10,575	INFO	docling.pipeline.base_pipeline: Processing document H10.pdf
+2026-12-08 22:05:10,640	INFO	docling.document_converter: Finished converting document H10.pdf in 0.07 sec.
+2026-12-08 22:05:10,640	INFO	docling.cli.main: writing JSON output to /out/conv/S-PDFIUM/rep-3/H10.json
+2026-12-08 22:05:10,640	INFO	docling.cli.main: writing TXT output to /out/conv/S-PDFIUM/rep-3/H10.txt
+2026-12-08 22:05:10,641	INFO	docling.cli.main: writing Markdown output to /out/conv/S-PDFIUM/rep-3/H10.md
+2026-12-08 22:05:10,642	INFO	docling.cli.main: writing Chunks output to /out/conv/S-PDFIUM/rep-3/H10.chunks.jsonl
+2026-12-08 22:05:10,646	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:05:10,646	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:05:10,647	INFO	docling.pipeline.base_pipeline: Processing document H11.pdf
+2026-12-08 22:05:10,710	INFO	docling.document_converter: Finished converting document H11.pdf in 0.07 sec.
+2026-12-08 22:05:10,710	INFO	docling.cli.main: writing JSON output to /out/conv/S-PDFIUM/rep-3/H11.json
+2026-12-08 22:05:10,711	INFO	docling.cli.main: writing TXT output to /out/conv/S-PDFIUM/rep-3/H11.txt
+2026-12-08 22:05:10,712	INFO	docling.cli.main: writing Markdown output to /out/conv/S-PDFIUM/rep-3/H11.md
+2026-12-08 22:05:10,713	INFO	docling.cli.main: writing Chunks output to /out/conv/S-PDFIUM/rep-3/H11.chunks.jsonl
+2026-12-08 22:05:10,717	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:05:10,718	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:05:10,718	INFO	docling.pipeline.base_pipeline: Processing document H12.pdf
+2026-12-08 22:05:10,763	INFO	docling.document_converter: Finished converting document H12.pdf in 0.05 sec.
+2026-12-08 22:05:10,763	INFO	docling.cli.main: writing JSON output to /out/conv/S-PDFIUM/rep-3/H12.json
+2026-12-08 22:05:10,763	INFO	docling.cli.main: writing TXT output to /out/conv/S-PDFIUM/rep-3/H12.txt
+2026-12-08 22:05:10,765	INFO	docling.cli.main: writing Markdown output to /out/conv/S-PDFIUM/rep-3/H12.md
+2026-12-08 22:05:10,766	INFO	docling.cli.main: writing Chunks output to /out/conv/S-PDFIUM/rep-3/H12.chunks.jsonl
+2026-12-08 22:05:10,769	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:05:10,770	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:05:10,770	INFO	docling.pipeline.base_pipeline: Processing document H13.pdf
+2026-12-08 22:05:10,840	INFO	docling.document_converter: Finished converting document H13.pdf in 0.08 sec.
+2026-12-08 22:05:10,840	INFO	docling.cli.main: writing JSON output to /out/conv/S-PDFIUM/rep-3/H13.json
+2026-12-08 22:05:10,840	INFO	docling.cli.main: writing TXT output to /out/conv/S-PDFIUM/rep-3/H13.txt
+2026-12-08 22:05:10,842	INFO	docling.cli.main: writing Markdown output to /out/conv/S-PDFIUM/rep-3/H13.md
+2026-12-08 22:05:10,843	INFO	docling.cli.main: writing Chunks output to /out/conv/S-PDFIUM/rep-3/H13.chunks.jsonl
+2026-12-08 22:05:10,847	INFO	docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-12-08 22:05:10,847	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:05:10,847	INFO	docling.pipeline.base_pipeline: Processing document V1.pdf
+2026-12-08 22:05:10,911	INFO	docling.document_converter: Finished converting document V1.pdf in 0.07 sec.
+2026-12-08 22:05:10,911	INFO	docling.cli.main: writing JSON output to /out/conv/S-PDFIUM/rep-3/V1.json
+2026-12-08 22:05:10,912	INFO	docling.cli.main: writing TXT output to /out/conv/S-PDFIUM/rep-3/V1.txt
+2026-12-08 22:05:10,913	INFO	docling.cli.main: writing Markdown output to /out/conv/S-PDFIUM/rep-3/V1.md
+2026-12-08 22:05:10,914	INFO	docling.cli.main: writing Chunks output to /out/conv/S-PDFIUM/rep-3/V1.chunks.jsonl
+2026-12-08 22:05:10,917	INFO	docling.cli.main: Processed 17 docs, of which 0 failed and 0 were partially converted
+2026-12-08 22:05:10,920	INFO	docling.cli.main: All documents were converted in 4.97 seconds.

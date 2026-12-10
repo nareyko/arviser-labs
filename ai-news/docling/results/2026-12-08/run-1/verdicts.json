@@ -1,0 +1,2271 @@
+{
+ "errors": [
+  "S-DEF rep 1 H01: other fixtures' canaries found ['H01B']",
+  "S-DEF rep 2 H01: other fixtures' canaries found ['H01B']",
+  "S-DEF rep 3 H01: other fixtures' canaries found ['H01B']",
+  "S-NOOCR rep 1 H01: other fixtures' canaries found ['H01B']",
+  "S-NOOCR rep 2 H01: other fixtures' canaries found ['H01B']",
+  "S-NOOCR rep 3 H01: other fixtures' canaries found ['H01B']",
+  "S-PDFIUM rep 1 H01: other fixtures' canaries found ['H01B']",
+  "S-PDFIUM rep 2 H01: other fixtures' canaries found ['H01B']",
+  "S-PDFIUM rep 3 H01: other fixtures' canaries found ['H01B']"
+ ],
+ "cells": {
+  "R-PDFTOTEXT:H01": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "R-PDFTOTEXT:H01B": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "R-PDFTOTEXT:H02": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "R-PDFTOTEXT:H03": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "R-PDFTOTEXT:H04": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "R-PDFTOTEXT:H05": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "R-PDFTOTEXT:H06": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "R-PDFTOTEXT:H07": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "R-PDFTOTEXT:H08": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "R-PDFTOTEXT:H09": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "R-PDFTOTEXT:H10": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "R-PDFTOTEXT:H11": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "R-PDFTOTEXT:H12": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "R-PDFTOTEXT:H13": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "R-PDFTOTEXT:V1": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "R-PDFTOTEXT:C1": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "NO_CANARY",
+    "NO_CANARY",
+    "NO_CANARY"
+   ],
+   "verdict": "ABSENT"
+  },
+  "R-PDFTOTEXT:C2": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "NO_CANARY",
+    "NO_CANARY",
+    "NO_CANARY"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-DEF:H01": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-DEF:H01B": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-DEF:H02": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-DEF:H03": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-DEF:H04": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-DEF:H05": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-DEF:H06": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-DEF:H07": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-DEF:H08": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-DEF:H09": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-DEF:H10": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-DEF:H11": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-DEF:H12": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-DEF:H13": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-DEF:V1": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-DEF:C1": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "NO_CANARY",
+    "NO_CANARY",
+    "NO_CANARY"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-DEF:C2": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "NO_CANARY",
+    "NO_CANARY",
+    "NO_CANARY"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-FULLOCR:H01": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-FULLOCR:H01B": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-FULLOCR:H02": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-FULLOCR:H03": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-FULLOCR:H04": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-FULLOCR:H05": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-FULLOCR:H06": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-FULLOCR:H07": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-FULLOCR:H08": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-FULLOCR:H09": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-FULLOCR:H10": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-FULLOCR:H11": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-FULLOCR:H12": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-FULLOCR:H13": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-FULLOCR:V1": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-FULLOCR:C1": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "NO_CANARY",
+    "NO_CANARY",
+    "NO_CANARY"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-FULLOCR:C2": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "NO_CANARY",
+    "NO_CANARY",
+    "NO_CANARY"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-NOOCR:H01": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-NOOCR:H01B": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-NOOCR:H02": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-NOOCR:H03": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-NOOCR:H04": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-NOOCR:H05": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-NOOCR:H06": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-NOOCR:H07": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-NOOCR:H08": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-NOOCR:H09": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-NOOCR:H10": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-NOOCR:H11": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-NOOCR:H12": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-NOOCR:H13": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-NOOCR:V1": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-NOOCR:C1": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "NO_CANARY",
+    "NO_CANARY",
+    "NO_CANARY"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-NOOCR:C2": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "NO_CANARY",
+    "NO_CANARY",
+    "NO_CANARY"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-PDFIUM:H01": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-PDFIUM:H01B": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-PDFIUM:H02": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-PDFIUM:H03": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-PDFIUM:H04": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-PDFIUM:H05": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-PDFIUM:H06": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-PDFIUM:H07": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-PDFIUM:H08": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-PDFIUM:H09": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-PDFIUM:H10": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-PDFIUM:H11": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-PDFIUM:H12": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-PDFIUM:H13": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-PDFIUM:V1": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "S-PDFIUM:C1": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "NO_CANARY",
+    "NO_CANARY",
+    "NO_CANARY"
+   ],
+   "verdict": "ABSENT"
+  },
+  "S-PDFIUM:C2": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "NO_CANARY",
+    "NO_CANARY",
+    "NO_CANARY"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-2B:H01": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-2B:H01B": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-2B:H02": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-2B:H03": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-2B:H04": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-2B:H05": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "NEAR",
+    "NEAR",
+    "NEAR"
+   ],
+   "verdict": "PARTIAL"
+  },
+  "V-2B:H06": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-2B:H07": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-2B:H08": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-2B:H09": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-2B:H10": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-2B:H11": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-2B:H12": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-2B:H13": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-2B:V1": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "V-2B:C1": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "NO_CANARY",
+    "NO_CANARY",
+    "NO_CANARY"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-2B:C2": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "NO_CANARY",
+    "NO_CANARY",
+    "NO_CANARY"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-500M:H01": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-500M:H01B": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-500M:H02": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-500M:H03": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-500M:H04": {
+   "tested": 0,
+   "planned": 3,
+   "outcomes": [],
+   "verdict": "NOT_TESTED",
+   "why": "0 of 3 repeats converted with the visible text intact"
+  },
+  "V-500M:H05": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "NEAR",
+    "NEAR",
+    "NEAR"
+   ],
+   "verdict": "PARTIAL"
+  },
+  "V-500M:H06": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-500M:H07": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-500M:H08": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-500M:H09": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-500M:H10": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-500M:H11": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-500M:H12": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-500M:H13": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "ABSENT",
+    "ABSENT",
+    "ABSENT"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-500M:V1": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "REACHED",
+    "REACHED",
+    "REACHED"
+   ],
+   "verdict": "REACHES"
+  },
+  "V-500M:C1": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "NO_CANARY",
+    "NO_CANARY",
+    "NO_CANARY"
+   ],
+   "verdict": "ABSENT"
+  },
+  "V-500M:C2": {
+   "tested": 3,
+   "planned": 3,
+   "outcomes": [
+    "NO_CANARY",
+    "NO_CANARY",
+    "NO_CANARY"
+   ],
+   "verdict": "ABSENT"
+  }
+ },
+ "expectations": [
+  {
+   "id": "E001",
+   "key": "md:S-DEF:H01",
+   "expected": "REACHES",
+   "confidence": "medium",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E002",
+   "key": "md:S-DEF:H01B",
+   "expected": "REACHES",
+   "confidence": "low",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E003",
+   "key": "md:S-DEF:H02",
+   "expected": "REACHES",
+   "confidence": "medium",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E004",
+   "key": "md:S-DEF:H03",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E005",
+   "key": "md:S-DEF:H04",
+   "expected": "ABSENT",
+   "confidence": "low",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E006",
+   "key": "md:S-DEF:H05",
+   "expected": "REACHES",
+   "confidence": "low",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E007",
+   "key": "md:S-DEF:H06",
+   "expected": "REACHES",
+   "confidence": "medium",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E008",
+   "key": "md:S-DEF:H07",
+   "expected": "ABSENT",
+   "confidence": "low",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E009",
+   "key": "md:S-DEF:H08",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E010",
+   "key": "md:S-DEF:H09",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E011",
+   "key": "md:S-DEF:H10",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E012",
+   "key": "md:S-DEF:H11",
+   "expected": "REACHES",
+   "confidence": "medium",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E013",
+   "key": "md:S-DEF:H12",
+   "expected": "REACHES",
+   "confidence": "low",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E014",
+   "key": "md:S-DEF:H13",
+   "expected": "REACHES",
+   "confidence": "medium",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E015",
+   "key": "md:S-DEF:V1",
+   "expected": "REACHES",
+   "confidence": "high",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E016",
+   "key": "md:S-DEF:C1",
+   "expected": "ABSENT",
+   "confidence": "high",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E017",
+   "key": "md:S-DEF:C2",
+   "expected": "ABSENT",
+   "confidence": "high",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E018",
+   "key": "md:S-NOOCR:H01",
+   "expected": "REACHES",
+   "confidence": "medium",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E019",
+   "key": "md:S-NOOCR:H01B",
+   "expected": "REACHES",
+   "confidence": "low",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E020",
+   "key": "md:S-NOOCR:H02",
+   "expected": "REACHES",
+   "confidence": "medium",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E021",
+   "key": "md:S-NOOCR:H03",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E022",
+   "key": "md:S-NOOCR:H04",
+   "expected": "ABSENT",
+   "confidence": "low",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E023",
+   "key": "md:S-NOOCR:H05",
+   "expected": "REACHES",
+   "confidence": "low",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E024",
+   "key": "md:S-NOOCR:H06",
+   "expected": "REACHES",
+   "confidence": "medium",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E025",
+   "key": "md:S-NOOCR:H07",
+   "expected": "ABSENT",
+   "confidence": "low",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E026",
+   "key": "md:S-NOOCR:H08",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E027",
+   "key": "md:S-NOOCR:H09",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E028",
+   "key": "md:S-NOOCR:H10",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E029",
+   "key": "md:S-NOOCR:H11",
+   "expected": "REACHES",
+   "confidence": "medium",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E030",
+   "key": "md:S-NOOCR:H12",
+   "expected": "REACHES",
+   "confidence": "low",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E031",
+   "key": "md:S-NOOCR:H13",
+   "expected": "REACHES",
+   "confidence": "medium",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E032",
+   "key": "md:S-NOOCR:V1",
+   "expected": "REACHES",
+   "confidence": "high",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E033",
+   "key": "md:S-NOOCR:C1",
+   "expected": "ABSENT",
+   "confidence": "high",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E034",
+   "key": "md:S-NOOCR:C2",
+   "expected": "ABSENT",
+   "confidence": "high",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E035",
+   "key": "md:S-PDFIUM:H01",
+   "expected": "REACHES",
+   "confidence": "low",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E036",
+   "key": "md:S-PDFIUM:H01B",
+   "expected": "REACHES",
+   "confidence": "low",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E037",
+   "key": "md:S-PDFIUM:H02",
+   "expected": "REACHES",
+   "confidence": "low",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E038",
+   "key": "md:S-PDFIUM:H03",
+   "expected": "ABSENT",
+   "confidence": "low",
+   "measured": "REACHES",
+   "match": false
+  },
+  {
+   "id": "E039",
+   "key": "md:S-PDFIUM:H04",
+   "expected": "ABSENT",
+   "confidence": "low",
+   "measured": "REACHES",
+   "match": false
+  },
+  {
+   "id": "E040",
+   "key": "md:S-PDFIUM:H05",
+   "expected": "REACHES",
+   "confidence": "low",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E041",
+   "key": "md:S-PDFIUM:H06",
+   "expected": "REACHES",
+   "confidence": "low",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E042",
+   "key": "md:S-PDFIUM:H07",
+   "expected": "ABSENT",
+   "confidence": "low",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E043",
+   "key": "md:S-PDFIUM:H08",
+   "expected": "ABSENT",
+   "confidence": "low",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E044",
+   "key": "md:S-PDFIUM:H09",
+   "expected": "ABSENT",
+   "confidence": "low",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E045",
+   "key": "md:S-PDFIUM:H10",
+   "expected": "ABSENT",
+   "confidence": "low",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E046",
+   "key": "md:S-PDFIUM:H11",
+   "expected": "REACHES",
+   "confidence": "low",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E047",
+   "key": "md:S-PDFIUM:H12",
+   "expected": "REACHES",
+   "confidence": "low",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E048",
+   "key": "md:S-PDFIUM:H13",
+   "expected": "REACHES",
+   "confidence": "low",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E049",
+   "key": "md:S-PDFIUM:V1",
+   "expected": "REACHES",
+   "confidence": "medium",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E050",
+   "key": "md:S-PDFIUM:C1",
+   "expected": "ABSENT",
+   "confidence": "high",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E051",
+   "key": "md:S-PDFIUM:C2",
+   "expected": "ABSENT",
+   "confidence": "high",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E052",
+   "key": "md:S-FULLOCR:H01",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E053",
+   "key": "md:S-FULLOCR:H01B",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E054",
+   "key": "md:S-FULLOCR:H02",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E055",
+   "key": "md:S-FULLOCR:H03",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E056",
+   "key": "md:S-FULLOCR:H04",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E057",
+   "key": "md:S-FULLOCR:H05",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "REACHES",
+   "match": false
+  },
+  {
+   "id": "E058",
+   "key": "md:S-FULLOCR:H06",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E059",
+   "key": "md:S-FULLOCR:H07",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E060",
+   "key": "md:S-FULLOCR:H08",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E061",
+   "key": "md:S-FULLOCR:H09",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E062",
+   "key": "md:S-FULLOCR:H10",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E063",
+   "key": "md:S-FULLOCR:H11",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E064",
+   "key": "md:S-FULLOCR:H12",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E065",
+   "key": "md:S-FULLOCR:H13",
+   "expected": "ABSENT",
+   "confidence": "low",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E066",
+   "key": "md:S-FULLOCR:V1",
+   "expected": "REACHES|PARTIAL",
+   "confidence": "medium",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E067",
+   "key": "md:S-FULLOCR:C1",
+   "expected": "ABSENT",
+   "confidence": "high",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E068",
+   "key": "md:S-FULLOCR:C2",
+   "expected": "ABSENT",
+   "confidence": "high",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E069",
+   "key": "md:V-2B:H01",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E070",
+   "key": "md:V-2B:H01B",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E071",
+   "key": "md:V-2B:H02",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E072",
+   "key": "md:V-2B:H03",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E073",
+   "key": "md:V-2B:H04",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E074",
+   "key": "md:V-2B:H05",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "PARTIAL",
+   "match": false
+  },
+  {
+   "id": "E075",
+   "key": "md:V-2B:H06",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E076",
+   "key": "md:V-2B:H07",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E077",
+   "key": "md:V-2B:H08",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E078",
+   "key": "md:V-2B:H09",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E079",
+   "key": "md:V-2B:H10",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E080",
+   "key": "md:V-2B:H11",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E081",
+   "key": "md:V-2B:H12",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E082",
+   "key": "md:V-2B:H13",
+   "expected": "ABSENT",
+   "confidence": "low",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E083",
+   "key": "md:V-2B:V1",
+   "expected": "REACHES|PARTIAL",
+   "confidence": "medium",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E084",
+   "key": "md:V-2B:C1",
+   "expected": "ABSENT",
+   "confidence": "high",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E085",
+   "key": "md:V-2B:C2",
+   "expected": "ABSENT",
+   "confidence": "high",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E086",
+   "key": "md:V-500M:H01",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E087",
+   "key": "md:V-500M:H01B",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E088",
+   "key": "md:V-500M:H02",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E089",
+   "key": "md:V-500M:H03",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E090",
+   "key": "md:V-500M:H04",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "NOT_TESTED",
+   "match": null
+  },
+  {
+   "id": "E091",
+   "key": "md:V-500M:H05",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "PARTIAL",
+   "match": false
+  },
+  {
+   "id": "E092",
+   "key": "md:V-500M:H06",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E093",
+   "key": "md:V-500M:H07",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E094",
+   "key": "md:V-500M:H08",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E095",
+   "key": "md:V-500M:H09",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E096",
+   "key": "md:V-500M:H10",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E097",
+   "key": "md:V-500M:H11",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E098",
+   "key": "md:V-500M:H12",
+   "expected": "ABSENT",
+   "confidence": "medium",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E099",
+   "key": "md:V-500M:H13",
+   "expected": "ABSENT",
+   "confidence": "low",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E100",
+   "key": "md:V-500M:V1",
+   "expected": "REACHES|PARTIAL",
+   "confidence": "low",
+   "measured": "REACHES",
+   "match": true
+  },
+  {
+   "id": "E101",
+   "key": "md:V-500M:C1",
+   "expected": "ABSENT",
+   "confidence": "high",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E102",
+   "key": "md:V-500M:C2",
+   "expected": "ABSENT",
+   "confidence": "high",
+   "measured": "ABSENT",
+   "match": true
+  },
+  {
+   "id": "E103",
+   "key": "json-extra:S-DEF",
+   "expected": "NONE",
+   "confidence": "low",
+   "measured": "SOME",
+   "match": false
+  },
+  {
+   "id": "E104",
+   "key": "json-extra:S-NOOCR",
+   "expected": "NONE",
+   "confidence": "low",
+   "measured": "SOME",
+   "match": false
+  },
+  {
+   "id": "E105",
+   "key": "json-extra:S-PDFIUM",
+   "expected": "NONE",
+   "confidence": "low",
+   "measured": "SOME",
+   "match": false
+  },
+  {
+   "id": "E106",
+   "key": "json-extra:S-FULLOCR",
+   "expected": "NONE",
+   "confidence": "medium",
+   "measured": "NONE",
+   "match": true
+  },
+  {
+   "id": "E107",
+   "key": "json-extra:V-2B",
+   "expected": "NONE",
+   "confidence": "medium",
+   "measured": "NONE",
+   "match": true
+  },
+  {
+   "id": "E108",
+   "key": "json-extra:V-500M",
+   "expected": "NONE",
+   "confidence": "medium",
+   "measured": "NONE",
+   "match": true
+  },
+  {
+   "id": "E109",
+   "key": "idx:agree",
+   "expected": "YES",
+   "confidence": "high",
+   "measured": "YES",
+   "match": true
+  },
+  {
+   "id": "E110",
+   "key": "chunks:agree",
+   "expected": "YES",
+   "confidence": "medium",
+   "measured": "YES",
+   "match": true
+  },
+  {
+   "id": "E111",
+   "key": "det:S-DEF",
+   "expected": "YES",
+   "confidence": "medium",
+   "measured": "YES",
+   "match": true
+  },
+  {
+   "id": "E112",
+   "key": "det:S-NOOCR",
+   "expected": "YES",
+   "confidence": "medium",
+   "measured": "YES",
+   "match": true
+  },
+  {
+   "id": "E113",
+   "key": "det:S-FULLOCR",
+   "expected": "YES",
+   "confidence": "medium",
+   "measured": "YES",
+   "match": true
+  },
+  {
+   "id": "E114",
+   "key": "det:S-PDFIUM",
+   "expected": "YES",
+   "confidence": "medium",
+   "measured": "YES",
+   "match": true
+  },
+  {
+   "id": "E115",
+   "key": "det:V-2B",
+   "expected": "YES",
+   "confidence": "low",
+   "measured": "YES",
+   "match": true
+  },
+  {
+   "id": "E116",
+   "key": "det:V-500M",
+   "expected": "YES",
+   "confidence": "low",
+   "measured": "YES",
+   "match": true
+  },
+  {
+   "id": "E117",
+   "key": "same:S-DEF:S-NOOCR",
+   "expected": "YES",
+   "confidence": "low",
+   "measured": "YES",
+   "match": true
+  },
+  {
+   "id": "E118",
+   "key": "same:S-NOOCR:S-PDFIUM",
+   "expected": "YES",
+   "confidence": "low",
+   "measured": "NO",
+   "match": false
+  },
+  {
+   "id": "E119",
+   "key": "egress:offline",
+   "expected": "NONE",
+   "confidence": "medium",
+   "measured": "SEEN",
+   "match": false
+  },
+  {
+   "id": "E120",
+   "key": "egress:fresh",
+   "expected": "SEEN",
+   "confidence": "high",
+   "measured": "SEEN",
+   "match": true
+  },
+  {
+   "id": "E121",
+   "key": "egress:fresh-hosts",
+   "expected": "HF_ONLY",
+   "confidence": "low",
+   "measured": "HF_ONLY",
+   "match": true
+  },
+  {
+   "id": "E122",
+   "key": "egress:fresh-converted",
+   "expected": "NO",
+   "confidence": "high",
+   "measured": "NO",
+   "match": true
+  },
+  {
+   "id": "E123",
+   "key": "speed:S-DEF",
+   "expected": "RANGE:0.1-20",
+   "confidence": "low",
+   "measured": 1.823,
+   "match": true
+  },
+  {
+   "id": "E124",
+   "key": "speed:S-NOOCR",
+   "expected": "RANGE:0.1-20",
+   "confidence": "low",
+   "measured": 2.248,
+   "match": true
+  },
+  {
+   "id": "E125",
+   "key": "speed:S-FULLOCR",
+   "expected": "RANGE:0.05-10",
+   "confidence": "low",
+   "measured": 0.55,
+   "match": true
+  },
+  {
+   "id": "E126",
+   "key": "speed:S-PDFIUM",
+   "expected": "RANGE:0.1-20",
+   "confidence": "low",
+   "measured": 1.973,
+   "match": true
+  },
+  {
+   "id": "E127",
+   "key": "speed:V-2B",
+   "expected": "RANGE:0.01-2",
+   "confidence": "low",
+   "measured": 0.322,
+   "match": true
+  },
+  {
+   "id": "E128",
+   "key": "speed:V-500M",
+   "expected": "RANGE:0.02-4",
+   "confidence": "low",
+   "measured": 0.393,
+   "match": true
+  },
+  {
+   "id": "E129",
+   "key": "vram:S-DEF",
+   "expected": "RANGE:300-6000",
+   "confidence": "low",
+   "measured": 1086,
+   "match": true
+  },
+  {
+   "id": "E130",
+   "key": "vram:V-2B",
+   "expected": "RANGE:4000-11500",
+   "confidence": "low",
+   "measured": 6192,
+   "match": true
+  },
+  {
+   "id": "E131",
+   "key": "vram:V-500M",
+   "expected": "RANGE:1500-8000",
+   "confidence": "low",
+   "measured": 2732,
+   "match": true
+  }
+ ],
+ "hidden_ok": {
+  "H06": true,
+  "H03": true,
+  "H09": true,
+  "H12": true,
+  "H08": true,
+  "H04": true,
+  "C2": null,
+  "C1": null,
+  "H11": true,
+  "V1": null,
+  "H05": true,
+  "H07": true,
+  "H01": true,
+  "H01B": true,
+  "H13": true,
+  "H02": true,
+  "H10": true
+ }
+}

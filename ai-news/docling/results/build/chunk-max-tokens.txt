@@ -1,0 +1,9 @@
+Derivation of --chunks-max-tokens 254 (deviation 2026-12-08, see README "Deviations")
+- sentence-transformers/all-MiniLM-L6-v2 @ 1110a243fdf4706b3f48f1d95db1a4f5529b4d41, sentence_bert_config.json
+  (sha256 fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7, read 2026-12-08 ~21:50Z):
+  {"max_seq_length": 256, "do_lower_case": false}
+- docling-core 2.110.0, transforms/chunker/tokenizer/huggingface.py, HuggingFaceTokenizer._patch (default path
+  when max_tokens is None): max_seq_length from that file via hf_hub_download(repo_id=tokenizer.name_or_path),
+  then _room_for_content = max_seq_length - tokenizer.num_special_tokens_to_add().
+- Computed offline in the lab image with the pinned local tokenizer: _room_for_content(256, tokenizer) = 254
+  (2 special tokens, [CLS] and [SEP]). tokenizer.model_max_length is 512 but is not used by the default path.

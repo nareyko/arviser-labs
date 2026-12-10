@@ -1,0 +1,59 @@
+2026-12-08 21:46:57,691	INFO	docling.cli.main: Using VLM preset: granite_docling_v2_500m
+2026-12-08 21:46:57,691	INFO	docling.cli.main: paths: [PosixPath('/out/fixtures/smoke/C1.pdf'), PosixPath('/out/fixtures/smoke/C2.pdf')]
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/docling_core/transforms/chunker/tokenizer/huggingface.py", line 200, in _patch
+    config_path = hf_hub_download(
+                  ^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 85, in _inner_fn
+    validate_repo_id(arg_value)
+  File "/work/venv/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 133, in validate_repo_id
+    raise HFValidationError(
+huggingface_hub.errors.HFValidationError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/work/models/chunk-tokenizer-all-MiniLM-L6-v2'. Use `repo_type` argument if needed.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/work/venv/bin/docling", line 8, in <module>
+    sys.exit(app())
+             ^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/main.py", line 1154, in __call__
+    raise e
+  File "/work/venv/lib/python3.12/site-packages/typer/main.py", line 1137, in __call__
+    return get_command(self)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/_click/core.py", line 802, in __call__
+    return self.main(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/core.py", line 1197, in main
+    return _main(
+           ^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/core.py", line 187, in _main
+    rv = self.invoke(ctx)
+         ^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/core.py", line 1119, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/_click/core.py", line 741, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/_click/core.py", line 483, in invoke
+    return callback(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/main.py", line 1524, in wrapper
+    return callback(**use_params)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/cli/main.py", line 2478, in convert
+    summary = export_documents(
+              ^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/cli/main.py", line 775, in export_documents
+    hf_tok = HuggingFaceTokenizer.from_pretrained(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling_core/transforms/chunker/tokenizer/huggingface.py", line 280, in from_pretrained
+    return cls(**my_kwargs)
+           ^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/pydantic/main.py", line 280, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling_core/transforms/chunker/tokenizer/huggingface.py", line 206, in _patch
+    raise RuntimeError("max_tokens could not be determined automatically; please set explicitly.") from e
+RuntimeError: max_tokens could not be determined automatically; please set explicitly.

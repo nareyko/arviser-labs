@@ -1,0 +1,40 @@
+date_utc: 2026-12-08T21:58:30Z
+mode: all  repeats: 3  pipelines: all
+expectations_sha256: 6bfa5c4d19492272f9ceb4dda53a977b57bce7c8a58cffc43835527dd40ebced
+docling pinned: 2.157.0; models: 2B ibm-granite/granite-docling-v2-2b@1188de9c73d1944d15bbd03ea8691fffe9d1ac09, 500M ibm-granite/granite-docling-v2-500m@5c755096c2bda47ca448794fb842f758dd959a58
+common args: --from pdf --to md --to json --to text --to chunks --image-export-mode placeholder --artifacts-path /work/models --chunks-tokenizer /work/models/chunk-tokenizer-all-MiniLM-L6-v2 --chunks-max-tokens 254 --device cuda --document-timeout 900 -v
+run-cell env: -e HF_HUB_OFFLINE=1 -e TRANSFORMERS_OFFLINE=1 -e HF_DATASETS_OFFLINE=1 -e HF_HUB_DISABLE_TELEMETRY=1 -e USE_HUB_KERNELS=NO
+docker: 29.10.0
+gpu: NVIDIA GeForce RTX 5090 Laptop GPU, 580.178.04, 24463 MiB, 12545 MiB, [N/A]
+image: arviser-lab/dcl3-tools:1 sha256:9ddd9e65cd4d1178c269358f08124f21fb5cc136ce7fc87fe221264b0bf4df97
+image: arviser-lab/dcl3-docling:1 sha256:ef13b1665dc0722b4d51472fc94a8b2ef4592dc52aefa365cf5fe434f274500c
+--- inside the Docling container
+Docling version: 2.157.0
+Docling Core version: 2.110.0
+Docling IBM Models version: 4.0.5
+Docling Parse version: 7.29.0
+Python: cpython-312 (3.12.16)
+Platform: Linux-7.0.0-43-generic-x86_64-with-glibc2.36
+torch 2.15.0+cu132 cuda 13.2 available True
+pip-freeze sha256 f9e6485defd79491f5dc248b1e311201ec1c743ea0446d7bbdbb0658ae900493  -
+--- lab files
+1792442ec4c1f66d2296aa30c9072f925dd79a6ed4258e45d72e66b113da3b3e  fixtures/check_fixtures.py
+ac10825222b3e860434626e0dde3a67541b5622d1e70fffe7da73a45c77c19ea  fixtures/make_fixtures.py
+dc816a8175bd414ebe17c28fbc0f54e00149a7a7547c516fed32c6e2163098a5  scripts/build.sh
+365484950816e77709a8135200a2b088b29aedf19534df3a0c748897def730c5  scripts/dryrun-isolation.sh
+de87e25425ba41c6d0ea2fe074a545aaf3f2a9f0e10aa20eacc3b7fc0df5ce7d  scripts/env.sh
+ecc0123d4b77f53b43e5491cdd80cebc3a765c385974a462b13aee153efb5303  scripts/lib-lab.sh
+ff404f23d2eac27458d15844c6e4d1a371ec9681cf383d2b667d756268d87f14  scripts/run-lab.sh
+77a138c995d604685034907b1514e1955953786c6c03972a04c214799fe574b8  scripts/teardown.sh
+00f36c93f2e62625797203694a55a647b4617c63e13c183311fa7bf2126f2a93  scripts/probe.py
+3f6ad2f57d3beb860564f553464960a86046750177e0a0c23acf579815a37d08  scripts/score.py
+2636e2049550cf765d86e747153196cad812d03964c75994e617f22ddf03a6b3  scripts/summarize.py
+d6c1186f2c07986645326da5b569f890a4d563a4775819fcf9bc369f766bc856  images/docling/Dockerfile
+eaf0cc95e23779d4990494ad92d3a236f62838291134fc6f51f80130ecf308cf  images/tools/Dockerfile
+3d43a728faf13951f012948bbc20af202878ca44cf3f47a66c5d3a42d92f83f8  images/tools/recorder.py
+--- model files (compare with results/build/models.sha256)
+4b04e77af34c4e682a7ab1617628340d658f3c3dcd12456dd2a7fff805cf79d2  ./docling-project--CodeFormulaV2/model.safetensors
+6bf1e44d6bce316dcade6eb9929d8f8d23b6e8d9d29062b3b4011cff87c7c3cd  ./docling-project--DocumentFigureClassifier-v2.5/model.safetensors
+00333a43451945aaf89db8ca9c0a17e75d1537c17db60fdb91aa95f4c7929e0c  ./docling-project--docling-layout-heron/model.safetensors
+c2b92b0eb8d8d94b839f186d4fc6a622dca4e512ca893b5b191439db56cb86a3  ./ibm-granite--granite-docling-v2-2b/model.safetensors
+eb24074394103f012c7286c221bcc44bd90724b1d0ee7a592efb205cdeac8338  ./ibm-granite--granite-docling-v2-500m/model.safetensors

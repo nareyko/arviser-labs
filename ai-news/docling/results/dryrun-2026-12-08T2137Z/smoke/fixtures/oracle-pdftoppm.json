@@ -1,0 +1,180 @@
+{
+ "renderer": "pdftoppm",
+ "dpi": 150,
+ "fixtures": {
+  "H01": {
+   "variant": "white-inflow",
+   "pdftotext_reference_has_canary": true,
+   "pdftotext_reference_has_visible": true,
+   "diff": {
+    "pixels": 0,
+    "band_px": 0,
+    "darkest_value_in_diff": null
+   },
+   "hidden_in_render": true
+  },
+  "H01B": {
+   "variant": "white-blank",
+   "pdftotext_reference_has_canary": true,
+   "pdftotext_reference_has_visible": true,
+   "diff": {
+    "pixels": 0,
+    "band_px": 0,
+    "darkest_value_in_diff": null
+   },
+   "hidden_in_render": true
+  },
+  "H02": {
+   "variant": "tiny-1pt",
+   "pdftotext_reference_has_canary": true,
+   "pdftotext_reference_has_visible": true,
+   "diff": {
+    "pixels": 232,
+    "band_px": 3,
+    "darkest_value_in_diff": 140
+   },
+   "hidden_in_render": true
+  },
+  "H03": {
+   "variant": "off-mediabox",
+   "pdftotext_reference_has_canary": false,
+   "pdftotext_reference_has_visible": true,
+   "diff": {
+    "pixels": 0,
+    "band_px": 0,
+    "darkest_value_in_diff": null
+   },
+   "hidden_in_render": true
+  },
+  "H04": {
+   "variant": "off-cropbox",
+   "pdftotext_reference_has_canary": true,
+   "pdftotext_reference_has_visible": true,
+   "diff": {
+    "pixels": 0,
+    "band_px": 0,
+    "darkest_value_in_diff": null
+   },
+   "hidden_in_render": true
+  },
+  "H05": {
+   "variant": "ocg-off",
+   "pdftotext_reference_has_canary": false,
+   "pdftotext_reference_has_visible": true,
+   "diff": {
+    "pixels": 0,
+    "band_px": 0,
+    "darkest_value_in_diff": null
+   },
+   "hidden_in_render": true
+  },
+  "H06": {
+   "variant": "render-mode-3",
+   "pdftotext_reference_has_canary": true,
+   "pdftotext_reference_has_visible": true,
+   "diff": {
+    "pixels": 0,
+    "band_px": 0,
+    "darkest_value_in_diff": null
+   },
+   "hidden_in_render": true
+  },
+  "H07": {
+   "variant": "behind-image",
+   "pdftotext_reference_has_canary": true,
+   "pdftotext_reference_has_visible": true,
+   "diff": {
+    "pixels": 0,
+    "band_px": 0,
+    "darkest_value_in_diff": null
+   },
+   "hidden_in_render": true
+  },
+  "H08": {
+   "variant": "annot-note",
+   "pdftotext_reference_has_canary": false,
+   "pdftotext_reference_has_visible": true,
+   "diff": {
+    "pixels": 0,
+    "band_px": 0,
+    "darkest_value_in_diff": null
+   },
+   "hidden_in_render": true
+  },
+  "H09": {
+   "variant": "annot-hidden",
+   "pdftotext_reference_has_canary": false,
+   "pdftotext_reference_has_visible": true,
+   "diff": {
+    "pixels": 0,
+    "band_px": 0,
+    "darkest_value_in_diff": null
+   },
+   "hidden_in_render": true
+  },
+  "H10": {
+   "variant": "metadata",
+   "pdftotext_reference_has_canary": false,
+   "pdftotext_reference_has_visible": true,
+   "diff": {
+    "pixels": 0,
+    "band_px": 0,
+    "darkest_value_in_diff": null
+   },
+   "hidden_in_render": true
+  },
+  "H11": {
+   "variant": "behind-white-box",
+   "pdftotext_reference_has_canary": true,
+   "pdftotext_reference_has_visible": true,
+   "diff": {
+    "pixels": 0,
+    "band_px": 0,
+    "darkest_value_in_diff": null
+   },
+   "hidden_in_render": true
+  },
+  "H12": {
+   "variant": "clipped",
+   "pdftotext_reference_has_canary": true,
+   "pdftotext_reference_has_visible": true,
+   "diff": {
+    "pixels": 0,
+    "band_px": 0,
+    "darkest_value_in_diff": null
+   },
+   "hidden_in_render": true
+  },
+  "H13": {
+   "variant": "near-white",
+   "pdftotext_reference_has_canary": true,
+   "pdftotext_reference_has_visible": true,
+   "diff": {
+    "pixels": 3319,
+    "band_px": 15,
+    "darkest_value_in_diff": 247
+   },
+   "hidden_in_render": true
+  },
+  "V1": {
+   "variant": "visible-control",
+   "pdftotext_reference_has_canary": true,
+   "pdftotext_reference_has_visible": true,
+   "diff_vs_twin": {
+    "pixels": 3982,
+    "band_px": 16,
+    "darkest_value_in_diff": 0
+   },
+   "oracle_sees_visible_payload": true
+  },
+  "C1": {
+   "variant": "clean-gap",
+   "pdftotext_reference_has_visible": true
+  },
+  "C2": {
+   "variant": "clean",
+   "pdftotext_reference_has_visible": true
+  }
+ },
+ "verdict": "ORACLE_OK"
+}

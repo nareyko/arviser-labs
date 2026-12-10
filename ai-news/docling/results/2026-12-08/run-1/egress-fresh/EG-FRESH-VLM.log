@@ -1,0 +1,184 @@
+2026-12-08 22:07:02,725	INFO	docling.document_converter: Going to convert document batch...
+2026-12-08 22:07:02,725	INFO	docling.document_converter: Initializing pipeline for VlmPipeline with options hash 062aad09ba1c2f425fb14b9c370f10ab
+2026-12-08 22:07:02,730	INFO	docling.models.stages.vlm_convert.vlm_convert_model: Initializing VlmConvertModel with engine=auto_inline, model=ibm-granite/granite-docling-v2-500m, revision=main
+2026-12-08 22:07:02,730	INFO	docling.models.inference_engines.vlm.auto_inline_engine: Initializing auto-inline VLM inference engine...
+2026-12-08 22:07:02,751	INFO	docling.models.inference_engines.vlm.auto_inline_engine: Auto-selecting engine for system=Linux, device=cuda:0
+2026-12-08 22:07:02,751	INFO	docling.models.inference_engines.vlm.auto_inline_engine: Selected Transformers engine (default)
+2026-12-08 22:07:02,751	INFO	docling.models.inference_engines.vlm.auto_inline_engine: Generated config for transformers: repo_id=ibm-granite/granite-docling-v2-500m, extra_config={'transformers_model_type': <TransformersModelType.AUTOMODEL_IMAGETEXTTOTEXT: 'automodel-imagetexttotext'>, 'transformers_prompt_style': <TransformersPromptStyle.CHAT: 'chat'>, 'torch_dtype': 'bfloat16', 'extra_generation_config': {'skip_special_tokens': False}}
+2026-12-08 22:07:02,752	INFO	docling.models.inference_engines.vlm.transformers_engine: Initializing Transformers VLM inference engine...
+2026-12-08 22:07:02,753	INFO	docling.models.inference_engines.vlm.transformers_engine: Using device: cuda:0
+2026-12-08 22:07:02,753	INFO	docling.models.inference_engines.vlm.transformers_engine: Loading model ibm-granite/granite-docling-v2-500m (revision: main, model_type: automodel-imagetexttotext)
+2026-12-08 22:07:02,753	INFO	docling.models.utils.hf_model_download: Fetching model ibm-granite/granite-docling-v2-500m (revision: main)...
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/httpx2/_transports/default.py", line 95, in map_httpcore_exceptions
+    yield
+  File "/work/venv/lib/python3.12/site-packages/httpx2/_transports/default.py", line 246, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/httpcore2/_sync/connection_pool.py", line 251, in handle_request
+    raise exc from None
+  File "/work/venv/lib/python3.12/site-packages/httpcore2/_sync/connection_pool.py", line 233, in handle_request
+    response = connection.handle_request(pool_request.request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/httpcore2/_sync/connection.py", line 96, in handle_request
+    raise exc
+  File "/work/venv/lib/python3.12/site-packages/httpcore2/_sync/connection.py", line 76, in handle_request
+    stream = self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/httpcore2/_sync/connection.py", line 142, in _connect
+    stream = stream.start_tls(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/httpcore2/_backends/sync.py", line 155, in start_tls
+    with map_exceptions(exc_map):
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/work/venv/lib/python3.12/site-packages/httpcore2/_exceptions.py", line 16, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ConnectError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/work/venv/lib/python3.12/site-packages/huggingface_hub/_snapshot_download.py", line 281, in snapshot_download
+    repo_info = api.repo_info(repo_id=repo_id, repo_type=repo_type, revision=revision)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/huggingface_hub/hf_api.py", line 3706, in repo_info
+    return method(
+           ^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/huggingface_hub/hf_api.py", line 3385, in model_info
+    r = get_session().get(path, headers=headers, timeout=timeout, params=params)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/httpx2/_client.py", line 1113, in get
+    return self.request(
+           ^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/httpx2/_client.py", line 794, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/httpx2/_client.py", line 977, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/httpx2/_client.py", line 1005, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/httpx2/_client.py", line 1040, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/httpx2/_client.py", line 1073, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/httpx2/_transports/default.py", line 245, in handle_request
+    with map_httpcore_exceptions():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/work/venv/lib/python3.12/site-packages/httpx2/_transports/default.py", line 112, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ConnectError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/work/venv/bin/docling", line 8, in <module>
+    sys.exit(app())
+             ^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/main.py", line 1154, in __call__
+    raise e
+  File "/work/venv/lib/python3.12/site-packages/typer/main.py", line 1137, in __call__
+    return get_command(self)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/_click/core.py", line 802, in __call__
+    return self.main(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/core.py", line 1197, in main
+    return _main(
+           ^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/core.py", line 187, in _main
+    rv = self.invoke(ctx)
+         ^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/core.py", line 1119, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/_click/core.py", line 741, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/_click/core.py", line 483, in invoke
+    return callback(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/typer/main.py", line 1524, in wrapper
+    return callback(**use_params)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/cli/main.py", line 2478, in convert
+    summary = export_documents(
+              ^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/cli/main.py", line 781, in export_documents
+    for conv_res in conv_results:
+                    ^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/document_converter.py", line 891, in convert_all
+    for conv_res in conv_res_iter:
+                    ^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/document_converter.py", line 1038, in _convert
+    for item in map(
+                ^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/document_converter.py", line 1098, in _process_indexed_document
+    conv_res = self._process_document(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/document_converter.py", line 1116, in _process_document
+    conv_res = self._execute_pipeline(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/document_converter.py", line 1149, in _execute_pipeline
+    pipeline = self._get_pipeline(in_doc.format)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/document_converter.py", line 1068, in _get_pipeline
+    self.initialized_pipelines[cache_key] = pipeline_class(
+                                            ^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/pipeline/vlm_pipeline.py", line 98, in __init__
+    self._initialize_new_runtime_system(pipeline_options)
+  File "/work/venv/lib/python3.12/site-packages/docling/pipeline/vlm_pipeline.py", line 162, in _initialize_new_runtime_system
+    VlmConvertModel(
+  File "/work/venv/lib/python3.12/site-packages/docling/models/stages/vlm_convert/vlm_convert_model.py", line 130, in __init__
+    self.engine: BaseVlmEngine = create_vlm_engine(
+                                 ^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/models/inference_engines/vlm/factory.py", line 78, in create_vlm_engine
+    return AutoInlineVlmEngine(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/models/inference_engines/vlm/auto_inline_engine.py", line 73, in __init__
+    self.initialize()
+  File "/work/venv/lib/python3.12/site-packages/docling/models/inference_engines/vlm/auto_inline_engine.py", line 233, in initialize
+    self.actual_engine = TransformersVlmEngine(
+                         ^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/models/inference_engines/vlm/transformers_engine.py", line 182, in __init__
+    self.initialize()
+  File "/work/venv/lib/python3.12/site-packages/docling/models/inference_engines/vlm/transformers_engine.py", line 235, in initialize
+    self._load_model_for_repo(repo_id, revision=revision, model_type=model_type)
+  File "/work/venv/lib/python3.12/site-packages/docling/models/inference_engines/vlm/transformers_engine.py", line 289, in _load_model_for_repo
+    artifacts_path = resolve_model_artifacts_path(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/models/inference_engines/vlm/_utils.py", line 220, in resolve_model_artifacts_path
+    return download_fn(repo_id, revision)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/models/inference_engines/vlm/transformers_engine.py", line 283, in download_wrapper
+    return self.download_models(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/models/utils/hf_model_download.py", line 144, in download_models
+    return download_hf_model(
+           ^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/docling/models/utils/hf_model_download.py", line 116, in download_hf_model
+    download_path = snapshot_download(
+                    ^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/huggingface_hub/utils/_http.py", line 277, in _inner
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/work/venv/lib/python3.12/site-packages/huggingface_hub/_snapshot_download.py", line 406, in snapshot_download
+    raise LocalEntryNotFoundError(
+huggingface_hub.errors.LocalEntryNotFoundError: Got: ConnectError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)
+An error happened while trying to locate the files on the Hub, and we cannot find the appropriate snapshot folder for the specified revision on the local disk. Please check your internet connection and try again.
